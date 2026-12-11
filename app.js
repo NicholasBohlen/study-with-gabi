@@ -400,6 +400,12 @@ function viewTopic(id) {
 
 /* ---------- in depth ---------- */
 // Plain text to HTML: blank lines split paragraphs, lines starting "- " are bullets.
+// Smaller, left-aligned text for long flashcard sides so they fit on a phone.
+function cardSize(text) {
+  const n = String(text || '').length;
+  return n > 220 ? ' xlong' : n > 110 ? ' long' : '';
+}
+
 function richText(text) {
   return String(text || '').split(/\n\s*\n/).map(par => {
     const lines = par.split('\n');
@@ -475,8 +481,8 @@ function viewCards(id) {
     <div class="mini-progress"><div style="width:${Math.round(s.cleared / s.total * 100)}%"></div></div>
     <div class="flip-wrap" id="flip" role="button" tabindex="0" aria-label="Flip card">
       <div class="flip">
-        <div class="face front"><span class="side">${c.mine ? 'Your card' : 'Question'}</span><div>${esc(c.front)}</div>${pic(c.frontImg)}<span class="tap">Tap to flip</span></div>
-        <div class="face back"><span class="side">Answer</span><div>${esc(c.back)}</div>${pic(c.backImg)}</div>
+        <div class="face front${cardSize(c.front)}"><span class="side">${c.mine ? 'Your card' : 'Question'}</span><div>${esc(c.front)}</div>${pic(c.frontImg)}<span class="tap">Tap to flip</span></div>
+        <div class="face back${cardSize(c.back)}"><span class="side">Answer</span><div>${esc(c.back)}</div>${pic(c.backImg)}</div>
       </div>
     </div>
     <div id="pre"><button class="btn block secondary" id="show">Show answer</button></div>

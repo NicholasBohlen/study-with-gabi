@@ -14,7 +14,7 @@
   }
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html, body { margin: 0; background: var(--bg); color: var(--ink);
+html, body { margin: 0; background: var(--bg); color: var(--ink); overflow-wrap: break-word;
   font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
 a { color: var(--brand); text-decoration: none; }
 [hidden] { display: none !important; }
@@ -173,6 +173,18 @@ ul.points li::marker { color: var(--brand); }
   padding: 28px 22px; font-size: 20px; font-weight: 550; line-height: 1.4; border-radius: 20px; border: 1px solid var(--line);
   background: var(--card); box-shadow: 0 6px 20px rgba(16, 24, 40, .08); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .face.back { transform: rotateY(180deg); background: linear-gradient(160deg, var(--brand-soft), var(--card)); }
+/* Long cards: keep every word inside the card on a narrow phone. */
+.face { min-width: 0; overflow-wrap: anywhere; -webkit-hyphens: auto; hyphens: auto; }
+.face > div { max-width: 100%; min-width: 0; white-space: pre-line; }
+.face.long { font-size: 17px; font-weight: 500; line-height: 1.45; }
+.face.long > div, .face.xlong > div { align-self: stretch; text-align: left; }
+.face.xlong { font-size: 15.5px; font-weight: 500; line-height: 1.45; padding: 22px 18px; }
+@media (max-width: 420px) {
+  .face { padding: 22px 16px; font-size: 18px; }
+  .face.long { font-size: 16px; }
+  .face.xlong { font-size: 15px; padding: 18px 14px; }
+}
+.opt > span:last-child, .qa, .question, .explain { min-width: 0; overflow-wrap: anywhere; }
 .side { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .tap { font-size: 12px; font-weight: 500; color: var(--muted); }
 
