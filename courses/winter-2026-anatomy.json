@@ -3504,6 +3504,11 @@
    ],
    "notes": [
     {
+     "heading": "Diagram: Arm compartments in cross section",
+     "text": "A slice through the middle of the arm, front at the top and medial side on the right. The medial and lateral intermuscular septa run from the humerus to the deep fascia and split the arm into an anterior (flexor) and a posterior (extensor) compartment. The cephalic and basilic veins lie in the superficial fat (the basilic vein goes through the deep fascia around this level), while the main nerves and the brachial artery run inside the deep fascia.",
+     "img": "images/anatomy/ue-01-overview.svg"
+    },
+    {
      "heading": "Dermatomes vs named nerves",
      "text": "- Dermatome: skin supplied by one spinal nerve. Myotome: muscle mass supplied by one segment.\n- Most upper limb skin nerves come from the brachial plexus (C5-T1); skin over the shoulder comes from the supraclavicular nerves (cervical plexus).\n- Named skin nerves: lateral, medial and posterior cutaneous nerves of the arm and of the forearm, and branches of the median, ulnar and radial nerves in the hand.\n- Axial line: the boundary where two non-consecutive dermatomes meet. Preaxial = cranial = lateral; postaxial = caudal = medial.\n\nClinical logic: if the deficit matches one named nerve's area, the lesion is in that nerve. If it matches one dermatome that crosses two named nerves, think root or segment."
     },
@@ -3758,6 +3763,54 @@
      ],
      "answer": 3,
      "explanation": "Inflammation of a tendon sheath or subtendinous bursa hurts with muscle movement. Subcutaneous bursitis usually shows as a swelling over a bony prominence."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Cephalic vein",
+      "Basilic vein",
+      "Brachial artery",
+      "Median cubital vein"
+     ],
+     "answer": 0,
+     "explanation": "The cephalic vein runs in the superficial fat on the lateral side of the arm, outside the deep fascia, on its way up to the deltopectoral groove.",
+     "img": "images/anatomy/ue-01-overview-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Brachial vein",
+      "Cephalic vein",
+      "Basilic vein",
+      "Axillary vein"
+     ],
+     "answer": 2,
+     "explanation": "The basilic vein is the medial superficial vein. Around the middle of the arm it pierces the deep fascia and joins the brachial veins to form the axillary vein.",
+     "img": "images/anatomy/ue-01-overview-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Ulnar nerve and superior ulnar collateral artery",
+      "Musculocutaneous nerve",
+      "Median nerve and brachial artery",
+      "Radial nerve and profunda brachii artery"
+     ],
+     "answer": 3,
+     "explanation": "The radial nerve and profunda brachii artery run together behind the humerus, in the posterior (extensor) compartment.",
+     "img": "images/anatomy/ue-01-overview-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Lateral intermuscular septum",
+      "Medial intermuscular septum",
+      "Deep fascia",
+      "Periosteum of the humerus"
+     ],
+     "answer": 1,
+     "explanation": "The intermuscular septa run from the humerus to the deep fascia and divide the arm into anterior and posterior compartments; number 8 is on the medial side.",
+     "img": "images/anatomy/ue-01-overview-quiz.svg"
     }
    ]
   },
@@ -3779,6 +3832,11 @@
     "The suprascapular nerve passes under the superior transverse scapular ligament (artery goes over); a spinoglenoid notch lesion weakens infraspinatus only."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Rotator cuff from behind",
+     "text": "The right scapula and humerus seen from the back. Supraspinatus lies above the spine, and infraspinatus and teres minor below it, all heading to the greater tubercle; subscapularis is on the front and is not seen. The long head of triceps passes between teres minor and teres major and splits the gap into the triangular space (medial) and the quadrangular space (lateral, beside the surgical neck), which carries the axillary nerve and posterior circumflex humeral artery.",
+     "img": "images/anatomy/ue-02-shoulder-muscles.svg"
+    },
     {
      "heading": "Deltoid and teres major",
      "text": "- Deltoid: three parts. Anterior from lateral third of clavicle, middle from acromion, posterior from the spine of the scapula. Inserts on the deltoid tuberosity. Axillary nerve (C5, C6).\n- Middle fibers: main abductor from about 15 to 90 degrees.\n- Anterior fibers: flex and medially rotate. Posterior fibers: extend and laterally rotate. Lowest anterior and posterior fibers together can adduct.\n- All parts together: abduction. Parts can work together or against each other depending on arm position.\n- Teres major (not a cuff muscle): inferior angle of scapula to medial lip of the intertubercular sulcus. Lower subscapular nerve. Adducts and medially rotates."
@@ -4034,6 +4092,54 @@
      ],
      "answer": 1,
      "explanation": "The subscapular bursa usually communicates with the synovial cavity of the glenohumeral joint. The subacromial bursa normally connects to the joint only after a cuff tear."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Triangular space",
+      "Triangular interval",
+      "Quadrangular space",
+      "Suprascapular notch"
+     ],
+     "answer": 2,
+     "explanation": "The quadrangular space is bounded by teres minor, teres major, the long head of triceps and the surgical neck; the axillary nerve and posterior circumflex humeral artery pass through it.",
+     "img": "images/anatomy/ue-02-shoulder-muscles-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Supraspinatus",
+      "Infraspinatus",
+      "Trapezius",
+      "Levator scapulae"
+     ],
+     "answer": 0,
+     "explanation": "Supraspinatus fills the fossa above the scapular spine and runs under the acromion to the top facet of the greater tubercle. It starts abduction.",
+     "img": "images/anatomy/ue-02-shoulder-muscles-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Teres major",
+      "Long head of triceps",
+      "Subscapularis",
+      "Teres minor"
+     ],
+     "answer": 3,
+     "explanation": "Teres minor runs from the upper lateral border of the scapula to the lowest facet of the greater tubercle and is supplied by the axillary nerve.",
+     "img": "images/anatomy/ue-02-shoulder-muscles-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Latissimus dorsi",
+      "Teres major",
+      "Teres minor",
+      "Rhomboid major"
+     ],
+     "answer": 1,
+     "explanation": "Teres major runs from the inferior angle of the scapula to the medial lip of the intertubercular sulcus. It forms the lower border of the quadrangular and triangular spaces and is not part of the rotator cuff.",
+     "img": "images/anatomy/ue-02-shoulder-muscles-quiz.svg"
     }
    ]
   },
@@ -4055,6 +4161,11 @@
     "Sentinel nodes are the first nodes draining a tumor site; axillary node clearance can disrupt limb lymph flow and cause lymphedema."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Breast lymph drainage",
+     "text": "Front view of the left chest wall, with pectoralis major cut near its insertion to show pectoralis minor. Green arrows follow the lymph: most of the breast drains to the pectoral nodes at the lower border of pectoralis minor, then on to the central and apical nodes. The medial part of the breast drains to the parasternal nodes, and the apical nodes receive lymph from every other axillary group.",
+     "img": "images/anatomy/ue-03-pectoral-breast.svg"
+    },
     {
      "heading": "Skin and fascia of the pectoral region",
      "text": "- Dermatomes: C4 over clavicle, T2 manubrium, T3 between, T4 (or T5) nipple, T6 xiphoid.\n- Cutaneous nerves: supraclavicular nerves; lateral cutaneous (midaxillary line) and anterior cutaneous (beside sternum) branches of intercostal nerves.\n- Pectoral fascia: wraps pectoralis major; attached to clavicle and sternum; continuous below with thoracic fascia and rectus sheath, and laterally with axillary fascia.\n- Clavipectoral fascia: deep to pectoralis major. Splits around subclavius above and pectoralis minor below, then continues as the suspensory ligament of the axilla to the axillary fascia.\n- Costocoracoid ligament: thick band of clavipectoral fascia from the first costochondral junction to the coracoid.\n- Piercing structures: in = cephalic vein, lymphatics from infraclavicular to apical nodes; out = lateral pectoral nerve, thoracoacromial artery (pectoral, acromial, deltoid, clavicular branches)."
@@ -4322,6 +4433,54 @@
      ],
      "answer": 1,
      "explanation": "The pectoral group along the lateral thoracic vessels receives most breast lymph. The humeral group drains most of the upper limb, not the breast."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Central nodes",
+      "Pectoral (anterior) nodes",
+      "Apical nodes",
+      "Subscapular (posterior) nodes"
+     ],
+     "answer": 1,
+     "explanation": "The pectoral nodes lie along the lower border of pectoralis minor and receive most of the lymph from the breast.",
+     "img": "images/anatomy/ue-03-pectoral-breast-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Infraclavicular nodes",
+      "Central nodes",
+      "Humeral (lateral) nodes",
+      "Apical nodes"
+     ],
+     "answer": 3,
+     "explanation": "The apical nodes sit at the apex of the axilla and receive lymph from all the other axillary groups.",
+     "img": "images/anatomy/ue-03-pectoral-breast-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Parasternal nodes",
+      "Pectoral nodes",
+      "Central nodes",
+      "Posterior intercostal nodes"
+     ],
+     "answer": 0,
+     "explanation": "Lymph from the medial part of the breast drains to the parasternal nodes beside the sternum.",
+     "img": "images/anatomy/ue-03-pectoral-breast-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Subclavius",
+      "Pectoralis major",
+      "Pectoralis minor",
+      "Serratus anterior"
+     ],
+     "answer": 2,
+     "explanation": "Pectoralis minor runs from ribs 3 to 5 to the coracoid process. The axillary node groups and the parts of the axillary artery are described by where they sit relative to it.",
+     "img": "images/anatomy/ue-03-pectoral-breast-quiz.svg"
     }
    ]
   },
@@ -4343,6 +4502,11 @@
     "Frozen shoulder (adhesive capsulitis) causes painful loss of both active and passive motion, often in middle-aged diabetics."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Shoulder ligaments from the front",
+     "text": "The right shoulder seen from the front, lateral side on the left. The coracoclavicular ligament has two parts, the medial conoid and the lateral trapezoid, and is the main stabilizer of the AC joint. The coracoacromial ligament completes the arch over the humeral head, and the glenohumeral ligaments thicken the front of the loose joint capsule.",
+     "img": "images/anatomy/ue-04-shoulder-joints.svg"
+    },
     {
      "heading": "Shoulder complex and false joints",
      "text": "- Two functional (false) joints: no true articular surfaces or capsule, just gliding planes.\n- Scapulothoracic: gliding between subscapularis and serratus anterior, and between serratus anterior and the chest wall. Allows elevation, depression, protraction, retraction and rotation of the scapula.\n- Suprahumeral (subacromial): space between humeral head and greater tubercle below and acromion and coracoacromial ligament above, with the subacromial bursa between cuff and acromion. Supraspinatus and long biceps tendon impingement happen here."
@@ -4598,6 +4762,54 @@
      ],
      "answer": 3,
      "explanation": "The long head of biceps passes through the capsule between the tubercles wrapped in a synovial sleeve, so it is intracapsular but extrasynovial. The long head of triceps attaches below the glenoid outside the capsule."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Trapezoid ligament",
+      "Conoid ligament",
+      "Costoclavicular ligament",
+      "Coracoacromial ligament"
+     ],
+     "answer": 1,
+     "explanation": "The conoid ligament is the medial, cone-shaped part of the coracoclavicular ligament, running from the coracoid up to the conoid tubercle of the clavicle.",
+     "img": "images/anatomy/ue-04-shoulder-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Coracohumeral ligament",
+      "Transverse humeral ligament",
+      "Superior glenohumeral ligament",
+      "Coracoacromial ligament"
+     ],
+     "answer": 3,
+     "explanation": "The coracoacromial ligament joins the coracoid to the acromion and completes the coracoacromial arch above the humeral head and supraspinatus tendon.",
+     "img": "images/anatomy/ue-04-shoulder-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Acromioclavicular ligament",
+      "Coracoclavicular ligament",
+      "Sternoclavicular ligament",
+      "Trapezoid ligament"
+     ],
+     "answer": 0,
+     "explanation": "The acromioclavicular ligament thickens the top of the AC joint capsule. The coracoclavicular ligament, not this one, is the main stabilizer of the joint.",
+     "img": "images/anatomy/ue-04-shoulder-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Coracoacromial ligament",
+      "Conoid ligament",
+      "Coracohumeral ligament",
+      "Inferior glenohumeral ligament"
+     ],
+     "answer": 2,
+     "explanation": "The coracohumeral ligament runs from the root of the coracoid process to the greater tubercle, across the top of the joint.",
+     "img": "images/anatomy/ue-04-shoulder-joints-quiz.svg"
     }
    ]
   },
@@ -4619,6 +4831,11 @@
     "The axillary sheath, from prevertebral fascia, wraps the axillary artery and the cords of the brachial plexus."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Three parts of the axillary artery",
+     "text": "The axillary artery runs from the lateral border of the first rib to the lower border of teres major, where it becomes the brachial artery. Pectoralis minor crosses in front of it and splits it into three parts. Count the branches by part: one from the 1st (superior thoracic), two from the 2nd (thoracoacromial, lateral thoracic) and three from the 3rd (subscapular and the two circumflex humeral arteries).",
+     "img": "images/anatomy/ue-05-axilla.svg"
+    },
     {
      "heading": "Shape and walls",
      "text": "- Pyramid with apex, base and four walls; apex points up and medially toward the neck.\n- Apex (cervicoaxillary canal): posterior surface of clavicle, lateral border of first rib, superior border of scapula. Vessels, nerves and lymphatics pass here.\n- Base: skin, subcutaneous tissue and axillary fascia; the suspensory ligament pulls the fascia up.\n- Anterior wall: pectoralis major, pectoralis minor and clavipectoral fascia. Anterior fold = lower edge of pectoralis major.\n- Posterior wall: subscapularis above, teres major and latissimus dorsi below. Posterior fold = teres major and latissimus dorsi.\n- Medial wall: upper four ribs with intercostals and upper serratus anterior.\n- Lateral wall: narrow bony wall at the intertubercular groove."
@@ -4874,6 +5091,54 @@
      ],
      "answer": 4,
      "explanation": "Apical nodes at the axillary apex collect from every other group, including the infraclavicular nodes. Central nodes collect from the pectoral, subscapular and humeral groups only."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Lateral thoracic artery",
+      "Superior thoracic artery",
+      "Thoracoacromial trunk",
+      "Suprascapular artery"
+     ],
+     "answer": 2,
+     "explanation": "The thoracoacromial trunk comes off the 2nd part, pierces the clavipectoral fascia at the upper border of pectoralis minor and splits into pectoral, clavicular, acromial and deltoid branches.",
+     "img": "images/anatomy/ue-05-axilla-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Thoracodorsal artery",
+      "Posterior circumflex humeral artery",
+      "Lateral thoracic artery",
+      "Subscapular artery"
+     ],
+     "answer": 3,
+     "explanation": "The subscapular artery is the largest branch and comes from the 3rd part. It gives the circumflex scapular artery and continues as the thoracodorsal artery.",
+     "img": "images/anatomy/ue-05-axilla-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Posterior circumflex humeral artery",
+      "Anterior circumflex humeral artery",
+      "Profunda brachii artery",
+      "Circumflex scapular artery"
+     ],
+     "answer": 0,
+     "explanation": "The posterior circumflex humeral artery is the larger of the two circumflex humeral arteries from the 3rd part and goes through the quadrangular space with the axillary nerve.",
+     "img": "images/anatomy/ue-05-axilla-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Lateral thoracic artery",
+      "Superior thoracic artery",
+      "Thoracoacromial trunk",
+      "Internal thoracic artery"
+     ],
+     "answer": 1,
+     "explanation": "The superior thoracic artery is the only branch of the 1st part, the segment between the first rib and pectoralis minor.",
+     "img": "images/anatomy/ue-05-axilla-quiz.svg"
     }
    ]
   },
@@ -4895,6 +5160,11 @@
     "Thoracic outlet syndrome compresses the plexus and subclavian vessels; neurological symptoms are more common, and Adson's sign is loss of radial pulse with abduction and external rotation."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Brachial plexus",
+     "text": "Read it left to right: roots C5 to T1, three trunks, six divisions, three cords, then the terminal branches. The darker lines are posterior divisions; all three join to make the posterior cord, which gives the axillary and radial nerves. The median nerve forms from one root off the lateral cord and one off the medial cord. The cords are stacked here for clarity; in the body they are named by their position around the 2nd part of the axillary artery.",
+     "img": "images/anatomy/ue-06-brachial-plexus.svg"
+    },
     {
      "heading": "Organization",
      "text": "- Ventral rami of C5, C6, C7, C8, T1 (sometimes C4 and T2). Roots, trunks, divisions, cords, branches (Randy Travis drinks cold Texas beer).\n- Prefixed: C4 to C8. Postfixed: C6 to T2; inferior trunk may be pinched by the first rib.\n- Roots pass between anterior and middle scalenes with the subclavian artery and get sympathetic fibers via gray rami from middle and inferior cervical ganglia.\n- Trunks (supraclavicular): superior C5 + C6, middle C7, inferior C8 + T1 (on first rib behind subclavian artery).\n- Divisions (behind clavicle): anterior to flexor compartments, posterior to extensor compartments.\n- Cords (infraclavicular, deep to pectoralis minor, named around the 2nd part of the axillary artery): lateral = anterior divisions of superior and middle trunks; medial = anterior division of inferior trunk; posterior = all three posterior divisions."
@@ -5150,6 +5420,54 @@
      ],
      "answer": 4,
      "explanation": "Finger flexion depends on C7, C8 and is spared in an upper (C5, C6) lesion. Abduction, lateral rotation, elbow flexion and supination all rely on C5, C6."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Middle trunk",
+      "Medial cord",
+      "Inferior trunk",
+      "Superior trunk"
+     ],
+     "answer": 2,
+     "explanation": "The inferior trunk is formed by C8 and T1 and lies on the first rib behind the subclavian artery. These are the fibers hurt in Klumpke paralysis.",
+     "img": "images/anatomy/ue-06-brachial-plexus-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Posterior cord",
+      "Lateral cord",
+      "Medial cord",
+      "Inferior trunk"
+     ],
+     "answer": 0,
+     "explanation": "The posterior cord collects all three posterior divisions and gives the axillary and radial nerves to the extensor side of the limb.",
+     "img": "images/anatomy/ue-06-brachial-plexus-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Medial cord",
+      "Posterior cord",
+      "Superior trunk",
+      "Lateral cord"
+     ],
+     "answer": 3,
+     "explanation": "The lateral cord is made by the anterior divisions of the superior and middle trunks; it gives the musculocutaneous nerve and the lateral root of the median nerve.",
+     "img": "images/anatomy/ue-06-brachial-plexus-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Median nerve",
+      "Ulnar nerve",
+      "Radial nerve",
+      "Musculocutaneous nerve"
+     ],
+     "answer": 1,
+     "explanation": "The ulnar nerve is a terminal branch of the medial cord, carrying mainly C8 and T1 fibers.",
+     "img": "images/anatomy/ue-06-brachial-plexus-quiz.svg"
     }
    ]
   },
@@ -5171,6 +5489,11 @@
     "The biceps reflex tests C5-C6 (musculocutaneous) and the triceps reflex tests C7-C8 (radial)."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Cubital fossa contents",
+     "text": "Right elbow seen from the front, so lateral is on the left. The fossa is the triangle between the interepicondylar line, brachioradialis and pronator teres. Read the contents lateral to medial: radial nerve, biceps tendon, brachial artery, median nerve. The bicipital aponeurosis lies between the median cubital vein and the artery and nerve; dashed lines run deep to muscle.",
+     "img": "images/anatomy/ue-07-arm-cubital-fossa.svg"
+    },
     {
      "heading": "Skin and compartments of the arm",
      "text": "- Upper lateral arm (lower deltoid): superior lateral cutaneous nerve, from the axillary nerve.\n- Lateral arm below deltoid: inferior lateral cutaneous nerve, from the radial nerve.\n- Medial arm: medial cutaneous nerve of arm (medial cord).\n- Posterior arm: posterior cutaneous nerve of arm (radial).\n- Axilla and upper medial arm: intercostobrachial nerve, the lateral cutaneous branch of T2. It is not a brachial plexus branch.\n\nThe intermuscular septa are well formed only in the lower half of the arm and attach to the supracondylar ridges. Anterior compartment: coracobrachialis, biceps, brachialis; musculocutaneous nerve; brachial vessels. Posterior compartment: triceps; radial nerve; profunda brachii vessels."
@@ -5425,6 +5748,54 @@
      ],
      "answer": 2,
      "explanation": "The superior ulnar collateral artery travels with the ulnar nerve through the medial septum. The profunda brachii accompanies the radial nerve in the spiral groove."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Radial nerve",
+      "Median nerve",
+      "Musculocutaneous nerve",
+      "Ulnar nerve"
+     ],
+     "answer": 0,
+     "explanation": "It is the radial nerve, the most lateral content of the fossa, lying between brachioradialis and brachialis before it splits into superficial and deep branches.",
+     "img": "images/anatomy/ue-07-arm-cubital-fossa-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Median nerve",
+      "Brachial artery",
+      "Biceps tendon",
+      "Median cubital vein"
+     ],
+     "answer": 1,
+     "explanation": "The brachial artery sits just medial to the biceps tendon and divides into the radial and ulnar arteries inside the fossa.",
+     "img": "images/anatomy/ue-07-arm-cubital-fossa-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Radial nerve",
+      "Ulnar nerve",
+      "Median nerve",
+      "Lateral cutaneous nerve of the forearm"
+     ],
+     "answer": 2,
+     "explanation": "The median nerve is the most medial content and leaves the fossa between the heads of pronator teres. The ulnar nerve is not in the fossa; it passes behind the medial epicondyle.",
+     "img": "images/anatomy/ue-07-arm-cubital-fossa-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Brachialis",
+      "Pronator teres",
+      "Median cubital vein",
+      "Bicipital aponeurosis"
+     ],
+     "answer": 3,
+     "explanation": "The bicipital aponeurosis runs from the biceps tendon medially over the brachial artery and median nerve, separating them from the median cubital vein used for venipuncture.",
+     "img": "images/anatomy/ue-07-arm-cubital-fossa-quiz.svg"
     }
    ]
   },
@@ -5446,6 +5817,11 @@
     "FDP is the chief gripping muscle but needs wrist extensors working with it, so a radial nerve lesion at or above the elbow weakens grip."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Mid-forearm cross-section",
+     "text": "Schematic slice through the right forearm, anterior up and the radius on the left. The flexors sit in front of the radius, ulna and interosseous membrane, the extensors behind. The median nerve lies on the deep surface of FDS, in the plane between FDS and the deep layer (FPL and FDP). The ulnar nerve and artery lie under FCU, and the radial artery lies under brachioradialis.",
+     "img": "images/anatomy/ue-08-anterior-forearm.svg"
+    },
     {
      "heading": "Skin, fascia and compartments",
      "text": "- Anterior forearm skin: medial antebrachial cutaneous nerve (medial cord) and lateral antebrachial cutaneous nerve (end of musculocutaneous).\n- Posterior forearm skin: posterior antebrachial cutaneous nerve and superficial radial nerve (radial nerve branches).\n\nDeep fascia wraps the forearm and attaches to the subcutaneous posterior border of the ulna. The lateral intermuscular septum (to the anterior border of the radius) and the interosseous membrane divide anterior from posterior compartments. Anterior = flexors and pronators, median nerve except FCU and medial FDP (ulnar). Posterior = extensors and supinator, radial nerve or its posterior interosseous branch."
@@ -5689,6 +6065,54 @@
      ],
      "answer": 1,
      "explanation": "The fascial plane between the intermediate layer (FDS) and the deep layer is the main neurovascular plane, where the median nerve runs on the deep surface of FDS. The other options are not described as the compartment's neurovascular plane."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Median nerve",
+      "Anterior interosseous nerve",
+      "Ulnar nerve",
+      "Superficial branch of the radial nerve"
+     ],
+     "answer": 0,
+     "explanation": "The median nerve runs stuck to the deep surface of FDS, in the main neurovascular plane between FDS and the deep flexors.",
+     "img": "images/anatomy/ue-08-anterior-forearm-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Flexor digitorum profundus (FDP)",
+      "Flexor digitorum superficialis (FDS)",
+      "Flexor carpi ulnaris (FCU)",
+      "Pronator quadratus"
+     ],
+     "answer": 1,
+     "explanation": "FDS is the intermediate layer, lying just superficial to the median nerve. It is supplied by the median nerve and flexes the PIP joints.",
+     "img": "images/anatomy/ue-08-anterior-forearm-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Flexor pollicis longus (FPL)",
+      "Flexor carpi ulnaris (FCU)",
+      "Flexor digitorum profundus (FDP)",
+      "Extensor carpi ulnaris (ECU)"
+     ],
+     "answer": 2,
+     "explanation": "FDP lies deep on the front of the ulna and interosseous membrane. Its medial half is supplied by the ulnar nerve and its lateral half by the anterior interosseous nerve.",
+     "img": "images/anatomy/ue-08-anterior-forearm-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Ulnar artery",
+      "Anterior interosseous artery",
+      "Brachial artery",
+      "Radial artery"
+     ],
+     "answer": 3,
+     "explanation": "The radial artery runs under brachioradialis with the superficial radial nerve beside it. Near the wrist it lies on the radius just lateral to the FCR tendon, where the pulse is felt.",
+     "img": "images/anatomy/ue-08-anterior-forearm-quiz.svg"
     }
    ]
   },
@@ -5710,6 +6134,11 @@
     "Dupuytren contracture is fibrosis of the palmar aponeurosis that flexes the ring and little fingers; trigger finger is a narrowed flexor sheath that catches and snaps."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Carpal tunnel cross-section",
+     "text": "Slice through the right wrist at the distal carpal row, palm up and thumb side on the left. The flexor retinaculum arches from the trapezium to the hook of hamate, closing the carpal groove into a tunnel. Inside: the median nerve just under the retinaculum, FPL in the radial bursa and the 4 FDS and 4 FDP tendons in the ulnar bursa. FCR has its own tunnel, while palmaris longus and the ulnar nerve and artery (in the Guyon canal) pass superficial to the retinaculum.",
+     "img": "images/anatomy/ue-09-palm.svg"
+    },
     {
      "heading": "Skin, bones and deep fascia",
      "text": "- Palm skin has flexion creases and papillary ridges that improve grip. Palmaris brevis (superficial ulnar branch) steadies the ulnar side of the palm.\n- Median nerve (palmar and palmar digital branches): lateral two thirds of the palm and lateral 3.5 digits. Ulnar nerve: medial third of the palm and medial 1.5 digits. The ring finger is split down the middle because each common digital nerve divides to supply the facing sides of two adjacent fingers.\n\nCarpal bones, lateral to medial. Proximal row: scaphoid (palmar tubercle), lunate, triquetrum, pisiform (sesamoid in FCU). Distal row: trapezium (tubercle, grooved by FCR), trapezoid, capitate, hamate (hook grooved by the deep ulnar branch). The thumb has only two phalanges.\n\nPalmar aponeurosis: triangular deep fascia, apex continuous with palmaris longus, base splits into four slips that join the fibrous digital sheaths. Fibrous digital sheaths run from the MP joints to the distal phalanges and stop the flexor tendons from bowstringing."
@@ -5965,6 +6394,54 @@
      ],
      "answer": 1,
      "explanation": "The little finger sheath is continuous with the ulnar bursa around the FDS and FDP tendons. The thumb sheath is continuous with the radial bursa."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Ulnar nerve",
+      "Median nerve",
+      "Palmar cutaneous branch of the median nerve",
+      "Recurrent branch of the median nerve"
+     ],
+     "answer": 1,
+     "explanation": "The median nerve runs inside the tunnel just under the retinaculum, which is why it is squeezed in carpal tunnel syndrome.",
+     "img": "images/anatomy/ue-09-palm-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Flexor carpi radialis (FCR)",
+      "Flexor pollicis longus (FPL)",
+      "Palmaris longus",
+      "Abductor pollicis longus"
+     ],
+     "answer": 0,
+     "explanation": "FCR runs in its own separate tunnel on the trapezium, formed by a deep slip of the retinaculum, so it is not one of the carpal tunnel contents.",
+     "img": "images/anatomy/ue-09-palm-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Median nerve",
+      "Ulnar artery",
+      "Ulnar nerve",
+      "Superficial branch of the radial nerve"
+     ],
+     "answer": 2,
+     "explanation": "The ulnar nerve passes superficial to the retinaculum in the Guyon canal, on the medial side of the ulnar artery.",
+     "img": "images/anatomy/ue-09-palm-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "FDP tendon to the index finger",
+      "Flexor carpi radialis (FCR)",
+      "Palmaris longus",
+      "Flexor pollicis longus (FPL)"
+     ],
+     "answer": 3,
+     "explanation": "FPL runs through the tunnel in its own radial bursa, on the lateral side of the finger tendons that share the ulnar bursa.",
+     "img": "images/anatomy/ue-09-palm-quiz.svg"
     }
    ]
   },
@@ -5986,6 +6463,11 @@
     "A ganglion is a thin-walled mucinous cyst, most often on the dorsal wrist, and is not nervous tissue."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Anatomical snuffbox",
+     "text": "Back of the right hand with the thumb extended, thumb side on the left. EPL forms the medial border after hooking around the dorsal (Lister) tubercle; APL and EPB form the lateral border. The floor is the radial styloid, scaphoid, trapezium and base of the 1st metacarpal, and the radial artery crosses it deep to the tendons on its way to the first web space.",
+     "img": "images/anatomy/ue-10-posterior-forearm-hand.svg"
+    },
     {
      "heading": "Muscle groups and their nerves",
      "text": "- Lateral (radialis) group:\n- Brachioradialis: upper supracondylar ridge to the base of the radial styloid; radial nerve in the arm; flexes the elbow (strongest mid-prone) and turns the forearm to mid-prone.\n- ECRL: lower supracondylar ridge to the base of the 2nd metacarpal; radial nerve in the arm; extends and abducts the wrist.\n- ECRB: common extensor origin to the base of the 3rd metacarpal; radial nerve in the cubital fossa; extends and abducts the wrist.\n\n- Posterior group (common extensor origin, posterior interosseous nerve):\n- Extensor digitorum: four tendons joined by intertendinous bands, inserting through the extensor hood on the middle and distal phalanges; extends MP and IP joints and helps wrist extension.\n- Extensor digiti minimi: joins the little finger tendon.\n- ECU: to the base of the 5th metacarpal; extends and adducts the wrist.\n\n- Deep (posterior interosseous nerve):\n- Supinator: lateral epicondyle, collateral and annular ligaments, and supinator crest of ulna, to the lateral radius; prime supinator when the elbow is straight.\n- APL: to the base of the 1st metacarpal; abducts and extends the thumb at the CMC joint.\n- EPB: to the base of the thumb proximal phalanx; extends the MP and CMC joints.\n- EPL: hooks around the dorsal (Lister) tubercle to the base of the distal phalanx; extends all thumb joints.\n- Extensor indicis: joins the index extensor expansion; pointing.\n\nThe posterior interosseous artery (from the common interosseous) supplies the compartment, helped distally by the anterior interosseous artery."
@@ -6241,6 +6723,54 @@
      ],
      "answer": 0,
      "explanation": "Radial tunnel entrapment involves the nerve before the superficial sensory branch leaves, so it gives both motor and sensory deficits. PIN syndrome is purely motor."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Extensor pollicis longus (EPL)",
+      "Extensor pollicis brevis (EPB)",
+      "Abductor pollicis longus (APL)",
+      "Extensor indicis"
+     ],
+     "answer": 0,
+     "explanation": "EPL forms the medial border of the snuffbox. It hooks around the dorsal tubercle of the radius and runs to the distal phalanx of the thumb.",
+     "img": "images/anatomy/ue-10-posterior-forearm-hand-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Cephalic vein",
+      "Radial artery",
+      "Superficial branch of the radial nerve",
+      "Posterior interosseous artery"
+     ],
+     "answer": 1,
+     "explanation": "The radial artery crosses the floor of the snuffbox deep to the tendons, then heads to the first web space. The cephalic vein and superficial radial nerve lie in the roof instead.",
+     "img": "images/anatomy/ue-10-posterior-forearm-hand-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Lunate",
+      "Trapezoid",
+      "Scaphoid",
+      "Capitate"
+     ],
+     "answer": 2,
+     "explanation": "The scaphoid lies in the floor of the snuffbox between the radial styloid and the trapezium.",
+     "img": "images/anatomy/ue-10-posterior-forearm-hand-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Extensor carpi radialis longus",
+      "Extensor pollicis longus (EPL)",
+      "Brachioradialis",
+      "Abductor pollicis longus (APL)"
+     ],
+     "answer": 3,
+     "explanation": "APL, with EPB, forms the lateral border and inserts on the base of the 1st metacarpal. Both run in the first extensor compartment, the site of De Quervain tenosynovitis.",
+     "img": "images/anatomy/ue-10-posterior-forearm-hand-quiz.svg"
     }
    ]
   },
@@ -6262,6 +6792,11 @@
     "The first carpometacarpal joint is a saddle joint, MP joints are condylar, and IP joints are pure hinges."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Carpal bones",
+     "text": "Right hand from the palm side with the fingers up, so the thumb side is on the right. Proximal row from lateral to medial: scaphoid, lunate, triquetrum, with the pisiform on the front of the triquetrum. Distal row: trapezium, trapezoid, capitate, hamate. The radius and the articular disc meet the scaphoid, lunate and triquetrum at the wrist joint.",
+     "img": "images/anatomy/ue-11-joints.svg"
+    },
     {
      "heading": "Elbow joint",
      "text": "- Humeroulnar: trochlea with trochlear notch; interlocking hinge for flexion and extension.\n- Humeroradial: capitulum with the concave radial head; allows flexion, extension and spinning of the radial head during pronation and supination. Side-to-side motion is blocked by the humeroulnar interlock.\n- Capsule: lax in front and behind, reinforced at the sides by collateral ligaments. Distally attaches to the trochlear notch margins and the annular ligament. Synovium lines the capsule and annular ligament; the fossae and annular ligament are extrasynovial.\n\nLigaments:\n- Ulnar collateral: anterior band (strongest) from the medial epicondyle to the sublime tubercle of the coronoid; posterior band from the olecranon to the sublime tubercle; thin transverse band whose groove holds the ulnar nerve.\n- Radial collateral: lateral epicondyle to the annular ligament.\n- Annular: attached to the front and back of the radial notch of the ulna; clasps the radial head and neck with no attachment to the radius.\n\nCarrying angle: forearm angles laterally from the arm in extension; more than 15 degrees in women, about 10 degrees in men; straightens in pronation. Cubitus valgus above 15, cubitus varus below 5. With the elbow flexed, the two epicondyles and olecranon tip form an equilateral triangle that fractures or dislocations distort."
@@ -6517,6 +7052,54 @@
      ],
      "answer": 1,
      "explanation": "In pronation the radius rotates around the fixed ulna, its shaft crossing in front so the distal radius ends up medial to the ulnar head. The ulna does not rotate in the annular ligament; the radial head does."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Scaphoid",
+      "Lunate",
+      "Trapezium",
+      "Triquetrum"
+     ],
+     "answer": 0,
+     "explanation": "The scaphoid is the lateral bone of the proximal row. It is the most commonly fractured carpal bone, and its proximal fragment risks avascular necrosis.",
+     "img": "images/anatomy/ue-11-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Capitate",
+      "Lunate",
+      "Scaphoid",
+      "Hamate"
+     ],
+     "answer": 1,
+     "explanation": "The lunate sits in the middle of the proximal row against the radius. It is the most commonly dislocated carpal bone and can press on the median nerve.",
+     "img": "images/anatomy/ue-11-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Capitate",
+      "Triquetrum",
+      "Hamate",
+      "Pisiform"
+     ],
+     "answer": 2,
+     "explanation": "The hamate is the medial bone of the distal row. Its hook can break from a club or bat handle and injure the deep branch of the ulnar nerve.",
+     "img": "images/anatomy/ue-11-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Trapezoid",
+      "Scaphoid",
+      "Capitate",
+      "Trapezium"
+     ],
+     "answer": 3,
+     "explanation": "The trapezium is the lateral bone of the distal row and forms the saddle-shaped first carpometacarpal joint with the thumb metacarpal.",
+     "img": "images/anatomy/ue-11-joints-quiz.svg"
     }
    ]
   },
@@ -6538,6 +7121,11 @@
     "Total claw with ape thumb results from combined median and ulnar injury at the wrist or a lower trunk (Klumpke) lesion; sensory testing tells them apart."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Nerve injury map",
+     "text": "Each yellow line is one nerve running from the arm (left) to the hand (right), and each red X is a common injury site. Under each X is what you see. A lesion knocks out everything supplied below it, so the same nerve gives a different picture at different levels.",
+     "img": "images/anatomy/ue-12-peripheral-neuropathy.svg"
+    },
     {
      "heading": "Types of peripheral neuropathy",
      "text": "- Medical: nerve effects of systemic disease, such as diabetic neuropathy.\n- Transection (acute): cut wounds, surgical injury, fractures, root avulsion from traction. Sudden loss of motor, sensory and vasomotor function.\n- Compression (chronic): gradual loss. Sensory: pins and needles, then reduced sensation, then numbness. Motor: weakness, wasting, atrophy.\n- Mechanical compression: nerve pressed against bone or by abnormal bone such as a cervical rib.\n- Entrapment: nerve passing through a muscle, under fibrous bands, or through a bony or fibro-osseous tunnel."
@@ -6789,6 +7377,54 @@
      ],
      "answer": 0,
      "explanation": "Sensory loss across several named nerve territories points to a spinal or root-level lesion, so the dermatome map should be checked. A single peripheral nerve covers only its own territory."
+    },
+    {
+     "q": "In the diagram, which deficit is labeled 2?",
+     "options": [
+      "Wrist drop with elbow extension kept",
+      "Finger drop without wrist drop",
+      "Ulnar claw",
+      "Hand of benediction"
+     ],
+     "answer": 1,
+     "explanation": "At the supinator only the posterior interosseous nerve is hit. ECRL is supplied above that point, so the wrist still extends but the fingers and thumb cannot extend at the MP joints.",
+     "img": "images/anatomy/ue-12-peripheral-neuropathy-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which deficit is labeled 1?",
+     "options": [
+      "Wrist drop with elbow extension largely kept",
+      "Finger drop without wrist drop",
+      "Ape thumb alone",
+      "Total claw"
+     ],
+     "answer": 0,
+     "explanation": "In the spiral groove the radial nerve has already supplied most of triceps, so elbow extension is nearly normal while the wrist and finger extensors are lost.",
+     "img": "images/anatomy/ue-12-peripheral-neuropathy-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which deficit is labeled 5?",
+     "options": [
+      "Hand of benediction",
+      "Numb lateral 3.5 digits with the palm spared",
+      "Ape thumb with no sensory loss",
+      "Milder ulnar claw"
+     ],
+     "answer": 2,
+     "explanation": "The recurrent branch is purely motor to the thenar muscles, so cutting it gives an ape thumb with normal skin sensation.",
+     "img": "images/anatomy/ue-12-peripheral-neuropathy-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which deficit is labeled 6?",
+     "options": [
+      "Marked claw of the ring and little fingers",
+      "Wrist drop",
+      "Ape thumb with no sensory loss",
+      "Milder ulnar claw (ulnar paradox)"
+     ],
+     "answer": 3,
+     "explanation": "A lesion at the elbow also paralyzes the medial half of FDP, so the IP joints are pulled into flexion less and the claw looks milder than with a wrist lesion.",
+     "img": "images/anatomy/ue-12-peripheral-neuropathy-quiz.svg"
     }
    ]
   },
@@ -6810,6 +7446,11 @@
     "The crural fascia forms the ankle retinacula and, with two septa and the interosseous membrane, divides the leg into anterior, lateral and posterior compartments."
    ],
    "notes": [
+    {
+     "heading": "Diagram: thigh cross-section and its compartments",
+     "text": "Anterior is up and medial is to the right. The fascia lata wraps the thigh and is thickened laterally as the iliotibial tract. Three septa run in to the femur and split the thigh into anterior (femoral nerve), medial (obturator nerve) and posterior (sciatic nerve) compartments; the dashed posterior septum is the poorly defined one. The great saphenous vein lies outside the fascia, in the superficial fat on the medial side.",
+     "img": "images/anatomy/ll-01-organization.svg"
+    },
     {
      "heading": "Big picture and dermatomes",
      "text": "- Built for support, walking and balance; stable but less mobile than the upper limb.\n- Lower limb bud rotates medially 90 degrees: tibial (preaxial) border medial, extensor surface anterior.\n- Antigravity muscles: gluteus maximus (hip extension), quadriceps (knee extension), gastrocnemius and soleus (plantarflexion).\n- Muscles act from above when the foot is off the ground and from below when standing (the origin moves toward the insertion, as in rising from a chair).\n- Dermatomes are twisted by limb growth and rotation. Neighbors overlap except along the axial line."
@@ -7065,6 +7706,54 @@
      ],
      "answer": 1,
      "explanation": "This is the small saphenous vein, which ends in the popliteal vein in the popliteal fossa. The great saphenous vein starts medially and ends in the femoral vein."
+    },
+    {
+     "q": "In the diagram, which compartment is labeled 2, and which nerve mainly supplies it?",
+     "options": [
+      "Anterior compartment, femoral nerve",
+      "Posterior compartment, sciatic nerve",
+      "Medial compartment, obturator nerve",
+      "Lateral compartment, common fibular nerve"
+     ],
+     "answer": 2,
+     "explanation": "Area 2 lies between the medial and posterior septa. It is the medial (adductor) compartment, supplied mainly by the obturator nerve.",
+     "img": "images/anatomy/ll-01-organization-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Iliotibial tract",
+      "Lateral intermuscular septum",
+      "Great saphenous vein",
+      "Sartorius"
+     ],
+     "answer": 0,
+     "explanation": "The thick band on the lateral side of the fascia lata is the iliotibial tract, the shared insertion of tensor fasciae latae and gluteus maximus.",
+     "img": "images/anatomy/ll-01-organization-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Small saphenous vein",
+      "Femoral vein",
+      "Profunda femoris vein",
+      "Great saphenous vein"
+     ],
+     "answer": 3,
+     "explanation": "This vein sits in the superficial fat on the medial thigh, outside the fascia lata. That is the great saphenous vein on its way to the saphenous opening.",
+     "img": "images/anatomy/ll-01-organization-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Medial intermuscular septum",
+      "Lateral intermuscular septum",
+      "Posterior intermuscular septum",
+      "Iliotibial tract"
+     ],
+     "answer": 1,
+     "explanation": "The lateral septum is the thickest one. It runs from the iliotibial tract to the linea aspera and separates the anterior and posterior compartments.",
+     "img": "images/anatomy/ll-01-organization-quiz.svg"
     }
    ]
   },
@@ -7086,6 +7775,11 @@
     "Osgood-Schlatter disease, transverse patellar fracture and psoas abscess are the key clinical problems of this region."
    ],
    "notes": [
+    {
+     "heading": "Diagram: femoral triangle (NAVeL)",
+     "text": "This is the right groin seen from the front, so lateral is on the left. The triangle is bounded by the inguinal ligament above, sartorius laterally and adductor longus medially, with its apex where sartorius crosses adductor longus. From lateral to medial read NAVeL: femoral nerve, artery, vein, then the empty space of the femoral canal with its lymph node. Notice the nerve lies outside the femoral sheath while the artery, vein and canal are inside it.",
+     "img": "images/anatomy/ll-02-anterior-thigh.svg"
+    },
     {
      "heading": "Skin nerves of the front of the thigh",
      "text": "- Ilioinguinal: through the superficial ring; root of penis, front of scrotum, small area of upper medial thigh.\n- Femoral branch of genitofemoral: enters the femoral sheath, then supplies skin over the femoral triangle.\n- Lateral femoral cutaneous: under the inguinal ligament 2 to 3 cm medial to the ASIS; anterior and lateral thigh. Entrapment = meralgia paresthetica (pain and numbness of the lateral thigh; obesity, diabetes, pregnancy).\n- Intermediate and medial femoral cutaneous nerves: anterior branches of the femoral nerve."
@@ -7353,6 +8047,54 @@
      ],
      "answer": 4,
      "explanation": "The apex of the femoral triangle, where sartorius crosses adductor longus, opens into the adductor canal, and the femoral artery enters it deep to sartorius. The femoral canal is the medial sheath compartment near the ligament."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Femoral nerve",
+      "Femoral branch of genitofemoral nerve",
+      "Lateral femoral cutaneous nerve",
+      "Obturator nerve"
+     ],
+     "answer": 0,
+     "explanation": "The most lateral structure in the triangle, lying outside the femoral sheath and fanning into branches, is the femoral nerve.",
+     "img": "images/anatomy/ll-02-anterior-thigh-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Femoral artery",
+      "Great saphenous vein",
+      "Femoral vein",
+      "Profunda femoris artery"
+     ],
+     "answer": 2,
+     "explanation": "Structure 6 sits medial to the artery and lateral to the femoral canal inside the sheath, so it is the femoral vein.",
+     "img": "images/anatomy/ll-02-anterior-thigh-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Adductor canal",
+      "Saphenous opening",
+      "Deep inguinal ring",
+      "Femoral canal"
+     ],
+     "answer": 3,
+     "explanation": "The most medial compartment of the femoral sheath is the femoral canal. It holds a deep inguinal node (Cloquet's node) and is the path of a femoral hernia.",
+     "img": "images/anatomy/ll-02-anterior-thigh-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Pectineus",
+      "Adductor longus",
+      "Gracilis",
+      "Sartorius"
+     ],
+     "answer": 1,
+     "explanation": "The lateral edge of adductor longus forms the medial border of the femoral triangle.",
+     "img": "images/anatomy/ll-02-anterior-thigh-quiz.svg"
     }
    ]
   },
@@ -7373,6 +8115,11 @@
     "Adductor canal block numbs the medial and front of the knee for postoperative pain; obturator neurectomy and adductor tenotomy relieve adductor spasm in spastic paraplegia."
    ],
    "notes": [
+    {
+     "heading": "Diagram: adductor canal in cross-section",
+     "text": "Anterior is up and medial is to the right. The canal is a triangular gap with vastus medialis as its anterolateral wall, the adductors as its posterior wall and a fascial roof covered by sartorius. Inside, the femoral vein lies behind the femoral artery, the saphenous nerve sits in front of the artery as it crosses from lateral to medial, and the nerve to vastus medialis lies lateral to the artery.",
+     "img": "images/anatomy/ll-03-medial-thigh.svg"
+    },
     {
      "heading": "Muscles",
      "text": "- Gracilis: inferior pubic and ischial ramus to upper medial tibia (pes anserinus, behind sartorius). Obturator nerve. Adducts the hip, flexes the knee, medially rotates the leg. Segmental supply from medial circumflex, profunda and femoral arteries; usable as a flap, e.g. perineal reconstruction.\n- Adductor longus: round tendon from the body of the pubis to the middle third of the linea aspera. Obturator nerve. Strong adductor. Strain of its origin in horse riders (rider's strain).\n- Adductor brevis: body and inferior ramus of pubis, deep to pectineus and adductor longus, to the upper linea aspera. Obturator nerve. Adducts and helps flex the hip.\n- Adductor magnus: largest and deepest. Adductor part from the ischiopubic ramus to the gluteal tuberosity, linea aspera and medial supracondylar line (obturator nerve, adducts). Hamstring part from the ischial tuberosity to the adductor tubercle (tibial division of sciatic, extends the hip).\n- Adductor hiatus: gap between the two parts for the femoral vessels. Four openings along the linea aspera for profunda femoris and its perforators.\n- Obturator externus: obturator membrane and surrounding bone, behind the femoral neck to the trochanteric fossa. Posterior division of the obturator nerve. Lateral rotator."
@@ -7620,6 +8367,54 @@
      ],
      "answer": 4,
      "explanation": "In the adductor canal the saphenous nerve crosses the femoral artery from lateral to medial before piercing the roof. The nerve to vastus medialis stays lateral to the artery."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Gracilis",
+      "Sartorius",
+      "Rectus femoris",
+      "Adductor magnus"
+     ],
+     "answer": 1,
+     "explanation": "Sartorius covers the roof of the adductor canal, which is why it is also called the subsartorial canal.",
+     "img": "images/anatomy/ll-03-medial-thigh-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Nerve to vastus medialis",
+      "Anterior division of obturator nerve",
+      "Saphenous nerve",
+      "Medial femoral cutaneous nerve"
+     ],
+     "answer": 2,
+     "explanation": "The saphenous nerve crosses in front of the femoral artery from lateral to medial in the canal, then pierces the roof to join the great saphenous vein.",
+     "img": "images/anatomy/ll-03-medial-thigh-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Femoral vein",
+      "Great saphenous vein",
+      "Femoral artery",
+      "Profunda femoris vein"
+     ],
+     "answer": 0,
+     "explanation": "In the adductor canal the femoral vein lies behind (posterior to) the femoral artery.",
+     "img": "images/anatomy/ll-03-medial-thigh-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Saphenous nerve",
+      "Femoral nerve trunk",
+      "Posterior division of obturator nerve",
+      "Nerve to vastus medialis"
+     ],
+     "answer": 3,
+     "explanation": "The small nerve next to the vastus medialis wall, lateral to the artery, is the nerve to vastus medialis.",
+     "img": "images/anatomy/ll-03-medial-thigh-quiz.svg"
     }
    ]
   },
@@ -7640,6 +8435,11 @@
     "Piriformis syndrome compresses the sciatic nerve and mimics a disc herniation; a sciatic block is given a few cm below the midpoint of a line from PSIS to greater trochanter."
    ],
    "notes": [
+    {
+     "heading": "Diagram: piriformis as the key landmark",
+     "text": "This is the right buttock from behind, so medial (sacrum) is on the left. Only the superior gluteal nerve and vessels leave the greater sciatic foramen above piriformis; the pudendal nerve, inferior gluteal nerve and sciatic nerve all come out below it. The sciatic nerve then runs down midway between the ischial tuberosity and the greater trochanter. The shaded upper lateral quadrant is the safe site for intramuscular injections.",
+     "img": "images/anatomy/ll-04-gluteal.svg"
+    },
     {
      "heading": "Skin nerves and cluneal entrapment",
      "text": "- Upper front: subcostal (T12) and iliohypogastric (L1).\n- Upper back: superior cluneal nerves (posterior rami L1 to L3) and middle cluneal (upper sacral posterior rami).\n- Lower front: posterior branch of the lateral femoral cutaneous nerve.\n- Lower back: inferior cluneal nerves from the posterior femoral cutaneous nerve and S2, S3 perforating branches.\n- Superior cluneal nerve entrapment: the nerve is pinched in a tunnel of iliac crest and thoracolumbar fascia, giving low back pain into the upper buttock. A cluneal block both diagnoses and treats it."
@@ -7907,6 +8707,54 @@
      ],
      "answer": 4,
      "explanation": "The posterior femoral cutaneous nerve carries S2 and S3, the same segments as pelvic parasympathetics, so pelvic pain can be referred along the back of the thigh. The obturator nerve refers hip pain to the medial thigh and knee."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Inferior gluteal nerve",
+      "Superior gluteal nerve",
+      "Pudendal nerve",
+      "Posterior femoral cutaneous nerve"
+     ],
+     "answer": 1,
+     "explanation": "It is the only nerve shown passing above piriformis, so it is the superior gluteal nerve, which supplies gluteus medius, minimus and tensor fasciae latae.",
+     "img": "images/anatomy/ll-04-gluteal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Piriformis",
+      "Gluteus minimus",
+      "Obturator internus",
+      "Quadratus femoris"
+     ],
+     "answer": 0,
+     "explanation": "This muscle runs from the front of the sacrum to the top of the greater trochanter and divides the foramen into above and below compartments: piriformis.",
+     "img": "images/anatomy/ll-04-gluteal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Sciatic nerve",
+      "Pudendal nerve",
+      "Nerve to quadratus femoris",
+      "Inferior gluteal nerve"
+     ],
+     "answer": 3,
+     "explanation": "Structure 4 leaves below piriformis and fans into branches between the pudendal and sciatic nerves; it is the inferior gluteal nerve, which supplies gluteus maximus.",
+     "img": "images/anatomy/ll-04-gluteal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, the shaded area labeled 8 is the preferred site for gluteal injections. Which quadrant is it?",
+     "options": [
+      "Upper medial quadrant",
+      "Lower lateral quadrant",
+      "Upper lateral quadrant",
+      "Lower medial quadrant"
+     ],
+     "answer": 2,
+     "explanation": "Injections go in the upper lateral quadrant, where the muscle is thick and the sciatic nerve is far away.",
+     "img": "images/anatomy/ll-04-gluteal-quiz.svg"
     }
    ]
   },
@@ -7928,6 +8776,11 @@
     "Popliteal nodes lie near the end of the small saphenous vein, drain the lateral foot and back of the leg, and send lymph to deep inguinal nodes."
    ],
    "notes": [
+    {
+     "heading": "Diagram: popliteal fossa borders and contents",
+     "text": "This is the right knee from behind, so medial is on the left. The diamond is bounded by biceps femoris (superolateral), semimembranosus and semitendinosus (superomedial) and the two heads of gastrocnemius below. The tibial nerve runs straight down the middle and is most superficial, the popliteal vein is next, and the popliteal artery is deepest, entering medial to the nerve and leaving lateral to it. The common fibular nerve follows biceps out to the neck of the fibula.",
+     "img": "images/anatomy/ll-05-posterior-thigh-popliteal.svg"
+    },
     {
      "heading": "Hamstring muscles",
      "text": "- Shared features: ischial tuberosity origin, insertion on a leg bone, tibial division of sciatic, cross hip and knee (extend hip, flex knee). With the knee flexed, biceps laterally rotates and the semi muscles medially rotate the tibia.\n- Skin of the back of the thigh: posterior femoral cutaneous nerve.\n- Semimembranosus: lateral ischial tuberosity to the back of the medial tibial condyle. Three expansions: one deep to the tibial collateral ligament (with a bursa), the oblique popliteal ligament, and the fascia over popliteus.\n- Semitendinosus: medial ischial tuberosity with the long head of biceps; cord-like tendon to the upper medial tibia behind gracilis.\n- Biceps femoris: long head with semitendinosus (tibial division); short head from the linea aspera and lateral supracondylar line (common fibular division, not a true hamstring). Single tendon to the head of the fibula."
@@ -8187,6 +9040,54 @@
      ],
      "answer": 4,
      "explanation": "Biceps femoris forms the superolateral border; the lateral head of gastrocnemius and plantaris form the inferolateral border. Semimembranosus and semitendinosus form the superomedial border."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Semimembranosus",
+      "Biceps femoris",
+      "Lateral head of gastrocnemius",
+      "Plantaris"
+     ],
+     "answer": 1,
+     "explanation": "Biceps femoris forms the superolateral border of the popliteal fossa and inserts on the head of the fibula.",
+     "img": "images/anatomy/ll-05-posterior-thigh-popliteal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Tibial nerve",
+      "Common fibular nerve",
+      "Sural nerve",
+      "Popliteal artery"
+     ],
+     "answer": 0,
+     "explanation": "The tibial nerve is the larger branch of the sciatic nerve; it runs straight down the middle of the fossa and is its most superficial main content.",
+     "img": "images/anatomy/ll-05-posterior-thigh-popliteal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Popliteal vein",
+      "Small saphenous vein",
+      "Tibial nerve",
+      "Popliteal artery"
+     ],
+     "answer": 3,
+     "explanation": "The popliteal artery is the deepest content of the fossa; it enters medial to the tibial nerve and ends lateral to it.",
+     "img": "images/anatomy/ll-05-posterior-thigh-popliteal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Tibial nerve",
+      "Sural nerve",
+      "Common fibular nerve",
+      "Saphenous nerve"
+     ],
+     "answer": 2,
+     "explanation": "The common fibular nerve follows the biceps tendon to the lateral angle and winds around the neck of the fibula.",
+     "img": "images/anatomy/ll-05-posterior-thigh-popliteal-quiz.svg"
     }
    ]
   },
@@ -8208,6 +9109,11 @@
     "Achilles rupture gives a snap on push-off, a palpable gap and a positive Thompson test; tennis leg is a partial tear of the medial head of gastrocnemius."
    ],
    "notes": [
+    {
+     "heading": "Diagram: superficial and deep calf layers",
+     "text": "Both panels show the right leg from behind, medial on the left. On the left, gastrocnemius covers soleus, and both end in the calcaneal tendon on the heel. On the right, with those removed, popliteus crosses the back of the knee, then flexor digitorum longus sits on the tibial (medial) side, flexor hallucis longus on the fibular (lateral) side and tibialis posterior between them. The tibial nerve and posterior tibial artery run down on tibialis posterior between the two long flexors.",
+     "img": "images/anatomy/ll-06-posterior-leg.svg"
+    },
     {
      "heading": "Superficial veins and cutaneous nerves",
      "text": "- Great saphenous vein: from the medial end of the dorsal venous arch, in front of the medial malleolus, obliquely across the lower medial tibia, then up its medial border to behind the knee. The saphenous nerve runs right beside it, so it can be hurt when the vein is cut down on.\n- Small saphenous vein: from the lateral end of the arch, behind the lateral malleolus, along the lateral side of the calcaneal tendon, then up the midline between the gastrocnemius heads to drain into the popliteal vein. The sural nerve travels with it; surgeons follow the pair into the popliteal fossa.\n- Saphenous nerve (femoral): medial leg and medial foot border up to the first MTP; infrapatellar branch over the patellar ligament. Can be trapped where it leaves the adductor canal.\n- Lateral cutaneous nerve of the calf (common fibular): upper anterior and lateral leg.\n- Posterior femoral cutaneous nerve: back of the leg down to mid-calf.\n- Sural nerve (tibial): lower half of the calf and the lateral foot border to the tip of the little toe.\n- Sural communicating branch (common fibular): helps supply the back and lateral calf."
@@ -8463,6 +9369,54 @@
      ],
      "answer": 1,
      "explanation": "The small saphenous vein ascends between the gastrocnemius heads with the sural nerve and is used as a guide into the popliteal fossa. The great saphenous vein and saphenous nerve run on the medial side."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Soleus",
+      "Plantaris",
+      "Popliteus",
+      "Tibialis posterior"
+     ],
+     "answer": 0,
+     "explanation": "Soleus lies deep to gastrocnemius and shows below and beside it; it joins gastrocnemius in the calcaneal tendon.",
+     "img": "images/anatomy/ll-06-posterior-leg-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Plantaris",
+      "Soleus",
+      "Popliteus",
+      "Biceps femoris"
+     ],
+     "answer": 2,
+     "explanation": "Popliteus runs obliquely from the lateral femoral condyle to the back of the tibia above the soleal line; it unlocks the knee.",
+     "img": "images/anatomy/ll-06-posterior-leg-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Flexor digitorum longus",
+      "Flexor hallucis longus",
+      "Tibialis posterior",
+      "Fibularis longus"
+     ],
+     "answer": 1,
+     "explanation": "The deep muscle arising from the fibula on the lateral side is flexor hallucis longus, the strongest of the deep group.",
+     "img": "images/anatomy/ll-06-posterior-leg-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Tibialis posterior",
+      "Flexor hallucis longus",
+      "Tibialis anterior",
+      "Flexor digitorum longus"
+     ],
+     "answer": 3,
+     "explanation": "The deep muscle on the medial, tibial side is flexor digitorum longus, which arises from the tibia below the soleal line.",
+     "img": "images/anatomy/ll-06-posterior-leg-quiz.svg"
     }
    ]
   },
@@ -8484,6 +9438,11 @@
     "Flexible flatfoot comes from lax ligaments and is flat only on weight-bearing; rigid flatfoot is flat even at rest and often reflects bone deformity or tibialis posterior failure."
    ],
    "notes": [
+    {
+     "heading": "Diagram: plantar nerves and arch",
+     "text": "The sole of a right foot, seen from below, with the big toe on the right. The tibial nerve enters behind the medial malleolus and splits into a medial plantar nerve that runs along the big-toe side and a lateral plantar nerve that crosses toward the fifth metatarsal base. The lateral plantar artery runs with it, nearer the edge, then turns medially as the plantar arch. The colors show the skin each nerve covers, so the medial plantar takes the medial three and a half toes.",
+     "img": "images/anatomy/ll-07-sole-of-foot.svg"
+    },
     {
      "heading": "Skin, fascia and heel pain",
      "text": "- Skin: thick, creased, firmly bound to the plantar aponeurosis for grip. Fat is divided by fibrous septa into pockets under pressure, forming a heel shock absorber.\n- Cutaneous supply: medial calcaneal branches of tibial (heel); medial plantar (medial sole, medial 3.5 toes to the nail beds); lateral plantar (lateral sole, lateral 1.5 toes); saphenous (medial border); sural (lateral heel and lateral border).\n- Plantar aponeurosis: thick central deep fascia from the medial calcaneal tubercle, fanning into a band for each toe that blends with the fibrous flexor sheaths. Septa from its edges reach the first and fifth metatarsals.\n- Plantar fasciitis: repeated strain makes micro-tears; common in middle age and in people on their feet a lot (athletes, soldiers, poor shoes). Pain on the first steps out of bed; tenderest at the medial calcaneal tubercle.\n- Calcaneal spur: bone forms where the fascia pulls on the calcaneus; a pointed outgrowth on X-ray, with or without fasciitis."
@@ -8738,6 +9697,54 @@
      ],
      "answer": 1,
      "explanation": "A calcaneal spur is an osteophyte that forms where the plantar fascia pulls on the calcaneus and may occur with plantar fasciitis. A fabella is a sesamoid in the lateral head of gastrocnemius at the knee."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Medial plantar nerve",
+      "Lateral plantar nerve",
+      "Saphenous nerve",
+      "Deep fibular nerve"
+     ],
+     "answer": 0,
+     "explanation": "The medial plantar nerve runs forward along the medial side of the sole and supplies skin of the medial three and a half toes.",
+     "img": "images/anatomy/ll-07-sole-of-foot-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Medial plantar nerve",
+      "Sural nerve",
+      "Lateral plantar nerve",
+      "Tibial nerve"
+     ],
+     "answer": 2,
+     "explanation": "The lateral plantar nerve crosses the sole obliquely toward the fifth metatarsal base and supplies the lateral one and a half toes.",
+     "img": "images/anatomy/ll-07-sole-of-foot-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Lateral plantar artery",
+      "Medial plantar artery",
+      "Arcuate artery",
+      "Plantar arch"
+     ],
+     "answer": 3,
+     "explanation": "The plantar arch is the lateral plantar artery turning medially across the metatarsal bases, joined by the dorsalis pedis in the first intermetatarsal space.",
+     "img": "images/anatomy/ll-07-sole-of-foot-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Sural nerve",
+      "Medial calcaneal branches",
+      "Medial plantar nerve",
+      "Saphenous nerve"
+     ],
+     "answer": 1,
+     "explanation": "Medial calcaneal branches of the tibial nerve supply the skin of the heel.",
+     "img": "images/anatomy/ll-07-sole-of-foot-quiz.svg"
     }
    ]
   },
@@ -8759,6 +9766,11 @@
     "Necrotizing fasciitis spreads quickly along fascial planes and may require amputation when it outruns treatment."
    ],
    "notes": [
+    {
+     "heading": "Diagram: leg cross-section",
+     "text": "A slice through the middle of a right leg, front at the top. The anterior compartment (peach) sits in front of the interosseous membrane, with the anterior tibial artery and deep fibular nerve lying on the membrane. The lateral compartment (green) wraps the fibula and holds fibularis longus, fibularis brevis and the superficial fibular nerve. The gray area behind is the posterior compartment.",
+     "img": "images/anatomy/ll-08-anterior-lateral-leg-dorsum.svg"
+    },
     {
      "heading": "Skin of the anterior leg and dorsum",
      "text": "- Saphenous nerve (femoral): medial part of the front of the leg.\n- Lateral cutaneous nerve of the calf (common fibular): upper anterior and lateral leg.\n- Superficial fibular nerve: the rest of the anterolateral leg and most of the dorsum of the foot.\n- Sural nerve: lateral edge of the dorsum and the fifth toe.\n- Deep fibular nerve: only the web between the first and second toes.\n\nThe dorsum has little subcutaneous fat, so its veins are easy to see."
@@ -9014,6 +10026,54 @@
      ],
      "answer": 3,
      "explanation": "Slap gait comes from weak, not paralyzed, dorsiflexors, so the foot slaps down after heel strike. Steppage gait, with exaggerated hip and knee lift, comes from complete paralysis."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Tibialis anterior",
+      "Extensor digitorum longus",
+      "Tibialis posterior",
+      "Fibularis tertius"
+     ],
+     "answer": 0,
+     "explanation": "Tibialis anterior lies right against the lateral surface of the tibia in the anterior compartment.",
+     "img": "images/anatomy/ll-08-anterior-lateral-leg-dorsum-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Anterior tibial artery",
+      "Superficial fibular nerve",
+      "Tibial nerve",
+      "Deep fibular nerve"
+     ],
+     "answer": 3,
+     "explanation": "The deep fibular nerve runs on the interosseous membrane beside the anterior tibial artery and supplies the anterior compartment.",
+     "img": "images/anatomy/ll-08-anterior-lateral-leg-dorsum-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Fibularis brevis",
+      "Fibularis longus",
+      "Extensor digitorum longus",
+      "Soleus"
+     ],
+     "answer": 1,
+     "explanation": "Fibularis longus is the superficial muscle of the lateral compartment; brevis lies deeper against the fibula.",
+     "img": "images/anatomy/ll-08-anterior-lateral-leg-dorsum-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Deep fibular nerve",
+      "Sural nerve",
+      "Superficial fibular nerve",
+      "Saphenous nerve"
+     ],
+     "answer": 2,
+     "explanation": "The superficial fibular nerve runs in the lateral compartment between the fibularis muscles and supplies both of them.",
+     "img": "images/anatomy/ll-08-anterior-lateral-leg-dorsum-quiz.svg"
     }
    ]
   },
@@ -9035,6 +10095,11 @@
     "Posterior hip dislocation (dashboard injury) leaves the limb medially rotated and can injure the sciatic nerve; congenital dysplasia shows limited abduction, a short limb and a Trendelenburg sign."
    ],
    "notes": [
+    {
+     "heading": "Diagram: blood supply to the femoral head",
+     "text": "A front view of a right hip. The medial and lateral circumflex femoral arteries ring the base of the neck, and retinacular arteries climb along the neck to the head; the dashed part runs behind the neck. A femoral neck fracture tears these retinacular vessels, which is why the head can die. The small artery in the ligament of the head, from the obturator artery, matters mainly in young children.",
+     "img": "images/anatomy/ll-09-hip-joint.svg"
+    },
     {
      "heading": "Femoral neck angles",
      "text": "- Angle of inclination: between the neck and shaft, usually 115-135 degrees. Widest at birth (about 135), about 125 in adult men, smaller in women because of the wider pelvis and more oblique femur.\n- Angle of torsion: the forward tilt of the neck relative to the line across the back of the femoral condyles; about 15 degrees in adults.\n- Coxa vara: angle under 125; the shaft swings toward the midline. Mild shortening, limited abduction, positive Trendelenburg sign; bilateral cases waddle like bilateral hip dysplasia.\n- Coxa valga: angle over 125; the shaft swings away from the midline.\n- More anteversion: toe-in (pigeon-toed) gait. Retroversion: toe-out gait.\n- Slipped capital femoral epiphysis (SCFE): ages 10-17. The head epiphysis slides off the neck through an injured growth plate after acute trauma or repeated shear, especially with the thigh abducted and laterally rotated. Often slow, producing progressive coxa vara; can cause avascular necrosis. Early complaint is hip ache that may be felt in the knee."
@@ -9290,6 +10355,54 @@
      ],
      "answer": 1,
      "explanation": "An intertrochanteric fracture runs between the greater and lesser trochanters, outside the capsule. A femoral neck fracture lies within the capsule closer to the head."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Retinacular arteries",
+      "Artery of the ligament of the head",
+      "Obturator artery",
+      "Superior gluteal artery"
+     ],
+     "answer": 0,
+     "explanation": "Retinacular arteries run up the femoral neck under the capsule's reflected fibers and are the main adult supply to the head.",
+     "img": "images/anatomy/ll-09-hip-joint-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Lateral circumflex femoral artery",
+      "Obturator artery",
+      "Femoral artery",
+      "Medial circumflex femoral artery"
+     ],
+     "answer": 3,
+     "explanation": "The medial circumflex femoral artery passes behind the neck and gives most of the retinacular branches to the head.",
+     "img": "images/anatomy/ll-09-hip-joint-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Acetabular labrum",
+      "Ligament of the head",
+      "Iliofemoral ligament",
+      "Transverse acetabular ligament"
+     ],
+     "answer": 1,
+     "explanation": "The ligament of the head runs from the fovea to the acetabular notch and carries a small branch of the obturator artery.",
+     "img": "images/anatomy/ll-09-hip-joint-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Joint capsule",
+      "Iliofemoral ligament",
+      "Acetabular labrum",
+      "Lunate surface"
+     ],
+     "answer": 2,
+     "explanation": "The acetabular labrum is the fibrocartilage rim that deepens the socket.",
+     "img": "images/anatomy/ll-09-hip-joint-quiz.svg"
     }
    ]
   },
@@ -9311,6 +10424,11 @@
     "A Baker's cyst is a popliteal swelling, usually an enlarged gastrocnemius or semimembranosus bursa linked to the joint, that follows chronic effusion and can press on popliteal structures."
    ],
    "notes": [
+    {
+     "heading": "Diagram: tibial plateau from above",
+     "text": "The top of a right tibia with the femur removed, front at the top. The medial meniscus is C-shaped and fused to the medial collateral ligament, so it moves less and tears more. The lateral meniscus is nearly a ring, and the lateral collateral ligament stands apart from it on the head of the fibula. The ACL attaches in front between the menisci and the PCL attaches behind.",
+     "img": "images/anatomy/ll-10-knee-joint.svg"
+    },
     {
      "heading": "Alignment: Q-angle, varum and valgum",
      "text": "- The femur runs obliquely down the thigh while the tibia is nearly vertical, so the two meet at an angle at the knee.\n- Q-angle: line from the ASIS to the middle of the patella, and a line from the middle of the patella through the tibial tuberosity. About 14 degrees in men, about 17 in women (wider pelvis).\n- Genu varum (bowleg): small Q-angle; excess load on the medial compartment, leading to medial osteoarthritis.\n- Genu valgum (knock-knee): Q-angle above about 17; excess load on the lateral meniscus and lateral condyles, leading to lateral osteoarthritis.\n- Chondromalacia patellae (runner's knee): wear of the patellar cartilage causing anterior knee pain on stairs, in young adults and more in women; linked to a high Q-angle, overuse and direct trauma."
@@ -9566,6 +10684,54 @@
      ],
      "answer": 3,
      "explanation": "A bipartite patella is a patella made of two pieces, a normal variant that should not be mistaken for a fracture. A fabella is a sesamoid behind the knee in the lateral head of gastrocnemius."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Medial meniscus",
+      "Lateral meniscus",
+      "Medial collateral ligament",
+      "Infrapatellar fat pad"
+     ],
+     "answer": 0,
+     "explanation": "The medial meniscus is the C-shaped one, firmly attached to the MCL.",
+     "img": "images/anatomy/ll-10-knee-joint-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Posterior cruciate ligament",
+      "Patellar ligament",
+      "Anterior cruciate ligament",
+      "Transverse ligament of the knee"
+     ],
+     "answer": 2,
+     "explanation": "The ACL attaches to the anterior intercondylar area and stops the tibia sliding forward on the femur.",
+     "img": "images/anatomy/ll-10-knee-joint-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Popliteus tendon",
+      "Lateral collateral ligament",
+      "Biceps femoris tendon",
+      "Iliotibial tract"
+     ],
+     "answer": 1,
+     "explanation": "The LCL is a round cord to the fibular head, separate from the capsule and lateral meniscus.",
+     "img": "images/anatomy/ll-10-knee-joint-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Anterior cruciate ligament",
+      "Oblique popliteal ligament",
+      "Arcuate popliteal ligament",
+      "Posterior cruciate ligament"
+     ],
+     "answer": 3,
+     "explanation": "The PCL attaches to the posterior intercondylar area and stops the tibia sliding backward.",
+     "img": "images/anatomy/ll-10-knee-joint-quiz.svg"
     }
    ]
   },
@@ -9587,6 +10753,11 @@
     "Clubfoot (talipes equinovarus) combines a plantar flexed ankle, an inverted subtalar joint and an adducted forefoot, and affects boys about twice as often."
    ],
    "notes": [
+    {
+     "heading": "Diagram: ankle ligaments",
+     "text": "The left panel is the outside of a right ankle and the right panel is the inside. Laterally, three bands leave the lateral malleolus: anterior talofibular, calcaneofibular and posterior talofibular. In an inversion sprain the anterior talofibular tears first and the calcaneofibular next. Medially, the strong deltoid ligament fans from the medial malleolus down to the navicular, spring ligament, sustentaculum tali and talus.",
+     "img": "images/anatomy/ll-11-ankle-foot-joints.svg"
+    },
     {
      "heading": "Ankle joint and its ligaments",
      "text": "- Talocrural joint: synovial modified hinge, surfaces covered with hyaline cartilage. Weight passes between the upper trochlear surface of the talus and the lower tibia; the malleoli clasp the talus sides (mortise and tenon).\n- Capsule: attached to the articular margins, except in front where it reaches the neck of the talus.\n- Deltoid (medial) ligament: strong triangle; apex on the medial malleolus, base along the medial talar tubercle, sustentaculum tali, spring ligament and navicular tuberosity.\n- Lateral ligament: three bands from the lateral malleolus. Anterior and posterior talofibular go to the talus; calcaneofibular goes to the calcaneus.\n- Distal tibiofibular syndesmosis: fibrous joint between the lower tibia and fibula, held by the anterior-inferior, posterior-inferior and transverse tibiofibular ligaments; key to keeping the mortise tight.\n- Axis is transverse. Blood: anterior tibial, posterior tibial and fibular arteries. Nerves: deep fibular and tibial.\n- Dorsiflexion: tibialis anterior, helped by EHL, EDL, fibularis tertius. Plantar flexion: gastrocnemius and soleus, helped by tibialis posterior, FHL, FDL."
@@ -9850,6 +11021,54 @@
      ],
      "answer": 2,
      "explanation": "Adding a posterior distal tibial fragment to a bimalleolar fracture makes it trimalleolar. A Jones fracture is in the fifth metatarsal, not the ankle."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Anterior talofibular ligament",
+      "Calcaneofibular ligament",
+      "Posterior talofibular ligament",
+      "Bifurcate ligament"
+     ],
+     "answer": 0,
+     "explanation": "The anterior talofibular ligament runs forward from the lateral malleolus to the talus and is the first to tear in an inversion sprain.",
+     "img": "images/anatomy/ll-11-ankle-foot-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Posterior talofibular ligament",
+      "Long plantar ligament",
+      "Calcaneofibular ligament",
+      "Anterior talofibular ligament"
+     ],
+     "answer": 2,
+     "explanation": "The calcaneofibular ligament runs down and back from the tip of the lateral malleolus to the calcaneus.",
+     "img": "images/anatomy/ll-11-ankle-foot-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Spring ligament",
+      "Deltoid ligament",
+      "Medial collateral ligament",
+      "Short plantar ligament"
+     ],
+     "answer": 1,
+     "explanation": "The deltoid ligament is the strong medial fan from the medial malleolus; it tears in eversion sprains.",
+     "img": "images/anatomy/ll-11-ankle-foot-joints-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Long plantar ligament",
+      "Deltoid ligament",
+      "Interosseous talocalcaneal ligament",
+      "Spring ligament"
+     ],
+     "answer": 3,
+     "explanation": "The spring (plantar calcaneonavicular) ligament runs from the sustentaculum tali to the navicular and supports the talar head.",
+     "img": "images/anatomy/ll-11-ankle-foot-joints-quiz.svg"
     }
    ]
   },

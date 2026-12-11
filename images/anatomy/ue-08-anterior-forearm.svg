@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400.0" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Right forearm cross-section (mid-forearm)</text>
+<text x="20" y="548" font-size="18" text-anchor="start" font-weight="normal" fill="#4a5563" font-style="italic">Anterior is up; lateral (radius side) is left</text>
+<ellipse cx="400" cy="310" rx="235" ry="205" fill="#fdf3ec" stroke="#8c7b6b" stroke-width="2.5"/>
+<ellipse cx="255" cy="405" rx="52" ry="40" fill="#f8d3c3" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="400" cy="450" rx="72" ry="36" fill="#f8d3c3" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="548" cy="425" rx="50" ry="34" fill="#f8d3c3" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="400" cy="388" rx="56" ry="20" fill="#f8d3c3" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="208" cy="260" rx="44" ry="44" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<ellipse cx="300" cy="168" rx="40" ry="32" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<ellipse cx="565" cy="205" rx="52" ry="38" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<ellipse cx="425" cy="210" rx="76" ry="36" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<ellipse cx="318" cy="283" rx="40" ry="28" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<ellipse cx="505" cy="285" rx="64" ry="40" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<line x1="335" y1="345" x2="480" y2="350" stroke="#6f6f6f" stroke-width="4"/>
+<ellipse cx="300" cy="343" rx="38" ry="30" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="512" cy="350" rx="34" ry="32" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<circle cx="408" cy="258" r="11" fill="#d79b00" stroke="#8a6400" stroke-width="1.5"/>
+<circle cx="548" cy="240" r="8" fill="#c0392b" stroke="#7a1f16" stroke-width="1.5"/>
+<circle cx="572" cy="243" r="8" fill="#d79b00" stroke="#8a6400" stroke-width="1.5"/>
+<circle cx="262" cy="226" r="8" fill="#c0392b" stroke="#7a1f16" stroke-width="1.5"/>
+<circle cx="246" cy="208" r="6" fill="#d79b00" stroke="#8a6400" stroke-width="1.5"/>
+<circle cx="400" cy="333" r="6" fill="#d79b00" stroke="#8a6400" stroke-width="1.5"/>
+<circle cx="414" cy="333" r="6" fill="#c0392b" stroke="#7a1f16" stroke-width="1.5"/>
+<line x1="200" y1="240" x2="120" y2="200" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="200" cy="240" r="3" fill="#1b2430"/>
+<text x="114" y="196.0" font-size="19" text-anchor="end" fill="#1b2430">Brachio-</text>
+<text x="114" y="217.0" font-size="19" text-anchor="end" fill="#1b2430">radialis</text>
+<line x1="262" y1="226" x2="150" y2="120" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="262" cy="226" r="3" fill="#1b2430"/>
+<text x="144" y="116.0" font-size="19" text-anchor="end" fill="#1b2430">Radial</text>
+<text x="144" y="137.0" font-size="19" text-anchor="end" fill="#1b2430">artery</text>
+<line x1="300" y1="160" x2="230" y2="95" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="160" r="3" fill="#1b2430"/>
+<text x="224" y="101.5" font-size="19" text-anchor="end" fill="#1b2430">FCR</text>
+<line x1="470" y1="195" x2="600" y2="120" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="470" cy="195" r="3" fill="#1b2430"/>
+<text x="606" y="126.5" font-size="19" text-anchor="start" fill="#1b2430">FDS</text>
+<line x1="404" y1="250" x2="400" y2="92" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="404" cy="250" r="3" fill="#1b2430"/>
+<text x="400" y="86.0" font-size="19" text-anchor="middle" fill="#1b2430">Median nerve</text>
+<line x1="318" y1="290" x2="130" y2="400" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="318" cy="290" r="3" fill="#1b2430"/>
+<text x="124" y="406.5" font-size="19" text-anchor="end" fill="#1b2430">FPL</text>
+<line x1="520" y1="300" x2="680" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="520" cy="300" r="3" fill="#1b2430"/>
+<text x="686" y="306.5" font-size="19" text-anchor="start" fill="#1b2430">FDP</text>
+<line x1="574" y1="245" x2="680" y2="230" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="574" cy="245" r="3" fill="#1b2430"/>
+<text x="686" y="226.0" font-size="19" text-anchor="start" fill="#1b2430">Ulnar</text>
+<text x="686" y="247.0" font-size="19" text-anchor="start" fill="#1b2430">nerve</text>
+<line x1="300" y1="350" x2="180" y2="470" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="350" r="3" fill="#1b2430"/>
+<text x="174" y="476.5" font-size="19" text-anchor="end" fill="#1b2430">Radius</text>
+<line x1="520" y1="360" x2="680" y2="380" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="520" cy="360" r="3" fill="#1b2430"/>
+<text x="686" y="386.5" font-size="19" text-anchor="start" fill="#1b2430">Ulna</text>
+<line x1="400" y1="455" x2="610" y2="500" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="400" cy="455" r="3" fill="#1b2430"/>
+<text x="616" y="496.0" font-size="19" text-anchor="start" fill="#1b2430">Extensor</text>
+<text x="616" y="517.0" font-size="19" text-anchor="start" fill="#1b2430">muscles</text>
+<line x1="585" y1="195" x2="690" y2="80" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="585" cy="195" r="3" fill="#1b2430"/>
+<text x="696" y="86.5" font-size="19" text-anchor="start" fill="#1b2430">FCU</text>
+</svg>

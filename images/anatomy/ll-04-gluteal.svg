@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400.0" y="36" font-size="26" text-anchor="middle" font-weight="bold" fill="#1b2430"><tspan x="400.0">Gluteal region (right side, back view)</tspan></text>
+<path d="M 150 112 Q 400 95 640 140 Q 655 290 645 420 Q 420 500 170 470 Z" fill="#fdf1dc" stroke="#b9a27a" stroke-width="2.5"/>
+<path d="M 395 106 Q 520 112 640 140 Q 648 220 646 288 L 395 288 Z" fill="#9fd08a" fill-opacity="0.45" stroke="#4f8a3b" stroke-width="2"/>
+<line x1="395" y1="100" x2="395" y2="480" stroke="#4f8a3b" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="150" y1="288" x2="650" y2="288" stroke="#4f8a3b" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M 160 112 Q 400 92 640 138" fill="none" stroke="#7a7a7a" stroke-width="7" stroke-linecap="round"/>
+<path d="M 108 118 L 188 126 L 180 310 L 148 385 L 120 312 Z" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<text x="148" y="175" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430"><tspan x="148">Sacrum</tspan></text>
+<path d="M 575 330 L 615 330 L 610 548 L 570 548 Z" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<circle cx="604" cy="322" r="32" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<ellipse cx="300" cy="448" rx="32" ry="22" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<path d="M 180 205 L 180 272 L 578 326 L 582 296 Z" fill="#f4b8a0" stroke="#b5654a" stroke-width="2.5"/>
+<path d="M 238 204 Q 270 170 330 156" fill="none" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+<path d="M 252 206 Q 290 180 345 172 M 300 180 L 360 196 M 320 175 L 372 168" fill="none" stroke="#d79b00" stroke-width="7" stroke-linecap="round"/>
+<path d="M 212 276 Q 222 320 196 362" fill="none" stroke="#d79b00" stroke-width="6" stroke-linecap="round"/>
+<path d="M 258 282 Q 262 320 250 360 M 258 318 L 230 345 M 260 330 L 282 362" fill="none" stroke="#d79b00" stroke-width="6" stroke-linecap="round"/>
+<path d="M 318 288 C 380 330 438 380 440 548" fill="none" stroke="#d79b00" stroke-width="20" stroke-linecap="round"/>
+<text x="20" y="100" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430" font-style="italic"><tspan x="20">Medial</tspan></text>
+<text x="785" y="100" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430" font-style="italic"><tspan x="785">Lateral</tspan></text>
+<line x1="662" y1="256" x2="520" y2="312" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="520" cy="312" r="3.5" fill="#1b2430"/>
+<line x1="300" y1="80" x2="318" y2="177" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="318" cy="177" r="3.5" fill="#1b2430"/>
+<line x1="660" y1="476" x2="445" y2="470" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="445" cy="470" r="3.5" fill="#1b2430"/>
+<line x1="150" y1="482" x2="248" y2="352" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="248" cy="352" r="3.5" fill="#1b2430"/>
+<line x1="100" y1="404" x2="202" y2="352" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="202" cy="352" r="3.5" fill="#1b2430"/>
+<line x1="660" y1="350" x2="632" y2="332" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="632" cy="332" r="3.5" fill="#1b2430"/>
+<line x1="300" y1="528" x2="300" y2="462" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="462" r="3.5" fill="#1b2430"/>
+<line x1="660" y1="150" x2="560" y2="200" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="560" cy="200" r="3.5" fill="#1b2430"/>
+<text x="665" y="262" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="665">Piriformis</tspan></text>
+<text x="210" y="74" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="210">Superior gluteal nerve</tspan></text>
+<text x="665" y="470" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="665">Sciatic</tspan><tspan x="665" dy="23">nerve</tspan></text>
+<text x="14" y="488" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="14">Inferior gluteal</tspan><tspan x="14" dy="23">nerve</tspan></text>
+<text x="14" y="400" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="14">Pudendal</tspan><tspan x="14" dy="23">nerve</tspan></text>
+<text x="665" y="345" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="665">Greater</tspan><tspan x="665" dy="23">trochanter</tspan></text>
+<text x="200" y="546" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="200">Ischial tuberosity</tspan></text>
+<text x="665" y="140" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="665">Upper lateral</tspan><tspan x="665" dy="23">quadrant</tspan><tspan x="665" dy="23">(safe for</tspan><tspan x="665" dy="23">injections)</tspan></text>
+</svg>

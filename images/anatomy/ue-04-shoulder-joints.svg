@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Right shoulder from the front: ligaments</text>
+<polygon points="325,205 470,195 560,470 480,505 330,330" fill="#ececec" stroke="#6f6f6f" stroke-width="2"/>
+<rect x="222" y="300" width="56" height="262" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<circle cx="262" cy="268" r="55" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 330 215 Q 300 205 245 212 Q 195 240 205 300 Q 230 330 280 328 Q 315 335 332 325 Z" fill="#cfe0f0" fill-opacity="0.75" stroke="#4a6a8a" stroke-width="2"/>
+<line x1="328" y1="228" x2="286" y2="272" stroke="#4a6a8a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+<line x1="328" y1="262" x2="286" y2="286" stroke="#4a6a8a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+<line x1="328" y1="304" x2="286" y2="300" stroke="#4a6a8a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+<path d="M 252 300 L 250 560" stroke="#9b7d4b" stroke-width="14" fill="none"/>
+<path d="M 252 300 L 250 560" stroke="#f6e7c8" stroke-width="10" fill="none"/>
+<rect x="232" y="344" width="40" height="12" rx="3" fill="#cfe0f0" stroke="#4a6a8a" stroke-width="2"/>
+<polygon points="720,152 720,182 345,146 338,120" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<polygon points="332,116 326,150 248,174 212,156 236,128" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<rect x="318" y="110" width="34" height="12" rx="4" fill="#cfe0f0" stroke="#4a6a8a" stroke-width="2"/>
+<polygon points="436,212 447,212 478,163 430,158" fill="#cfe0f0" stroke="#4a6a8a" stroke-width="2"/>
+<polygon points="392,214 420,208 420,154 380,150" fill="#cfe0f0" stroke="#4a6a8a" stroke-width="2"/>
+<polygon points="348,238 378,216 256,170 234,166" fill="#cfe0f0" stroke="#4a6a8a" stroke-width="2"/>
+<polygon points="376,232 382,250 214,262 212,246" fill="#cfe0f0" stroke="#4a6a8a" stroke-width="2"/>
+<polygon points="458,238 448,198 420,194 385,206 345,234 338,254 360,258 395,238 432,248" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<text x="60" y="545" font-size="18" text-anchor="start" font-weight="normal" fill="#4a5563" font-style="italic">Lateral</text>
+<text x="770" y="545" font-size="18" text-anchor="end" font-weight="normal" fill="#4a5563" font-style="italic">Medial</text>
+<line x1="168" y1="112" x2="232" y2="148" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="232" cy="148" r="3" fill="#1b2430"/>
+<text x="162" y="118.0" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Acromion</text>
+<line x1="168" y1="182" x2="300" y2="190" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="190" r="3" fill="#1b2430"/>
+<text x="162" y="177.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Coracoacromial</text>
+<text x="162" y="198.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">ligament</text>
+<line x1="168" y1="245" x2="240" y2="254" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="240" cy="254" r="3" fill="#1b2430"/>
+<text x="162" y="240.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Coracohumeral</text>
+<text x="162" y="261.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">ligament</text>
+<line x1="168" y1="345" x2="240" y2="350" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="240" cy="350" r="3" fill="#1b2430"/>
+<text x="162" y="340.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Transverse</text>
+<text x="162" y="361.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">humeral ligament</text>
+<line x1="168" y1="445" x2="250" y2="445" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="250" cy="445" r="3" fill="#1b2430"/>
+<text x="162" y="440.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Long head of</text>
+<text x="162" y="461.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">biceps tendon</text>
+<line x1="335" y1="80" x2="335" y2="110" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="335" cy="110" r="3" fill="#1b2430"/>
+<text x="335" y="72" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">Acromioclavicular ligament</text>
+<text x="600" y="126.0" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">Clavicle</text>
+<line x1="600" y1="222" x2="455" y2="186" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="455" cy="186" r="3" fill="#1b2430"/>
+<text x="606" y="228.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Conoid ligament</text>
+<line x1="600" y1="272" x2="402" y2="182" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="402" cy="182" r="3" fill="#1b2430"/>
+<text x="606" y="278.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Trapezoid ligament</text>
+<line x1="600" y1="322" x2="425" y2="228" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="425" cy="228" r="3" fill="#1b2430"/>
+<text x="606" y="328.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Coracoid process</text>
+<line x1="600" y1="392" x2="312" y2="290" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="312" cy="290" r="3" fill="#1b2430"/>
+<text x="606" y="387.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Glenohumeral</text>
+<text x="606" y="408.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">ligaments (capsule)</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Pectoral muscles and breast lymph drainage</text>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3d7a2a"/></marker></defs>
+<rect x="110" y="95" width="30" height="370" rx="8" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<polygon points="138,96 470,80 474,98 140,114" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<rect x="560" y="140" width="38" height="410" rx="6" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<circle cx="575" cy="140" r="34" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 556 548 L 552 440 Q 545 330 510 225 Q 470 140 360 112" fill="none" stroke="#2e6fb5" stroke-width="9" stroke-linecap="round"/>
+<polygon points="528,245 562,238 562,288 532,292" fill="#eea58a" stroke="#b5654a" stroke-width="2"/>
+<line x1="528" y1="245" x2="532" y2="292" stroke="#7a3a2a" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="492,122 514,136 425,352 396,340 388,226" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="318,262 352,296 415,248 402,228" fill="#fbd9c9" stroke="#c08070" stroke-width="2"/>
+<circle cx="270" cy="340" r="95" fill="#fbd9c9" stroke="#c08070" stroke-width="2"/>
+<circle cx="270" cy="340" r="16" fill="#e9b29b" stroke="#c08070" stroke-width="1.5"/>
+<circle cx="270" cy="340" r="6" fill="#c98a74"/>
+<path d="M 335 300 Q 390 320 432 328" fill="none" stroke="#3d7a2a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<path d="M 466 300 Q 482 296 494 296" fill="none" stroke="#3d7a2a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<path d="M 520 266 Q 500 200 466 160" fill="none" stroke="#3d7a2a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<path d="M 528 352 Q 524 322 514 292" fill="none" stroke="#3d7a2a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<path d="M 492 404 Q 500 352 504 312" fill="none" stroke="#3d7a2a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<path d="M 190 300 Q 172 290 160 280" fill="none" stroke="#3d7a2a" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#ar)"/>
+<ellipse cx="440" cy="330" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="456" cy="304" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="504" cy="302" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="518" cy="278" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="533" cy="392" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="530" cy="364" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="482" cy="412" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="496" cy="432" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="436" cy="140" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="458" cy="152" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="152" cy="200" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="152" cy="250" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<ellipse cx="152" cy="300" rx="9" ry="7" fill="#b9dfa0" stroke="#3d7a2a" stroke-width="1.8"/>
+<text x="300" y="75" font-size="18" text-anchor="end" font-weight="normal" fill="#4a5563" font-style="italic">Clavicle</text>
+<line x1="612" y1="92" x2="462" y2="150" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="462" cy="150" r="3" fill="#1b2430"/>
+<circle cx="612" cy="92" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="98.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="612" y1="182" x2="462" y2="200" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="462" cy="200" r="3" fill="#1b2430"/>
+<circle cx="612" cy="182" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="188.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="612" y1="248" x2="548" y2="262" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="548" cy="262" r="3" fill="#1b2430"/>
+<circle cx="612" cy="248" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="254.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="612" y1="318" x2="510" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="510" cy="300" r="3" fill="#1b2430"/>
+<circle cx="612" cy="318" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="324.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="612" y1="382" x2="537" y2="365" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="537" cy="365" r="3" fill="#1b2430"/>
+<circle cx="612" cy="382" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="388.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="612" y1="452" x2="500" y2="434" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="500" cy="434" r="3" fill="#1b2430"/>
+<circle cx="612" cy="452" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="458.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<line x1="420" y1="480" x2="442" y2="337" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="442" cy="337" r="3" fill="#1b2430"/>
+<circle cx="420" cy="480" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="420" y="486.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<line x1="200" y1="478" x2="156" y2="306" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="156" cy="306" r="3" fill="#1b2430"/>
+<circle cx="200" cy="478" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="200" y="484.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+<text x="270" y="401.0" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">Breast</text>
+</svg>

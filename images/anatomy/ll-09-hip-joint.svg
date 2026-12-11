@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400.0" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1b2430">Hip joint: blood supply to the femoral head</text>
+
+<g transform="translate(-40,0)">
+<path d="M 452 168 L 430 92 C 520 80 600 74 650 74 L 650 318 L 612 318 C 600 300 590 300 576 306 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 474.6 198 A 64 64 0 0 1 582.4 266.7" fill="none" stroke="#9cc3e6" stroke-width="9"/>
+<path d="M 362 196 C 385 192 402 205 404 228 L 486 196 L 505 286 L 442 322 C 452 336 470 350 468 366 C 466 380 448 384 438 378 L 438 548 L 362 548 L 340 310 C 328 280 326 240 340 214 C 345 204 352 198 362 196 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="530" cy="230" r="60" fill="#e4e4e4" stroke="#555" stroke-width="2.5"/>
+<path d="M 458 168 L 482 172 L 470 186 Z" fill="#7fa7d6" stroke="#2e5d8f" stroke-width="2"/>
+<path d="M 586 300 L 600 284 L 606 304 Z" fill="#7fa7d6" stroke="#2e5d8f" stroke-width="2"/>
+<path d="M 566 268 L 590 306" stroke="#b9a37a" stroke-width="12" stroke-linecap="round"/>
+<path d="M 650 372 C 620 360 600 340 588 304 L 568 272" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M 460 156 C 430 170 398 196 388 222 C 400 260 420 300 444 344 C 490 350 540 330 590 318"
+ fill="none" stroke="#2e6fb5" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path d="M 500 548 L 500 452" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="6"/>
+<path d="M 500 454 C 520 420 506 372 472 352 L 456 340" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="5"/>
+<path d="M 456 340 C 440 310 418 270 392 238" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="4.5" stroke-dasharray="8 5"/>
+<path d="M 500 458 C 460 430 400 420 352 414" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="5"/>
+<path d="M 382 418 C 372 380 368 320 376 284 C 380 266 386 250 392 238" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M 410 262 L 482 210 M 424 288 L 482 244 M 440 316 L 494 276" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="2.5"/>
+</g>
+<text x="785" y="518" font-size="16" text-anchor="end" fill="#4a5563">Right hip, front view</text>
+<text x="785" y="540" font-size="16" text-anchor="end" fill="#4a5563">Dashed red runs behind the neck</text>
+
+
+<line x1="426" y1="175" x2="250" y2="115" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="426" cy="175" r="3" fill="#1b2430"/>
+<text x="244" y="121.0" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Acetabular labrum</text>
+<line x1="408" y1="238" x2="250" y2="175" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="408" cy="238" r="3" fill="#1b2430"/>
+<text x="244" y="170.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Retinacular</text>
+<text x="244" y="191.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">arteries</text>
+<line x1="305" y1="245" x2="250" y2="250" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="305" cy="245" r="3" fill="#1b2430"/>
+<text x="244" y="256.0" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Greater trochanter</text>
+<line x1="360" y1="420" x2="250" y2="420" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="360" cy="420" r="3" fill="#1b2430"/>
+<text x="244" y="415.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Lateral circumflex</text>
+<text x="244" y="436.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">femoral artery</text>
+<line x1="505" y1="215" x2="640" y2="150" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="505" cy="215" r="3" fill="#1b2430"/>
+<text x="646" y="156.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Femoral head</text>
+<line x1="538" y1="288" x2="610" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="538" cy="288" r="3" fill="#1b2430"/>
+<text x="616" y="295.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Ligament of head</text>
+<text x="616" y="316.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">(artery from obturator)</text>
+<line x1="490" y1="333" x2="610" y2="370" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="490" cy="333" r="3" fill="#1b2430"/>
+<text x="616" y="376.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Joint capsule</text>
+<line x1="468" y1="400" x2="610" y2="440" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="468" cy="400" r="3" fill="#1b2430"/>
+<text x="616" y="435.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Medial circumflex</text>
+<text x="616" y="456.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">femoral artery</text>
+</svg>

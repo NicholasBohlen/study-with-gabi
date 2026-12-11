@@ -26,6 +26,15 @@ const courseById = id => content.courses.find(c => c.id === id);
 const tp = id => (state.topics[id] ||= { done: false, attempts: 0, lastScore: null, bestScore: null, completedOn: null, nextReview: null });
 const save = () => { try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) { alert('Could not save progress: ' + e.message); } };
 
+// A short message at the bottom of the screen, so an action never happens silently.
+let toastTimer = null;
+function toast(msg) {
+  let el = document.getElementById('toast');
+  if (!el) { el = document.createElement('div'); el.id = 'toast'; el.className = 'toast'; el.setAttribute('role', 'status'); document.body.appendChild(el); }
+  el.textContent = msg; el.classList.add('show');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+}
+
 /* ---------- state ---------- */
 function defaultSettings() {
   const s = content.defaults || {};
@@ -144,11 +153,21 @@ const shortDay = s => parse(s).toLocaleDateString(undefined, { month: 'short', d
 const longDay = s => parse(s).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
 const reviewsOn = d => studying().filter(t => tp(t.id).done && tp(t.id).nextReview === d).map(t => t.id);
 
-// Back link: goes back if we came from inside the app, otherwise to the fallback page.
-let navDepth = 0;
-const backLink = (fallback, label = 'Back') => `<a class="back" href="${fallback}" data-back>‹ ${esc(label)}</a>`;
+// Back links. The main pages (tabs and search) are where she starts from; "back" from a topic
+// goes to whichever of them she came from, and its label says which.
+const MAIN_PAGES = { today: 'Today', calendar: 'Calendar', topics: 'Topics', search: 'Search', stats: 'Stats' };
+let prevHash = null, curHash = null, lastMain = '#/today';
+const viewOf = h => (h || '').slice(2).split('?')[0].split('/')[0] || 'today';
+const mainLabel = h => MAIN_PAGES[viewOf(h)] || 'Today';
+// Straight from a main page: back to it. Otherwise to the given parent page.
+const backTarget = (parent, label) => prevHash && MAIN_PAGES[viewOf(prevHash)] ? [prevHash, mainLabel(prevHash)] : [parent, label];
+const backToMain = () => backTarget(lastMain, mainLabel(lastMain));
+const backLink = ([href, label]) => `<a class="back" href="${href}" data-back>‹ ${esc(label)}</a>`;
+// "Back to today" style button for the end of a quiz or exam.
+const doneBtn = (cls = '') => `<a class="btn block ${cls}" href="${lastMain}">Back to ${mainLabel(lastMain).toLowerCase()}</a>`;
 function wireBack() {
-  app.querySelector('[data-back]')?.addEventListener('click', e => { if (navDepth > 1) { e.preventDefault(); history.back(); } });
+  // Same page as the one before: use the browser's back so history stays tidy.
+  app.querySelector('[data-back]')?.addEventListener('click', e => { if (e.currentTarget.getAttribute('href') === prevHash) { e.preventDefault(); history.back(); } });
 }
 
 function ring(pct, label) {
@@ -234,7 +253,8 @@ function viewToday() {
       ${ring(pct, `${doneCount}/${total}`)}
     </section>
     ${weekStrip()}
-    ${todayExtras()}`;
+    ${todayExtras()}
+    ${backupNudge()}`;
 
   if (preview && fresh.length) h += `<div class="note">Head start: here's day 1 if you want to get going early.</div>`;
 
@@ -255,6 +275,7 @@ function viewToday() {
       <p class="hint">Want to keep it fresh?</p><a class="btn secondary" href="#/quiz/__mixed">Quick mixed quiz</a></div>`;
   }
   app.innerHTML = h;
+  wireBackupNudge();
 }
 
 /* ---------- calendar ---------- */
@@ -281,7 +302,7 @@ function viewCalendar(sel) {
     <div class="card cal">
       <div class="cal-nav"><a href="#/calendar/${prev}" aria-label="Previous month">‹</a><b>${monthName}</b><a href="#/calendar/${next}" aria-label="Next month">›</a></div>
       <div class="cal-grid">${grid}</div>
-      <div class="legend"><span><i class="dot todo" style="--c:var(--muted)"></i>Planned</span><span><i class="dot done" style="--c:var(--muted)"></i>Done</span><span><i class="dot missed" style="--c:var(--muted)"></i>Behind</span><span><i class="dot review"></i>Review</span><span><i class="dot star">★</i>Final</span><span><i class="dot exam">E</i>Exam</span></div>
+      <div class="legend"><span><i class="dot todo" style="--c:var(--muted)"></i>Planned</span><span><i class="dot done" style="--c:var(--muted)"></i>Done</span><span><i class="dot missed" style="--c:var(--muted)"></i>Carried over</span><span><i class="dot review"></i>Review</span><span><i class="dot star">★</i>Final</span><span><i class="dot exam">E</i>Exam</span></div>
     </div>`;
 
   // The picked day's agenda
@@ -291,14 +312,17 @@ function viewCalendar(sel) {
   const label = !info.inBreak ? 'Outside the break' : info.off ? 'Day off' : `Study day ${n + 1} of ${days.length}`;
   h += `<h2 class="agenda-head">${sel === t ? 'Today · ' : ''}${longDay(sel)}</h2><p class="hint">${label}</p>`;
   h += info.exams.map(e => `<a class="card exam-card row" href="#/practice/${encodeURIComponent(e.course)}"><span class="grow"><b>${examLabel(e)}</b><span class="hint">Exam day · tap for a timed practice</span></span><span class="chev">›</span></a>`).join('');
-  if (info.ids.length) h += info.ids.map(id => topicRow(id, { tag: !tp(id).done && sel < t ? '<span class="chip warn">Behind</span>' : '' })).join('');
+  if (info.ids.length) h += info.ids.map(id => topicRow(id, { tag: !tp(id).done && sel < t ? '<span class="chip warn">Carried over</span>' : '' })).join('');
   if (info.reviews.length) h += `<h3>Reviews due</h3>` + info.reviews.map(id => topicRow(id, { review: true, tag: `<span class="chip ${scoreClass(tp(id).lastScore)}">Last ${tp(id).lastScore}%</span>` })).join('');
   if (info.final) h += `<a class="card feature row" href="#/quiz/__final"><span class="grow"><b>★ Final mixed review</b><br><span class="hint">Everything, weighted toward weak spots</span></span><span class="chev">›</span></a>`;
   if (!info.ids.length && !info.reviews.length && !info.final && !info.exams.length) h += `<div class="card empty small-empty"><p class="hint">Nothing planned.</p></div>`;
   app.innerHTML = h;
 }
 
-/* ---------- topics (by semester and course) ---------- */
+/* ---------- topics (by semester, course and block) ---------- */
+// Blocks she opened or closed on the Topics page (this visit only).
+const blockOpen = new Map();
+
 function viewTopics(which) {
   const all = which === 'all';
   const courses = content.courses.filter(c => all || state.settings.courses.includes(c.id));
@@ -306,23 +330,37 @@ function viewTopics(which) {
     <div class="seg"><a href="#/topics" class="${all ? '' : 'on'}">Studying now</a><a href="#/topics/all" class="${all ? 'on' : ''}">All courses</a></div></div>`;
   let term = null;
   for (const c of courses) {
-    const ids = content.topics.filter(t => t.course === c.id).map(t => t.id);
-    if (!ids.length) continue;
+    const ts = content.topics.filter(t => t.course === c.id);
+    if (!ts.length) continue;
     if (c.term && c.term !== term && (all || new Set(courses.map(x => x.term)).size > 1)) { term = c.term; h += `<h2 class="term">${esc(c.term)}</h2>`; }
-    const done = ids.filter(id => tp(id).done).length;
-    h += `<div class="course-head"><b class="grow">${esc(c.title)}</b><span class="hint">${done}/${ids.length} done</span></div>
-      <div class="mini-progress"><div style="width:${Math.round(done / ids.length * 100)}%"></div></div>`;
-    h += ids.map(id => {
-      const d = plannedDate(id);
-      const p = tp(id);
-      const when = p.done ? (p.nextReview && isStudying(topicById(id)) ? `Review ${p.nextReview <= today() ? 'due' : shortDay(p.nextReview)}` : '') : d ? `Planned ${shortDay(d)}` : '';
-      return topicRow(id, { tag: when ? `<span>${when}</span> · ` : '' });
-    }).join('');
+    const done = ts.filter(t => tp(t.id).done).length;
+    h += `<div class="course-head"><b class="grow">${esc(c.title)}</b><span class="hint">${done}/${ts.length} done</span></div>
+      <div class="mini-progress"><div style="width:${Math.round(done / ts.length * 100)}%"></div></div>`;
+    // Next up: the earliest planned topic not done yet. Its block starts open.
+    const next = ts.filter(t => !tp(t.id).done).sort((a, b) => (plannedDate(a.id) || '9999') < (plannedDate(b.id) || '9999') ? -1 : 1)[0];
+    const blocks = [...new Set(ts.map(t => t.block || ''))];
+    for (const b of blocks) {
+      const ids = ts.filter(t => (t.block || '') === b).map(t => t.id);
+      const rows = ids.map(id => {
+        const d = plannedDate(id);
+        const p = tp(id);
+        const when = p.done ? (p.nextReview && isStudying(topicById(id)) ? `Review ${p.nextReview <= today() ? 'due' : shortDay(p.nextReview)}` : '') : d ? `Planned ${shortDay(d)}` : '';
+        const tag = (next && id === next.id ? '<span class="chip">Next up</span>' : '') + (when ? `<span>${when}</span> · ` : '');
+        return topicRow(id, { tag });
+      }).join('');
+      if (blocks.length < 2) { h += rows; continue; }
+      const key = c.id + '|' + b;
+      const open = blockOpen.has(key) ? blockOpen.get(key) : ts.length <= 8 || (next && (next.block || '') === b);
+      const bdone = ids.filter(id => tp(id).done).length;
+      h += `<details class="block" data-key="${esc(key)}" style="--c:${blockColor(b)}" ${open ? 'open' : ''}>
+        <summary class="block-head"><span class="swatch"></span><b class="grow">${esc(b || 'Other')}</b><span class="hint">${bdone}/${ids.length} done</span></summary>${rows}</details>`;
+    }
   }
   if (!courses.length) h += `<div class="card empty"><p class="hint">No courses picked. Choose what you're studying in Settings.</p><a class="btn secondary" href="#/settings">Settings</a></div>`;
   if (content.missing.length) h += `<p class="hint">Couldn't load ${content.missing.map(esc).join(', ')}. Open the app once with internet.</p>`;
-  if (!all && courses.length) h += `<a class="btn block secondary" href="#/quiz/__mixed">Quick mixed quiz</a>`;
+  if (!all && courses.length) h += `<div class="two topics-actions"><a class="btn secondary" href="#/quiz/__mixed">Quick mixed quiz</a><a class="btn secondary" href="#/practice">Practice exam</a></div>`;
   app.innerHTML = h;
+  app.querySelectorAll('details.block').forEach(d => d.addEventListener('toggle', () => blockOpen.set(d.dataset.key, d.open)));
 }
 
 /* ---------- one topic ---------- */
@@ -332,7 +370,11 @@ function viewTopic(id) {
   const p = tp(id);
   const color = blockColor(t.block);
   const cards = allCards(id);
-  app.innerHTML = `${backLink('#/today')}
+  // A flashcard run or quiz she left part way is kept, so say where she'll pick up.
+  const s = session && session.id === id ? session : null;
+  const cardsLeft = s?.kind === 'cards' && s.cleared > 0 && s.queue.length ? `${s.cleared} of ${s.total} cleared, pick up where you left off` : '';
+  const quizLeft = s?.kind === 'quiz' && !s.recorded && s.i > 0 ? `Pick up at question ${s.i + 1} of ${s.qs.length}` : '';
+  app.innerHTML = `${backLink(backToMain())}
     <div class="topic-head" style="--c:${color}">
       <p class="eyebrow">${t.block ? esc(t.block) : ''}${t.source ? ` · ${esc(t.source)}` : ''}</p>
       <h1>${esc(t.title)}</h1>
@@ -342,8 +384,8 @@ function viewTopic(id) {
     ${p.done && (p.lastScore ?? 100) < 80 ? `<a class="card deep-cta warn" href="#/deep/${encodeURIComponent(id)}"><span class="grow"><b>You scored ${p.lastScore}% last time</b><span class="hint">Go over it in depth: what you missed, full notes, worked questions</span></span><span class="chev">›</span></a>` : ''}
     <div class="steps">
       ${!p.done ? `<a class="step" href="#/deep/${encodeURIComponent(id)}"><span class="step-n alt">?</span><span class="grow"><b>Don't know this yet?</b><span class="hint">Start with the in-depth review</span></span><span class="chev">›</span></a>` : ''}
-      ${cards.length ? `<a class="step" href="#/cards/${encodeURIComponent(id)}"><span class="step-n">1</span><span class="grow"><b>Flashcards</b><span class="hint">${cards.length} cards${cards.some(c => c.mine) ? ` (${cards.filter(c => c.mine).length} yours)` : ''}</span></span><span class="chev">›</span></a>` : ''}
-      ${t.questions?.length ? `<a class="step" href="#/quiz/${encodeURIComponent(id)}"><span class="step-n">${cards.length ? 2 : 1}</span><span class="grow"><b>Quiz</b><span class="hint">${t.questions.length} questions · sets the next review</span></span><span class="chev">›</span></a>` : ''}
+      ${cards.length ? `<a class="step" href="#/cards/${encodeURIComponent(id)}"><span class="step-n">1</span><span class="grow"><b>Flashcards</b><span class="hint">${cardsLeft || `${cards.length} cards${cards.some(c => c.mine) ? ` (${cards.filter(c => c.mine).length} yours)` : ''}`}</span></span><span class="chev">›</span></a>` : ''}
+      ${t.questions?.length ? `<a class="step" href="#/quiz/${encodeURIComponent(id)}"><span class="step-n">${cards.length ? 2 : 1}</span><span class="grow"><b>Quiz</b><span class="hint">${quizLeft || `${t.questions.length} questions · ${p.done ? 'your score sets when it comes back for review' : 'finishing it checks this topic off'}`}</span></span><span class="chev">›</span></a>` : ''}
       ${p.done ? `<a class="step" href="#/deep/${encodeURIComponent(id)}"><span class="step-n alt">≡</span><span class="grow"><b>In depth</b><span class="hint">Notes, every card and worked questions</span></span><span class="chev">›</span></a>` : ''}
     </div>
     ${!t.questions?.length && !p.done ? `<button class="btn block ghost" id="markdone">Mark done</button>` : ''}
@@ -351,7 +393,8 @@ function viewTopic(id) {
   wireBack();
   wireMyCards(id, () => viewTopic(id));
   document.getElementById('markdone')?.addEventListener('click', () => {
-    Object.assign(p, { done: true, completedOn: p.completedOn || today() }); scheduleReview(id, 80); save(); location.hash = '#/today';
+    Object.assign(p, { done: true, completedOn: p.completedOn || today() }); scheduleReview(id, 80); save();
+    toast('Marked done'); location.hash = lastMain;
   });
 }
 
@@ -385,7 +428,7 @@ function viewDeep(id) {
       <ol class="wopts">${q.options.map((o, i) => `<li class="${i === q.answer ? 'right' : ''}">${esc(o)}</li>`).join('')}</ol>
       ${q.explanation ? `<p class="hint">${esc(q.explanation)}</p>` : ''}</details>`).join('')]);
 
-  app.innerHTML = `${backLink('#/topic/' + encodeURIComponent(id), t.title)}
+  app.innerHTML = `${backLink(backTarget('#/topic/' + encodeURIComponent(id), t.title))}
     <div class="topic-head" style="--c:${blockColor(t.block)}">
       <p class="eyebrow">In depth${t.block ? ` · ${esc(t.block)}` : ''}</p><h1>${esc(t.title)}</h1>
       <p class="hint">Take your time. Read it through, then test yourself.</p>
@@ -410,17 +453,24 @@ function viewCards(id) {
     session = { kind: 'cards', id, queue: shuffle(cards), total: cards.length, cleared: 0, again: 0 };
   }
   const s = session;
+  const back = backLink(backTarget('#/topic/' + encodeURIComponent(id), t.title));
+  if (!s.total) {
+    app.innerHTML = `${back}<div class="card empty"><p>No flashcards for this topic yet. You can write your own on the topic page.</p></div>`;
+    wireBack(); return;
+  }
   if (!s.queue.length) {
-    app.innerHTML = `<div class="card empty"><div class="empty-icon">✓</div><h1>Cards done</h1>
+    const hasQuiz = t.questions?.length;
+    app.innerHTML = `${back}<div class="card empty"><div class="empty-icon">✓</div><h1>Cards done</h1>
       <p class="hint">${s.again ? `You missed ${s.again} along the way and went back over them.` : 'Clean run.'}</p></div>
-      <a class="btn block" href="#/quiz/${encodeURIComponent(id)}">Take the quiz</a>
-      ${s.again ? `<a class="btn block secondary" href="#/deep/${encodeURIComponent(id)}">Go over it in depth first</a>` : ''}
+      ${hasQuiz ? `<a class="btn block" href="#/quiz/${encodeURIComponent(id)}">Take the quiz</a>` : `<a class="btn block" href="#/topic/${encodeURIComponent(id)}">Back to the topic</a>`}
+      ${s.again ? `<a class="btn block secondary" href="#/deep/${encodeURIComponent(id)}">Go over it in depth${hasQuiz ? ' first' : ''}</a>` : ''}
       <button class="btn block ghost" id="again">Run cards again</button>`;
+    wireBack();
     document.getElementById('again').onclick = () => { session = null; viewCards(id); };
     return;
   }
   const c = s.queue[0];
-  app.innerHTML = `${backLink('#/topic/' + encodeURIComponent(id), t.title)}
+  app.innerHTML = `${back}
     <div class="run-head"><span class="hint">${s.cleared} of ${s.total} cleared</span><span class="hint">${s.queue.length} left</span></div>
     <div class="mini-progress"><div style="width:${Math.round(s.cleared / s.total * 100)}%"></div></div>
     <div class="flip-wrap" id="flip" role="button" tabindex="0" aria-label="Flip card">
@@ -465,7 +515,7 @@ function buildQuestions(id) {
     for (const q of shuffle(pool)) { if (!seen.has(q.q)) { seen.add(q.q); out.push(q); } if (out.length >= n) break; }
     return out;
   }
-  return shuffle(topicById(id).questions.map(q => ({ ...q, topic: id })));
+  return shuffle((topicById(id).questions || []).map(q => ({ ...q, topic: id })));
 }
 
 function viewQuiz(id) {
@@ -480,12 +530,13 @@ function viewQuiz(id) {
   }
   const s = session;
   const title = { __final: 'Final review', __mixed: 'Mixed quiz', __weak: 'Weak spots' }[id] || topicById(id).title;
-  if (!s.qs.length) { app.innerHTML = `${backLink('#/today')}<div class="card empty"><p>${id === '__weak' ? 'No weak spots. Everything you missed, you have since gotten right twice.' : 'No questions yet.'}</p></div>`; wireBack(); return; }
+  const back = backLink(special ? backToMain() : backTarget('#/topic/' + encodeURIComponent(id), title));
+  if (!s.qs.length) { app.innerHTML = `${back}<div class="card empty"><p>${id === '__weak' ? 'No weak spots. Everything you missed, you have since gotten right twice.' : 'No questions yet.'}</p></div>`; wireBack(); return; }
   if (s.i >= s.qs.length) return quizResult(id, title);
 
   const q = s.qs[s.i];
   const answered = s.picked !== null;
-  app.innerHTML = `${backLink(special ? '#/today' : '#/topic/' + encodeURIComponent(id), title)}
+  app.innerHTML = `${back}
     <div class="run-head"><span class="hint">Question ${s.i + 1} of ${s.qs.length}</span>${special ? `<span class="hint">${esc(topicById(q.topic).title)}</span>` : ''}</div>
     <div class="mini-progress"><div style="width:${Math.round(s.i / s.qs.length * 100)}%"></div></div>
     <div class="card question">${esc(q.q)}${pic(q.img)}</div>
@@ -540,13 +591,13 @@ function quizResult(id, title) {
       ${next ? `<p class="hint">Comes back for review ${next === addDays(today(), 1) ? 'tomorrow' : 'on ' + pretty(next)}.</p>` : ''}</div>
     ${!id.startsWith('__') && pct < 80 ? `<a class="btn block ${pct < 60 ? '' : 'secondary'}" href="#/deep/${encodeURIComponent(id)}">Review it in depth</a>` : ''}
     ${id.startsWith('__') && Object.keys(s.missed).length ? `<h2>Missed topics</h2>${Object.keys(s.missed).map(tid => topicRow(tid, { tag: `<span class="chip bad">${s.missed[tid].length} missed</span>` })).join('')}` : ''}
-    <a class="btn block ${!id.startsWith('__') && pct < 60 ? 'ghost' : ''}" href="#/today">Back to today</a>
+    ${doneBtn(!id.startsWith('__') && pct < 60 ? 'ghost' : '')}
     <button class="btn block ghost" id="retry">Retake quiz</button>`;
   document.getElementById('retry').onclick = () => { session = null; viewQuiz(id); };
 }
 
 /* ---------- settings ---------- */
-function viewSettings() {
+function viewSettings(section) {
   const st = state.settings;
   const names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const terms = [...new Set(content.courses.map(c => c.term || ''))];
@@ -556,16 +607,16 @@ function viewSettings() {
     return `<label class="course-pick"><input type="checkbox" value="${esc(c.id)}" ${st.courses.includes(c.id) ? 'checked' : ''}>
       <span class="grow"><b>${esc(c.title)}</b><span class="hint">${c.missing ? "Couldn't load (offline?)" : `${ids.length} topics${done ? ` · ${done} done` : ''}`}</span></span></label>`;
   };
+  const last = lastBackup();
   app.innerHTML = `<div class="page-head"><h1>Settings</h1></div>
     <h2>Studying now</h2>
-    <div class="card">
+    <div class="card plan-form">
       <p class="hint">Pick the classes for this break. Today, the calendar and quizzes use only these. Progress on the others is kept.</p>
       ${terms.map(term => `<div class="term-group">${term ? `<div class="term-row"><b class="grow">${esc(term)}</b>${terms.length > 1 ? `<button class="linkish" data-term="${esc(term)}">Only this semester</button>` : ''}</div>` : ''}
         ${content.courses.filter(c => (c.term || '') === term).map(courseBox).join('')}</div>`).join('')}
     </div>
-    ${examsCard()}
     <h2>Break</h2>
-    <div class="card">
+    <div class="card plan-form">
       <label class="field">Your name<input id="sName" class="text-in" value="${esc(st.name || '')}" placeholder="For the greeting"></label>
       <div class="two">
         <label class="field">Starts<input type="date" id="start" value="${st.start}"></label>
@@ -575,21 +626,30 @@ function viewSettings() {
         <div class="days">${names.map((n, i) => `<label><input type="checkbox" value="${i}" ${st.offDays.includes(i) ? 'checked' : ''}><span>${n}</span></label>`).join('')}</div>
       </div>
       <label class="switch"><input type="checkbox" id="final" ${st.finalReview ? 'checked' : ''}><span>Save the last study day for a mixed final review</span></label>
+      <p class="unsaved" id="unsaved" hidden>You have changes that aren't saved yet.</p>
       <button class="btn block" id="saveSettings">Save and rebuild plan</button>
-      <p class="hint">Rebuilding keeps finished topics and spreads the rest over the days left.</p>
+      <p class="hint">Saves your classes, dates and days off. Finished topics stay where they are, and the rest get spread over the days left.</p>
     </div>
+    ${examsCard()}
     ${installCard()}
-    ${shareCard()}
-    <h2>Backup</h2>
+    <h2 id="backup">Your progress</h2>
     <div class="card">
-      <p class="hint">Progress lives on this device only. Export a backup to move it to another phone or keep it safe.</p>
-      <button class="btn block secondary" id="export">Export progress</button>
-      <label class="btn block ghost">Import progress<input type="file" id="import" accept="application/json" hidden></label>
+      <p class="hint">Your progress is saved on this device. It stays when you close the page or restart your phone, but clearing your browser's website data erases it.</p>
+      <p class="hint">To move it to another phone, tap Export, send the file to yourself, then tap Import on the new phone.</p>
+      <p class="backup-when ${!last || -daysUntil(last) >= 7 ? 'old' : ''}">${last ? `Last backup: ${ago(last)}.` : 'No backup saved yet.'}${!last || -daysUntil(last) >= 7 ? ' It\'s a good idea to export one now and then.' : ''}</p>
+      <button class="btn block secondary" id="export">Export progress (save a backup file)</button>
+      <label class="btn block ghost">Import progress from a file<input type="file" id="import" accept="application/json,.json" hidden></label>
       <button class="btn block ghost danger" id="reset">Reset all progress</button>
     </div>
+    ${shareCard()}
     <p class="hint center">${esc(content.title)} · ${content.courses.length} course${content.courses.length === 1 ? '' : 's'} · ${content.topics.length} topics</p>`;
+
+  // Classes, dates and days off only count once saved, so say so as soon as she changes one.
+  const markDirty = () => { document.getElementById('unsaved').hidden = false; };
+  app.querySelectorAll('.plan-form input').forEach(x => x.addEventListener(x.type === 'text' ? 'input' : 'change', markDirty));
   app.querySelectorAll('[data-term]').forEach(b => b.onclick = () => {
     app.querySelectorAll('.course-pick input').forEach(x => { x.checked = (courseById(x.value).term || '') === b.dataset.term; });
+    markDirty();
   });
 
   document.getElementById('saveSettings').onclick = () => {
@@ -600,27 +660,77 @@ function viewSettings() {
     const courses = [...app.querySelectorAll('.course-pick input:checked')].map(x => x.value);
     if (!courses.length) return alert('Pick at least one class to study.');
     Object.assign(st, { start, end, offDays, courses, name: document.getElementById('sName').value.trim(), finalReview: document.getElementById('final').checked });
-    rebuildPlan(); save(); location.hash = '#/calendar';
+    rebuildPlan(); save(); precacheImages();
+    toast('Saved. Your plan is updated.');
+    location.hash = '#/calendar';
   };
   wireExams(); wireShare(); wireInstall();
-  document.getElementById('export').onclick = () => {
-    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
-    const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
-    a.download = `study-with-gabi-progress-${today()}.json`; a.click();
-  };
-  document.getElementById('import').onchange = async e => {
-    const f = e.target.files[0]; if (!f) return;
-    try {
-      const data = JSON.parse(await f.text());
-      if (!data.settings || !data.topics) throw new Error('Not a progress file');
-      if (data.contentId !== content.id && !confirm('This backup is from a different content set. Import anyway?')) return;
-      state = { ...data, contentId: content.id }; rebuildPlan(); save(); location.hash = '#/today';
-    } catch (err) { alert('Could not import: ' + err.message); }
-  };
+  document.getElementById('export').onclick = exportProgress;
+  document.getElementById('import').onchange = importProgress;
   document.getElementById('reset').onclick = () => {
-    if (!confirm('Erase all progress on this device? This cannot be undone.')) return;
+    if (!confirm('Erase all progress on this device? This cannot be undone. If you might want it back, tap Cancel and export a backup first.')) return;
     localStorage.removeItem(STATE_KEY); session = null; loadState(); location.hash = '#/today';
   };
+  if (section) document.getElementById(section)?.scrollIntoView({ block: 'start' });
+}
+
+/* ---------- backup ---------- */
+const BACKUP_KEY = 'study-with-gabi:lastBackup';        // date of the last export (kept apart from progress)
+const NUDGE_KEY = 'study-with-gabi:backupNudgeHidden';   // date she last hid the reminder on Today
+const getKey = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const setKey = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* not important */ } };
+const lastBackup = () => getKey(BACKUP_KEY);
+const ago = d => { const n = -daysUntil(d); return n <= 0 ? 'today' : n === 1 ? 'yesterday' : `${n} days ago`; };
+
+// On phones that can share files (iPhone), this opens the share sheet so she can pick
+// Save to Files, AirDrop or email. Elsewhere it downloads the file.
+async function exportProgress() {
+  const name = `study-with-gabi-progress-${today()}.json`;
+  const text = JSON.stringify(state, null, 2);
+  const download = () => {
+    const url = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+    const a = document.createElement('a'); a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+  };
+  let shared = false;
+  try {
+    const file = new File([text], name, { type: 'application/json' });
+    if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], title: 'Study with Gabi backup' }); shared = true; }
+  } catch (err) { if (err.name === 'AbortError') return; }
+  if (!shared) download();
+  setKey(BACKUP_KEY, today());
+  toast(shared ? 'Backup ready. Keep the file somewhere safe.' : 'Backup file saved.');
+  if (viewOf(location.hash) === 'settings') viewSettings();
+}
+
+// From a file input: replaces the progress on this device with a backup, after asking.
+async function importProgress(e) {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  try {
+    const data = JSON.parse(await f.text());
+    if (!data || !data.settings || !data.topics) throw new Error("this isn't a progress file from this app");
+    if (data.contentId !== content.id && !confirm('This backup is from a different set of classes. Import anyway?')) return;
+    const n = o => Object.values(o.topics || {}).filter(x => x.done).length;
+    if (!confirm(`Replace the progress on this device with this backup?\n\nThe backup has ${n(data)} topic${n(data) === 1 ? '' : 's'} done. This device has ${n(state)}. Anything not in the backup will be lost.`)) return;
+    state = { ...data, contentId: content.id, onboarded: true }; session = null;
+    save(); loadState();   // fills in anything an older backup lacks, and fits it to today's classes
+    rebuildPlan(); save(); precacheImages();
+    toast('Progress imported.');
+    location.hash = '#/today';
+  } catch (err) { alert('Could not import: ' + err.message); }
+}
+
+// A gentle reminder on Today once she has real progress and no backup in the last week.
+function backupNudge() {
+  if (Object.values(state.topics).filter(p => p.done).length < 3) return '';
+  const last = lastBackup(), hidden = getKey(NUDGE_KEY);
+  if ((last && -daysUntil(last) < 7) || (hidden && -daysUntil(hidden) < 7)) return '';
+  return `<div class="note backup-note"><a class="grow" href="#/settings/backup">${last ? `Your last backup was ${ago(last)}.` : "You haven't saved a backup yet."} Export one in Settings so your progress is safe.</a>
+    <button class="icon-btn" id="hideNudge" aria-label="Hide this for a week">×</button></div>`;
+}
+function wireBackupNudge() {
+  document.getElementById('hideNudge')?.addEventListener('click', e => { setKey(NUDGE_KEY, today()); e.currentTarget.parentElement.remove(); });
 }
 
 function notFound() { app.innerHTML = `<div class="card empty"><p>That page doesn't exist.</p><a class="btn" href="#/today">Go to today</a></div>`; }
@@ -628,21 +738,23 @@ function notFound() { app.innerHTML = `<div class="card empty"><p>That page does
 /* ---------- router ---------- */
 const TAB_OF = { today: 'today', calendar: 'calendar', plan: 'calendar', topics: 'topics', stats: 'stats', practice: 'stats', exam: 'stats', settings: 'settings' };
 function route() {
-  navDepth++;
   const [path] = location.hash.slice(2).split('?');
   let [view, raw] = path.split('/');
   if (state.onboarded === false && view !== 'welcome') { history.replaceState(null, '', '#/welcome'); view = 'welcome'; }
+  prevHash = curHash; curHash = location.hash || '#/today';
+  if (MAIN_PAGES[view || 'today']) lastMain = curHash;
   const id = raw ? decodeURIComponent(raw) : null;
-  if (!['cards', 'quiz'].includes(view)) session = null;
+  // A finished run starts fresh next time; one she left part way is kept so she can pick it up.
+  if (session && (session.kind === 'quiz' ? session.recorded : !session.queue.length)) session = null;
   document.querySelector('.search-btn')?.classList.toggle('active', view === 'search');
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('active', a.dataset.tab === (TAB_OF[view || 'today'] || '')));
   document.body.dataset.view = view || 'today';
   ({
-    today: viewToday, calendar: () => viewCalendar(id), plan: () => viewCalendar(), topics: () => viewTopics(id), settings: viewSettings,
+    today: viewToday, calendar: () => viewCalendar(id), plan: () => viewCalendar(), topics: () => viewTopics(id), settings: () => viewSettings(id),
     topic: () => viewTopic(id), deep: () => viewDeep(id),
     stats: viewStats, search: viewSearch, practice: () => viewPractice(id), exam: viewExam, welcome: viewWelcome, cards: () => viewCards(id), quiz: () => viewQuiz(id)
   }[view || 'today'] || viewToday)();
-  window.scrollTo(0, 0);
+  if (!(view === 'settings' && id)) window.scrollTo(0, 0);
 }
 
 /* ---------- boot ---------- */
@@ -671,9 +783,18 @@ async function boot() {
     return;
   }
   loadState();
+  keepStorage();
   window.addEventListener('hashchange', route);
   route();
   precacheImages();
+}
+
+// Ask the browser not to clear saved progress when the phone is low on space.
+// Chrome decides by itself (more likely once installed); Safari may grant it for Home Screen apps.
+function keepStorage() {
+  const s = navigator.storage;
+  if (!s?.persist) return;
+  (s.persisted ? s.persisted() : Promise.resolve(false)).then(yes => yes || s.persist()).catch(() => {});
 }
 
 const setOffline = () => { document.getElementById('offline').hidden = navigator.onLine; };

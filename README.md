@@ -96,7 +96,9 @@ Content is a library of classes. `content.json` lists them, and each class's top
 
 ## Progress and backup
 
-Progress lives in the phone's browser storage. Use **Settings > Export progress** to back it up or move it to a new phone. Deleting the home-screen app or clearing Safari/Chrome website data erases progress.
+Progress lives in the phone's browser storage and survives closing the page or restarting the phone. Use **Settings > Your progress > Export progress** to save a backup file or move it to a new phone, then **Import** on the other phone (the welcome screen offers it too). Deleting the home-screen app or clearing Safari/Chrome website data erases progress. On iPhone, Safari and the home-screen app keep separate copies, and Safari can clear a site's data after 7 days without a visit, so add it to the Home Screen first.
+
+Anatomy diagrams in `images/anatomy/` are original schematic drawings made for this app.
 
 ## Privacy
 

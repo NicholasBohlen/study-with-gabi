@@ -79,6 +79,7 @@ function wireMyCards(id, rerender) {
     save(); rerender();
     document.getElementById('addCard').open = true;
     document.getElementById('cFront').focus();
+    toast('Card added. It joins this topic\'s flashcards.');
   });
   app.querySelectorAll('[data-del-card]').forEach(b => b.onclick = () => {
     if (!confirm('Delete this card?')) return;
@@ -186,16 +187,20 @@ function wireExams() {
     state.settings.exams.push({ id: Date.now().toString(36), course: document.getElementById('exCourse').value, title: document.getElementById('exTitle').value.trim(), date });
     rebuildPlan(); save(); viewSettings();
     document.querySelector('.add-exam')?.scrollIntoView({ block: 'center' });
+    toast('Exam added. Plan updated.');
   };
   app.querySelectorAll('[data-del-exam]').forEach(b => b.onclick = () => {
+    if (!confirm('Remove this exam?')) return;
     state.settings.exams = state.settings.exams.filter(e => e.id !== b.dataset.delExam);
     rebuildPlan(); save(); viewSettings();
+    toast('Exam removed. Plan updated.');
   });
 }
 
 /* ---------- Today's extra cards ---------- */
 function todayExtras() {
   let h = '';
+  if (exam && exam.done && !exam.seen) h += `<a class="card feature row" href="#/exam"><span class="grow"><b>Practice exam finished</b><span class="hint">Time ran out. Tap to see your score and what you missed.</span></span><span class="chev">›</span></a>`;
   if (exam && !exam.done) h += `<a class="card feature row" href="#/exam"><span class="grow"><b>Practice exam in progress</b><span class="hint">Question ${exam.i + 1} of ${exam.qs.length}${exam.ends ? ` · ${fmtTime(exam.ends - Date.now())} left` : ''}</span></span><span class="chev">›</span></a>`;
   const next = examsAhead().find(e => daysUntil(e.date) <= 21);
   if (next) {
@@ -282,7 +287,7 @@ function viewPractice(courseId) {
   const pk = practicePick;
   const pool = () => content.topics.filter(t => pk.courses.includes(t.course)).reduce((a, t) => a + (t.questions?.length || 0), 0);
   const seg = (name, opts, val) => `<div class="seg wide" data-seg="${name}">${opts.map(([v, l]) => `<button class="${v === val ? 'on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>`;
-  app.innerHTML = `${backLink('#/today')}
+  app.innerHTML = `${backLink(backToMain())}
     <div class="page-head"><h1>Practice exam</h1><p class="hint">Exam conditions: a clock, no answers until the end, flag questions to come back to.</p></div>
     ${exam && !exam.done ? `<a class="card feature row" href="#/exam"><span class="grow"><b>Resume the one in progress</b><span class="hint">Question ${exam.i + 1} of ${exam.qs.length}</span></span><span class="chev">›</span></a>` : ''}
     <h2>Classes</h2>
@@ -374,6 +379,7 @@ function finishExam() {
 
 function viewExamResult() {
   const e = exam;
+  e.seen = true;
   const topics = Object.entries(e.byTopic).sort((a, b) => a[1].r / a[1].n - b[1].r / b[1].n);
   const wrong = e.qs.map((q, i) => ({ q, a: e.ans[i] })).filter(x => x.a !== x.q.answer);
   app.innerHTML = `<div class="card result ${scoreClass(e.pct)}"><p class="eyebrow">Practice exam</p><div class="score">${e.pct}%</div>
@@ -386,7 +392,7 @@ function viewExamResult() {
       <p class="hint">${a == null ? 'You left this blank.' : `You picked: ${esc(q.options[a])}`}</p>
       ${q.explanation ? `<p class="hint">${esc(q.explanation)}</p>` : ''}</details>`).join('') : ''}
     <a class="btn block" href="#/practice" id="newExam">New practice exam</a>
-    <a class="btn block ghost" href="#/today">Back to today</a>`;
+    ${doneBtn('ghost')}`;
   document.getElementById('newExam').onclick = () => { exam = null; };
 }
 
@@ -398,12 +404,17 @@ const standalone = () => matchMedia('(display-mode: standalone)').matches || nav
 const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
 const isSamsung = /SamsungBrowser/.test(navigator.userAgent);
 
-function installCard() {
+function installCard({ first = false } = {}) {
   if (standalone()) return '';
   const how = isIOS ? 'In Safari, tap Share, then <b>Add to Home Screen</b>.'
     : isSamsung ? 'Tap the menu (☰), then <b>Add page to</b> › <b>Home screen</b>.'
     : 'In Chrome, tap ⋮, then <b>Install app</b> (or <b>Add to Home screen</b>).';
-  return `<div class="card install"><b>Put it on your home screen</b><p class="hint">It opens like an app and works with no signal. ${how}</p>
+  const why = isIOS ? "It opens like an app and works with no signal. It also keeps your progress safer: Safari can erase a website's saved data if you don't open it for 7 days, and adding it to the Home Screen avoids that."
+    : 'It opens like an app, works with no signal, and makes your browser less likely to clear your saved progress.';
+  // On iPhone the Home Screen app keeps its own saved data, apart from Safari's.
+  const own = !isIOS ? '' : first ? '<p class="hint"><b>Best to do this first</b>, then open it from the Home Screen and set it up there. The Home Screen app keeps its own progress, separate from Safari.</p>'
+    : '<p class="hint">The Home Screen app keeps its own progress, separate from Safari. If you\'ve already studied here in Safari, export your progress below first, then import it in the Home Screen app.</p>';
+  return `<div class="card install"><b>Put it on your home screen</b><p class="hint">${why} ${how}</p>${own}
     <button class="btn block install-btn" ${installPrompt ? '' : 'hidden'}>Install app</button></div>`;
 }
 function wireInstall() {
@@ -437,6 +448,7 @@ function viewWelcome() {
   const names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   app.innerHTML = `<div class="welcome-hero"><img src="icon-192.png" alt="" width="64" height="64"><h1>Welcome</h1>
       <p>A daily plan, flashcards and quizzes, worked out for you. Set it up in a minute.</p></div>
+    ${isIOS ? installCard({ first: true }) : ''}
     <h2>Your name <span class="hint">optional</span></h2>
     <div class="card"><input id="wName" class="text-in" placeholder="For the greeting" value="${esc(st.name || '')}" autocomplete="given-name"></div>
     ${content.courses.length > 1 ? `<h2>Your classes</h2><div class="card">
@@ -446,10 +458,12 @@ function viewWelcome() {
     <h2>Study dates</h2>
     <div class="card"><div class="two"><label class="field">Starts<input type="date" id="wStart" value="${st.start}"></label><label class="field">Ends<input type="date" id="wEnd" value="${st.end}"></label></div>
       <div class="field">Days off<div class="days">${names.map((n, i) => `<label><input type="checkbox" value="${i}" ${st.offDays.includes(i) ? 'checked' : ''}><span>${n}</span></label>`).join('')}</div></div></div>
-    ${installCard()}
+    ${isIOS ? '' : installCard({ first: true })}
     <button class="btn block big-btn" id="wGo">Build my plan</button>
-    <p class="hint center">You can change all of this later in Settings.</p>`;
+    <p class="hint center">You can change all of this later in Settings.</p>
+    <label class="btn block ghost">Already studied on another phone? Import your backup<input type="file" id="wImport" accept="application/json,.json" hidden></label>`;
   wireInstall();
+  document.getElementById('wImport').onchange = importProgress;
   document.getElementById('wGo').onclick = () => {
     const start = document.getElementById('wStart').value, end = document.getElementById('wEnd').value;
     if (!start || !end || end < start) return alert('The end date needs to be on or after the start date.');

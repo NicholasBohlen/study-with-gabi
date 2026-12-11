@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Right shoulder from behind: rotator cuff</text>
+<polygon points="240,100 420,110 470,200 472,240 300,470 240,100" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<rect x="505" y="232" width="40" height="330" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<circle cx="530" cy="205" r="38" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<polygon points="245,108 420,116 480,126 548,170 552,188 500,168 250,192" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="252,205 495,150 562,202 562,220 470,240 330,365 268,335" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="300,458 340,408 470,330 505,322 505,352 470,360 322,472" fill="#eea58a" stroke="#b5654a" stroke-width="2"/>
+<polygon points="456,240 478,240 494,545 456,545" fill="#e38d70" stroke="#b5654a" stroke-width="2"/>
+<polygon points="455,252 562,226 562,246 470,292 420,322 412,302" fill="#f9d6c4" stroke="#b5654a" stroke-width="2"/>
+<polygon points="245,195 500,128 506,150 252,212" fill="#d2d2d2" stroke="#6f6f6f" stroke-width="2"/>
+<polygon points="495,124 568,128 578,150 505,156" fill="#d2d2d2" stroke="#6f6f6f" stroke-width="2"/>
+<polygon points="481,286 505,272 505,322 483,328" fill="#fff6d8" stroke="#8a7a50" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon points="425,330 456,300 456,340" fill="#fff6d8" stroke="#8a7a50" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M 490 296 Q 520 288 552 296" fill="none" stroke="#d79b00" stroke-width="5" stroke-linecap="round"/>
+<path d="M 490 312 Q 522 306 552 312" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<path d="M 450 322 Q 420 300 390 300" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round"/>
+<text x="60" y="545" font-size="18" text-anchor="start" font-weight="normal" fill="#4a5563" font-style="italic">Medial</text>
+<text x="770" y="545" font-size="18" text-anchor="end" font-weight="normal" fill="#4a5563" font-style="italic">Lateral</text>
+<line x1="208" y1="125" x2="320" y2="150" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="320" cy="150" r="3" fill="#1b2430"/>
+<circle cx="208" cy="125" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="208" y="131.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="208" y1="205" x2="300" y2="196" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="196" r="3" fill="#1b2430"/>
+<text x="202" y="211.0" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Spine of scapula</text>
+<line x1="208" y1="275" x2="330" y2="270" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="330" cy="270" r="3" fill="#1b2430"/>
+<circle cx="208" cy="275" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="208" y="281.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="208" y1="365" x2="444" y2="328" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="444" cy="328" r="3" fill="#1b2430"/>
+<circle cx="208" cy="365" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="208" y="371.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="208" y1="450" x2="360" y2="425" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="360" cy="425" r="3" fill="#1b2430"/>
+<circle cx="208" cy="450" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="208" y="456.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="612" y1="110" x2="552" y2="138" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="552" cy="138" r="3" fill="#1b2430"/>
+<circle cx="612" cy="110" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="116.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="612" y1="180" x2="520" y2="247" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="520" cy="247" r="3" fill="#1b2430"/>
+<circle cx="612" cy="180" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="186.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<line x1="612" y1="330" x2="494" y2="304" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="494" cy="304" r="3" fill="#1b2430"/>
+<circle cx="612" cy="330" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="336.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<line x1="612" y1="445" x2="476" y2="445" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="476" cy="445" r="3" fill="#1b2430"/>
+<circle cx="612" cy="445" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="451.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+<line x1="612" y1="515" x2="530" y2="515" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="530" cy="515" r="3" fill="#1b2430"/>
+<text x="618" y="521.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Humerus</text>
+</svg>

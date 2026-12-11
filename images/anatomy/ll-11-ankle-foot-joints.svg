@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400.0" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1b2430">Ankle ligaments: lateral and medial</text>
+
+<g transform="translate(60 50) scale(0.8)">
+<path d="M 150 100 L 232 100 L 236 300 C 210 292 175 292 150 300 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 60 405 C 55 372 80 362 125 366 L 290 368 C 302 382 302 402 292 416 L 120 428 C 85 430 64 422 60 405 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 112 355 C 118 335 150 296 205 296 C 235 296 255 308 275 316 C 300 322 318 332 312 352 C 306 364 290 365 270 362 L 125 368 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 312 330 L 340 326 L 345 362 L 314 364 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/><path d="M 296 368 L 345 366 L 348 412 L 300 418 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/><path d="M 345 326 L 392 340 L 394 400 L 348 410 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 140 100 L 176 100 L 178 280 C 192 300 192 330 168 348 C 150 345 136 330 136 300 C 136 285 140 280 142 270 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 222 262 L 230 272 L 186 300 L 180 288 Z" fill="#bfe0c4" stroke="#3a7d44" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 184 318 L 246 316 L 248 334 L 182 334 Z" fill="#bfe0c4" stroke="#3a7d44" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 140 322 L 146 336 L 112 356 L 106 342 Z" fill="#bfe0c4" stroke="#3a7d44" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 158 336 L 174 340 L 150 400 L 134 396 Z" fill="#bfe0c4" stroke="#3a7d44" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+<g transform="translate(760 50) scale(-0.8 0.8)">
+<path d="M 60 405 C 55 372 80 362 125 366 L 290 368 C 302 382 302 402 292 416 L 120 428 C 85 430 64 422 60 405 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 170 372 L 245 366 L 242 384 L 175 388 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 112 355 C 118 335 150 296 205 296 C 235 296 255 308 275 316 C 300 322 318 332 312 352 C 306 364 290 365 270 362 L 125 368 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 312 330 L 340 326 L 345 362 L 314 364 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/><path d="M 296 368 L 345 366 L 348 412 L 300 418 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/><path d="M 345 326 L 392 340 L 394 400 L 348 410 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="322" cy="352" rx="14" ry="12" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 150 100 L 232 100 L 238 300 C 236 318 222 334 206 334 C 192 334 180 318 176 302 C 168 298 158 298 150 300 Z" fill="#e4e4e4" stroke="#555" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 206 318 L 122 356 L 160 374 L 205 384 L 250 378 L 330 358 Z" fill="#bfe0c4" stroke="#3a7d44" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 236 374 L 312 360 L 318 374 L 240 388 Z" fill="#9cc3e6" stroke="#2e5d8f" stroke-width="2.5"/>
+
+</g>
+<text x="220" y="80" font-size="20" text-anchor="middle" font-weight="bold" fill="#4a5563">Lateral view</text>
+<text x="580" y="80" font-size="20" text-anchor="middle" font-weight="bold" fill="#4a5563">Medial view</text>
+<line x1="400" y1="95" x2="400" y2="500" stroke="#c9ced6" stroke-width="2"/>
+<text x="400" y="540" font-size="16" text-anchor="middle" fill="#4a5563">Right ankle. In both views the toes point toward the center line.</text>
+
+
+<line x1="224.0" y1="274.0" x2="250" y2="175" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="224.0" cy="274.0" r="3" fill="#1b2430"/>
+<text x="256" y="170.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Anterior inferior</text>
+<text x="256" y="191.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">tibiofibular</text>
+<line x1="245.6" y1="310.8" x2="290" y2="250" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="245.6" cy="310.8" r="3" fill="#1b2430"/>
+<text x="296" y="245.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Anterior</text>
+<text x="296" y="266.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">talofibular</text>
+<line x1="154.4" y1="328.4" x2="95" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="154.4" cy="328.4" r="3" fill="#1b2430"/>
+<text x="89" y="295.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Posterior</text>
+<text x="89" y="316.5" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">talofibular</text>
+<line x1="176.8" y1="355.6" x2="120" y2="470" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="176.8" cy="355.6" r="3" fill="#1b2430"/>
+<text x="120" y="492" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">Calcaneofibular</text>
+<line x1="588.8" y1="298.0" x2="650" y2="190" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="588.8" cy="298.0" r="3" fill="#1b2430"/>
+<text x="656" y="196.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Medial malleolus</text>
+<line x1="620.0" y1="331.6" x2="660" y2="465" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="620.0" cy="331.6" r="3" fill="#1b2430"/>
+<text x="660" y="487" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">Deltoid ligament</text>
+<line x1="536.0" y1="347.6" x2="490" y2="465" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="536.0" cy="347.6" r="3" fill="#1b2430"/>
+<text x="490" y="487" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">Spring ligament</text>
+</svg>

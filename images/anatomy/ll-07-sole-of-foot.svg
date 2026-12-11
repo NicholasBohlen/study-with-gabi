@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400.0" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#1b2430">Sole of the foot: plantar nerves and arch</text>
+
+<defs><clipPath id="sole"><path d="M 400 517 C 348 517 336 480 336 440 C 336 385 316 300 300 245 C 292 215 300 192 320 186 L 510 168 C 540 175 538 215 530 250 C 516 312 470 350 468 400 C 466 445 458 517 400 517 Z"/></clipPath>
+<clipPath id="t4m"><rect x="357" y="80" width="60" height="120"/></clipPath>
+<clipPath id="t4l"><rect x="300" y="80" width="57" height="120"/></clipPath></defs>
+<g clip-path="url(#sole)">
+<rect x="250" y="150" width="320" height="400" fill="#fbe0cc"/>
+<path d="M 250 150 L 357 150 L 357 200 L 380 410 L 250 410 Z" fill="#d6eccf"/>
+<rect x="250" y="410" width="320" height="140" fill="#d5e6f5"/>
+</g>
+<path d="M 400 517 C 348 517 336 480 336 440 C 336 385 316 300 300 245 C 292 215 300 192 320 186 L 510 168 C 540 175 538 215 530 250 C 516 312 470 350 468 400 C 466 445 458 517 400 517 Z" fill="none" stroke="#6b5b4f" stroke-width="2.5"/>
+<g stroke="#6b5b4f" stroke-width="2.5">
+<ellipse cx="492" cy="140" rx="27" ry="40" fill="#fbe0cc"/>
+<ellipse cx="438" cy="124" rx="18" ry="32" fill="#fbe0cc"/>
+<ellipse cx="397" cy="131" rx="17" ry="30" fill="#fbe0cc"/>
+<ellipse cx="357" cy="146" rx="16" ry="26" clip-path="url(#t4m)" fill="#fbe0cc" stroke="none"/>
+<ellipse cx="357" cy="146" rx="16" ry="26" clip-path="url(#t4l)" fill="#d6eccf" stroke="none"/>
+<ellipse cx="357" cy="146" rx="16" ry="26" fill="none"/>
+<ellipse cx="322" cy="168" rx="14" ry="21" fill="#d6eccf"/>
+</g>
+<path d="M 590 432 Q 525 424 470 418" fill="none" stroke="#d79b00" stroke-linecap="round" stroke-width="7"/>
+<path d="M 522 425 L 432 468 M 506 424 L 446 500" fill="none" stroke="#d79b00" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M 470 418 C 482 380 492 330 486 240" fill="none" stroke="#d79b00" stroke-linecap="round" stroke-width="5"/>
+<path d="M 486 242 L 514 162 M 486 242 L 463 176 M 486 242 L 417 180 M 486 242 L 377 188" fill="none" stroke="#d79b00" stroke-linecap="round" stroke-width="3"/>
+<path d="M 470 418 C 430 398 372 350 342 318" fill="none" stroke="#d79b00" stroke-linecap="round" stroke-width="5"/>
+<path d="M 342 318 L 339 192 M 342 318 L 312 196" fill="none" stroke="#d79b00" stroke-linecap="round" stroke-width="3"/>
+<path d="M 590 446 Q 525 440 462 432" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="5"/>
+<path d="M 462 432 C 420 414 352 362 330 318 C 322 298 340 286 372 283 C 412 280 446 276 470 262" fill="none" stroke="#c0392b" stroke-linecap="round" stroke-width="5"/>
+<circle cx="470" cy="262" r="6" fill="#c0392b"/>
+<text x="400" y="545" font-size="16" text-anchor="middle" fill="#4a5563">Right foot, plantar view (looking at the sole)</text>
+<text x="272" y="512" font-size="18" text-anchor="middle" fill="#4a5563">LATERAL</text>
+<text x="545" y="512" font-size="18" text-anchor="middle" fill="#4a5563">MEDIAL</text>
+
+<rect x="590" y="65" width="20" height="20" fill="#fbe0cc" stroke="#6b5b4f" stroke-width="1.5"/>
+<text x="618" y="80" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Medial plantar n.</text>
+<rect x="590" y="95" width="20" height="20" fill="#d6eccf" stroke="#6b5b4f" stroke-width="1.5"/>
+<text x="618" y="110" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Lateral plantar n.</text>
+<rect x="590" y="125" width="20" height="20" fill="#d5e6f5" stroke="#6b5b4f" stroke-width="1.5"/>
+<text x="618" y="140" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Calcaneal branches</text>
+<text x="590" y="170" font-size="16" text-anchor="start" font-weight="normal" fill="#4a5563">Skin areas</text>
+<line x1="575" y1="431" x2="640" y2="395" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="575" cy="431" r="3" fill="#1b2430"/>
+<text x="646" y="401.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Tibial nerve</text>
+<line x1="462" y1="476" x2="600" y2="476" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="462" cy="476" r="3" fill="#1b2430"/>
+<text x="606" y="471.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Medial calcaneal</text>
+<text x="606" y="492.5" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">branches</text>
+<line x1="489" y1="320" x2="580" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="489" cy="320" r="3" fill="#1b2430"/>
+<text x="586" y="306.0" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Medial plantar nerve</text>
+<line x1="400" y1="371" x2="230" y2="380" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="400" cy="371" r="3" fill="#1b2430"/>
+<text x="224" y="386.0" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Lateral plantar nerve</text>
+<line x1="388" y1="385" x2="230" y2="430" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="388" cy="385" r="3" fill="#1b2430"/>
+<text x="224" y="436.0" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Lateral plantar artery</text>
+<line x1="372" y1="283" x2="230" y2="283" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="372" cy="283" r="3" fill="#1b2430"/>
+<text x="224" y="289.0" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Plantar arch</text>
+</svg>

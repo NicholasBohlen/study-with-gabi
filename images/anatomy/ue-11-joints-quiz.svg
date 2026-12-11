@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400.0" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Carpal bones (right hand, palmar view)</text>
+<text x="20" y="74" font-size="18" text-anchor="start" font-weight="normal" fill="#4a5563" font-style="italic">Palm toward you, fingers up: thumb side is right</text>
+<path d="M 352 505 L 354 462 L 470 452 L 580 438 L 606 425 L 612 460 L 608 505 Z" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<path d="M 245 505 L 248 470 L 240 446 L 252 440 L 270 455 L 330 462 L 334 505 Z" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<polygon points="352,452 352,440 262,436 272,449" fill="#cfe0f0" stroke="#4f6d8f" stroke-width="2"/>
+<polyline points="522,272 540,105" fill="none" stroke="#6f6f6f" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="522,272 540,105" fill="none" stroke="#e3e3e3" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="448,272 452,105" fill="none" stroke="#6f6f6f" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="448,272 452,105" fill="none" stroke="#e3e3e3" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="398,272 380,105" fill="none" stroke="#6f6f6f" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="398,272 380,105" fill="none" stroke="#e3e3e3" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="338,272 300,105" fill="none" stroke="#6f6f6f" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="338,272 300,105" fill="none" stroke="#e3e3e3" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="612,292 690,180" fill="none" stroke="#6f6f6f" stroke-width="33" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="612,292 690,180" fill="none" stroke="#e3e3e3" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="545" cy="395" rx="50" ry="28" transform="rotate(-25 545 395)" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="462" cy="405" rx="38" ry="32" transform="rotate(0 462 405)" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="388" cy="398" rx="36" ry="28" transform="rotate(0 388 398)" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="596" cy="322" rx="36" ry="30" transform="rotate(-20 596 322)" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="528" cy="316" rx="30" ry="28" transform="rotate(0 528 316)" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="458" cy="320" rx="38" ry="42" transform="rotate(0 458 320)" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="382" cy="320" rx="38" ry="36" transform="rotate(0 382 320)" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<circle cx="356" cy="390" r="20" fill="#d6d6d6" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="368" cy="336" rx="13" ry="10" fill="#cfcfcf" stroke="#6f6f6f" stroke-width="2.5"/>
+<line x1="548" y1="395" x2="690" y2="410" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="548" cy="395" r="3" fill="#1b2430"/>
+<circle cx="705" cy="410" r="14" fill="#1b2430"/>
+<text x="705" y="416.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="462" y1="418" x2="462" y2="522" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="462" cy="418" r="3" fill="#1b2430"/>
+<circle cx="462" cy="537" r="14" fill="#1b2430"/>
+<text x="462" y="543.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="398" y1="408" x2="150" y2="410" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="398" cy="408" r="3" fill="#1b2430"/>
+<circle cx="135" cy="410" r="14" fill="#1b2430"/>
+<text x="135" y="416.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="350" y1="384" x2="150" y2="360" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="350" cy="384" r="3" fill="#1b2430"/>
+<circle cx="135" cy="360" r="14" fill="#1b2430"/>
+<text x="135" y="366.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="388" y1="306" x2="150" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="388" cy="306" r="3" fill="#1b2430"/>
+<circle cx="135" cy="300" r="14" fill="#1b2430"/>
+<text x="135" y="306.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="455" y1="300" x2="150" y2="225" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="455" cy="300" r="3" fill="#1b2430"/>
+<circle cx="135" cy="225" r="14" fill="#1b2430"/>
+<text x="135" y="231.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<line x1="530" y1="302" x2="690" y2="110" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="530" cy="302" r="3" fill="#1b2430"/>
+<circle cx="705" cy="110" r="14" fill="#1b2430"/>
+<text x="705" y="116.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<line x1="600" y1="326" x2="690" y2="330" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="600" cy="326" r="3" fill="#1b2430"/>
+<circle cx="705" cy="330" r="14" fill="#1b2430"/>
+<text x="705" y="336.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+<line x1="560" y1="478" x2="690" y2="480" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="560" cy="478" r="3" fill="#1b2430"/>
+<text x="696" y="486.5" font-size="19" text-anchor="start" fill="#1b2430">Radius</text>
+<line x1="290" y1="485" x2="150" y2="505" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="290" cy="485" r="3" fill="#1b2430"/>
+<text x="144" y="511.5" font-size="19" text-anchor="end" fill="#1b2430">Ulna</text>
+<line x1="300" y1="442" x2="150" y2="458" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="442" r="3" fill="#1b2430"/>
+<text x="144" y="464.5" font-size="19" text-anchor="end" fill="#1b2430">Articular disc</text>
+</svg>

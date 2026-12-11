@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400.0" y="36" font-size="26" text-anchor="middle" font-weight="bold" fill="#1b2430"><tspan x="400.0">Femoral triangle (right side, front view)</tspan></text>
+<path d="M 150 125 L 580 150 L 430 480 Z" fill="#fbe3d6"/>
+<path d="M 352 132 C 360 250 385 360 410 500" fill="none" stroke="#c0392b" stroke-width="18" stroke-linecap="round"/>
+<path d="M 402 135 C 408 250 420 360 432 500" fill="none" stroke="#2e6fb5" stroke-width="22" stroke-linecap="round"/>
+<path d="M 292 128 L 300 215" stroke="#d79b00" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M 300 212 L 262 300" stroke="#d79b00" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M 300 212 L 285 320" stroke="#d79b00" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M 300 212 L 312 315" stroke="#d79b00" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M 300 212 L 330 295" stroke="#d79b00" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M 428 138 L 470 142 L 448 230 Z" fill="#ffffff" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<ellipse cx="448" cy="168" rx="9" ry="13" fill="#9fd08a" stroke="#4f8a3b" stroke-width="2"/>
+<path d="M 326 134 L 476 140 C 476 190 458 240 442 262 L 352 262 C 335 245 322 200 326 134 Z" fill="none" stroke="#5a5a5a" stroke-width="2.5"/>
+<path d="M 128 130 L 192 124 L 470 520 L 412 535 Z" fill="#f4b8a0" stroke="#b5654a" stroke-width="2.5"/>
+<path d="M 540 150 L 598 158 L 488 520 L 410 505 Z" fill="#f8cdb8" stroke="#b5654a" stroke-width="2.5"/>
+<path d="M 128 130 L 192 124 L 470 520 L 412 535 Z" fill="#f4b8a0" stroke="#b5654a" stroke-width="2.5"/>
+<path d="M 140 118 Q 360 150 585 140" fill="none" stroke="#5a4636" stroke-width="7" stroke-linecap="round"/>
+<circle cx="140" cy="116" r="9" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2"/>
+<circle cx="588" cy="140" r="9" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2"/>
+<text x="140" y="92" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430"><tspan x="140">ASIS</tspan></text>
+<text x="600" y="118" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="600">Pubic tubercle</tspan></text>
+<text x="30" y="545" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430" font-style="italic"><tspan x="30">Lateral</tspan></text>
+<text x="785" y="545" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430" font-style="italic"><tspan x="785">Medial</tspan></text>
+<line x1="104" y1="539" x2="690" y2="539" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="272" y1="80" x2="262" y2="134" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="262" cy="134" r="3.5" fill="#1b2430"/>
+<line x1="108" y1="404" x2="300" y2="385" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="385" r="3.5" fill="#1b2430"/>
+<line x1="636" y1="405" x2="512" y2="380" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="512" cy="380" r="3.5" fill="#1b2430"/>
+<line x1="94" y1="226" x2="294" y2="180" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="294" cy="180" r="3.5" fill="#1b2430"/>
+<line x1="636" y1="306" x2="368" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="368" cy="300" r="3.5" fill="#1b2430"/>
+<line x1="636" y1="234" x2="413" y2="228" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="413" cy="228" r="3.5" fill="#1b2430"/>
+<line x1="636" y1="156" x2="456" y2="172" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="456" cy="172" r="3.5" fill="#1b2430"/>
+<line x1="94" y1="305" x2="342" y2="248" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="342" cy="248" r="3.5" fill="#1b2430"/>
+<text x="230" y="74" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="230">Inguinal ligament</tspan></text>
+<text x="14" y="410" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="14">Sartorius</tspan></text>
+<text x="640" y="400" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="640">Adductor</tspan><tspan x="640" dy="23">longus</tspan></text>
+<text x="14" y="220" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="14">Femoral</tspan><tspan x="14" dy="23">nerve</tspan></text>
+<text x="640" y="300" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="640">Femoral</tspan><tspan x="640" dy="23">artery</tspan></text>
+<text x="640" y="228" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="640">Femoral</tspan><tspan x="640" dy="23">vein</tspan></text>
+<text x="640" y="150" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="640">Femoral canal</tspan><tspan x="640" dy="23">(lymph node)</tspan></text>
+<text x="14" y="300" font-size="20" text-anchor="start" font-weight="normal" fill="#1b2430"><tspan x="14">Femoral</tspan><tspan x="14" dy="23">sheath</tspan></text>
+</svg>
