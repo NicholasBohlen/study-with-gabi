@@ -9,16 +9,16 @@
   },
   "courses": [
     {
-      "id": "winter-2026-physio",
+      "id": "winter-2026-physio-unit",
       "term": "Winter 2026",
-      "title": "Physiology (sample)",
-      "file": "courses/winter-2026-physio.json"
+      "title": "Physiology: GI, endocrine, repro",
+      "file": "courses/winter-2026-physio-unit.json"
     },
     {
-      "id": "winter-2026-pharm",
+      "id": "winter-2026-anatomy",
       "term": "Winter 2026",
-      "title": "Pharm & Biochem (sample)",
-      "file": "courses/winter-2026-pharm.json"
+      "title": "Anatomy: back, embryology, limbs, trunk",
+      "file": "courses/winter-2026-anatomy.json"
     }
   ]
 }

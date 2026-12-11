@@ -103,7 +103,9 @@ document.addEventListener('click', e => {
 
 // Saves every picture in the classes she's studying for offline use.
 function precacheImages() {
-  const urls = new Set();
+  // Every class file too: the first visit's own downloads happen before the offline
+  // worker is running, so without this a class could be missing on the first trip offline.
+  const urls = new Set(content.courses.filter(c => c.file).map(c => c.file));
   for (const t of studying()) {
     for (const c of t.cards || []) { if (c.frontImg) urls.add(c.frontImg); if (c.backImg) urls.add(c.backImg); }
     for (const q of t.questions || []) if (q.img) urls.add(q.img);
