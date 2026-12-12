@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Deep cervical fascia: cross section</text>
+<g transform="translate(400 308) scale(0.86) translate(-400 -300)">
+<ellipse cx="400" cy="300" rx="232" ry="202" fill="#fbeee6" stroke="#9c7b6b" stroke-width="2.5"/>
+<ellipse cx="400" cy="300" rx="215" ry="185" fill="#fafafa" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="400" cy="400" rx="118" ry="84" fill="#efe6f4" stroke="#8a4fa0" stroke-width="3"/>
+<path d="M 330 312 Q 400 300 470 312 Q 400 336 330 322 Z" fill="#fff1b8" stroke="none"/>
+<ellipse cx="400" cy="220" rx="96" ry="92" fill="#e8f0fb" stroke="#3d5fa8" stroke-width="3"/>
+<ellipse cx="362" cy="148" rx="30" ry="9" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="438" cy="148" rx="30" ry="9" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<path d="M 338 190 Q 330 230 352 262 Q 372 262 374 230 Q 376 200 400 176 Q 424 200 426 230 Q 428 262 448 262 Q 470 230 462 190 Q 440 166 400 166 Q 360 166 338 190 Z" fill="#f2c6c2" stroke="#a35a55" stroke-width="2"/>
+<circle cx="400" cy="214" r="30" fill="#ffffff" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 384 238 A 26 26 0 1 1 416 238" fill="none" stroke="#9a9a9a" stroke-width="6"/>
+<ellipse cx="400" cy="275" rx="30" ry="15" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<circle cx="400" cy="372" r="36" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 368 392 L 345 405 L 345 418 L 372 408 Z M 432 392 L 455 405 L 455 418 L 428 408 Z" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 388 404 L 392 452 L 408 452 L 412 404 Z" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<ellipse cx="372" cy="338" rx="14" ry="8" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="428" cy="338" rx="14" ry="8" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="312" cy="400" rx="26" ry="16" transform="rotate(-20 312 400)" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="488" cy="400" rx="26" ry="16" transform="rotate(20 488 400)" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="360" cy="448" rx="30" ry="18" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="440" cy="448" rx="30" ry="18" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<circle cx="288" cy="272" r="31" fill="#ffffff" stroke="#555555" stroke-width="2.5"/>
+<circle cx="300" cy="266" r="10" fill="#c0392b"/>
+<circle cx="276" cy="264" r="12" fill="#2e6fb5"/>
+<circle cx="288" cy="287" r="6" fill="#d79b00"/>
+<circle cx="512" cy="272" r="31" fill="#ffffff" stroke="#555555" stroke-width="2.5"/>
+<circle cx="500" cy="266" r="10" fill="#c0392b"/>
+<circle cx="524" cy="264" r="12" fill="#2e6fb5"/>
+<circle cx="512" cy="287" r="6" fill="#d79b00"/>
+<ellipse cx="252" cy="168" rx="44" ry="20" transform="rotate(-40 252 168)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="548" cy="168" rx="44" ry="20" transform="rotate(40 548 168)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="262" cy="428" rx="58" ry="17" transform="rotate(38 262 428)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="538" cy="428" rx="58" ry="17" transform="rotate(-38 538 428)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+</g>
+<text x="400" y="90" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430" font-style="italic">Anterior</text>
+<text x="400" y="548" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430" font-style="italic">Posterior</text>
+<text x="400" y="375" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">C7</text>
+<line x1="120" y1="126" x2="267" y2="196" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="267" cy="196" r="3" fill="#1b2430"/>
+<text x="10" y="118" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Sternocleidomastoid</text>
+<line x1="100" y1="212" x2="219" y2="274" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="219" cy="274" r="3" fill="#1b2430"/>
+<text x="12" y="210" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Investing</text>
+<text x="12" y="231" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">layer</text>
+<line x1="80" y1="342" x2="281" y2="284" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="281" cy="284" r="3" fill="#1b2430"/>
+<text x="12" y="340" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Carotid</text>
+<text x="12" y="361" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">sheath</text>
+<line x1="100" y1="474" x2="262" y2="427" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="262" cy="427" r="3" fill="#1b2430"/>
+<text x="12" y="480" font-size="18" text-anchor="start" font-weight="normal" fill="#1b2430">Trapezius</text>
+<line x1="690" y1="118" x2="467" y2="198" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="467" cy="198" r="3" fill="#1b2430"/>
+<text x="788" y="110" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Pretracheal</text>
+<text x="788" y="131" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">layer</text>
+<line x1="715" y1="212" x2="436" y2="256" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="436" cy="256" r="3" fill="#1b2430"/>
+<text x="788" y="210" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Thyroid</text>
+<text x="788" y="231" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">gland</text>
+<line x1="650" y1="322" x2="445" y2="322" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="445" cy="322" r="3" fill="#1b2430"/>
+<text x="788" y="318" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Retropharyngeal</text>
+<text x="788" y="339" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">space</text>
+<line x1="680" y1="440" x2="499" y2="377" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="499" cy="377" r="3" fill="#1b2430"/>
+<text x="788" y="440" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">Prevertebral</text>
+<text x="788" y="461" font-size="18" text-anchor="end" font-weight="normal" fill="#1b2430">layer</text>
+</svg>

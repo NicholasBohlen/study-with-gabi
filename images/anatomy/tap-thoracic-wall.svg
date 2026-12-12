@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="26" text-anchor="middle" fill="#1b2430" font-weight="bold">Intercostal space (coronal section)</text>
+<rect x="240" y="100" width="46" height="400" fill="#fdf1dc" stroke="#b9a27a" stroke-width="2"/>
+<rect x="472" y="100" width="70" height="400" rx="10" fill="#fbe3e6" stroke="#c48b95" stroke-width="2"/>
+<rect x="292" y="212" width="30" height="170" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<rect x="330" y="212" width="30" height="170" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<rect x="414" y="203" width="24" height="179" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<path d="M 300 118 H 430 Q 440 118 440 128 V 205 H 414 V 186 H 362 V 214 H 300 Q 290 214 290 204 V 128 Q 290 118 300 118 Z" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<path d="M 300 380 H 430 Q 440 380 440 390 V 470 Q 440 480 430 480 H 300 Q 290 480 290 470 V 390 Q 290 380 300 380 Z" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<line x1="450" y1="100" x2="450" y2="500" stroke="#7d5ba6" stroke-width="3"/>
+<circle cx="388" cy="197" r="9" fill="#2e6fb5" stroke="#1d4f86" stroke-width="1.5"/>
+<circle cx="388" cy="218" r="8" fill="#c0392b" stroke="#8e2a1f" stroke-width="1.5"/>
+<circle cx="388" cy="239" r="8" fill="#d79b00" stroke="#9a6f00" stroke-width="1.5"/>
+<line x1="120" y1="365" x2="452" y2="365" stroke="#555555" stroke-width="5"/>
+<polygon points="452,359 468,365 452,371" fill="#555555"/>
+<text x="365" y="172" font-size="18" text-anchor="middle" fill="#1b2430">Rib above</text>
+<text x="365" y="436" font-size="18" text-anchor="middle" fill="#1b2430">Rib below</text>
+<text x="507" y="300" font-size="18" text-anchor="middle" fill="#1b2430">Lung</text>
+<text x="40" y="80" font-size="18" text-anchor="start" fill="#1b2430" font-style="italic">Outside</text>
+<text x="780" y="80" font-size="18" text-anchor="end" fill="#1b2430" font-style="italic">Inside (chest cavity)</text>
+<line x1="70" y1="200" x2="70" y2="140" stroke="#1b2430" stroke-width="2"/>
+<polygon points="63,148 70,132 77,148" fill="#1b2430"/>
+<text x="70" y="222" font-size="18" text-anchor="middle" fill="#1b2430" font-style="italic">Superior</text>
+<line x1="232" y1="262" x2="307" y2="285" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="307" cy="285" r="3.5" fill="#1b2430"/>
+<text x="226" y="268" font-size="18" text-anchor="end" fill="#1b2430">External intercostal</text>
+<line x1="232" y1="312" x2="345" y2="320" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="345" cy="320" r="3.5" fill="#1b2430"/>
+<text x="226" y="318" font-size="18" text-anchor="end" fill="#1b2430">Internal intercostal</text>
+<line x1="575" y1="315" x2="426" y2="315" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="426" cy="315" r="3.5" fill="#1b2430"/>
+<text x="581" y="321" font-size="18" text-anchor="start" fill="#1b2430">Innermost intercostal</text>
+<line x1="575" y1="160" x2="388" y2="197" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="388" cy="197" r="3.5" fill="#1b2430"/>
+<text x="581" y="166" font-size="18" text-anchor="start" fill="#1b2430">Intercostal vein</text>
+<line x1="575" y1="205" x2="388" y2="218" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="388" cy="218" r="3.5" fill="#1b2430"/>
+<text x="581" y="211" font-size="18" text-anchor="start" fill="#1b2430">Intercostal artery</text>
+<line x1="575" y1="255" x2="388" y2="239" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="388" cy="239" r="3.5" fill="#1b2430"/>
+<text x="581" y="261" font-size="18" text-anchor="start" fill="#1b2430">Intercostal nerve</text>
+<line x1="575" y1="400" x2="450" y2="400" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="450" cy="400" r="3.5" fill="#1b2430"/>
+<text x="581" y="406" font-size="18" text-anchor="start" fill="#1b2430">Parietal pleura</text>
+<line x1="232" y1="430" x2="205" y2="365" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="205" cy="365" r="3.5" fill="#1b2430"/>
+<text x="226" y="436" font-size="18" text-anchor="end" fill="#1b2430">Chest tube site</text>
+</svg>

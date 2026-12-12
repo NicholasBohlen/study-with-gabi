@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" text-anchor="middle" font-weight="bold" fill="#1b2430">Nerves that move the eye, lid and pupil</text>
+<text x="300" y="80" font-size="18" text-anchor="middle" fill="#1b2430">Patient's right eye as you face them (nose to the right)</text>
+<ellipse cx="300" cy="300" rx="75" ry="42" fill="#ffffff" stroke="#5a5a5a" stroke-width="3"/>
+<circle cx="300" cy="300" r="28" fill="#a9cbe8" stroke="#2e6fb5" stroke-width="2"/>
+<circle cx="300" cy="300" r="11" fill="#1b2430"/>
+<line x1="215" y1="300" x2="166.0" y2="300.0" stroke="#b0583a" stroke-width="5" stroke-linecap="round"/><polygon points="150,300 166.0,309.0 166.0,291.0" fill="#b0583a"/>
+<line x1="385" y1="300" x2="434.0" y2="300.0" stroke="#b0583a" stroke-width="5" stroke-linecap="round"/><polygon points="450,300 434.0,291.0 434.0,309.0" fill="#b0583a"/>
+<line x1="255" y1="252" x2="214.0" y2="191.3" stroke="#b0583a" stroke-width="5" stroke-linecap="round"/><polygon points="205,178 206.5,196.3 221.4,186.2" fill="#b0583a"/>
+<line x1="345" y1="252" x2="386.0" y2="191.3" stroke="#b0583a" stroke-width="5" stroke-linecap="round"/><polygon points="395,178 378.6,186.2 393.5,196.3" fill="#b0583a"/>
+<line x1="255" y1="348" x2="214.0" y2="408.7" stroke="#b0583a" stroke-width="5" stroke-linecap="round"/><polygon points="205,422 221.4,413.8 206.5,403.7" fill="#b0583a"/>
+<line x1="345" y1="348" x2="386.0" y2="408.7" stroke="#b0583a" stroke-width="5" stroke-linecap="round"/><polygon points="395,422 393.5,403.7 378.6,413.8" fill="#b0583a"/>
+<text x="300" y="525" font-size="18" text-anchor="middle" fill="#1b2430">Arrow = gaze direction that tests the muscle</text>
+<line x1="596" y1="65" x2="596" y2="535" stroke="#c8c8c8" stroke-width="2"/>
+<text x="700" y="85" font-size="20" text-anchor="middle" font-weight="bold" fill="#1b2430">Lid and pupil</text>
+<rect x="615" y="105" width="170" height="55" rx="8" fill="#eeeeee" stroke="#d79b00" stroke-width="3"/>
+<path d="M622,160 L622,317" fill="none" stroke="#d79b00" stroke-width="4"/>
+<path d="M622,227 L630,227 M622,317 L630,317" fill="none" stroke="#d79b00" stroke-width="4"/>
+<rect x="630" y="200" width="160" height="55" rx="8" fill="#fbe0c8" stroke="#b0583a" stroke-width="2"/>
+<rect x="630" y="290" width="160" height="55" rx="8" fill="#fbe0c8" stroke="#b0583a" stroke-width="2"/>
+<text x="710" y="312" font-size="18" text-anchor="middle" fill="#1b2430">Dilator</text>
+<text x="710" y="333" font-size="18" text-anchor="middle" fill="#1b2430">pupillae</text>
+<text x="700" y="395" font-size="18" text-anchor="middle" fill="#1b2430">Sympathetic loss</text>
+<text x="700" y="416" font-size="18" text-anchor="middle" fill="#1b2430">(Horner): partial</text>
+<text x="700" y="437" font-size="18" text-anchor="middle" fill="#1b2430">ptosis, miosis,</text>
+<text x="700" y="458" font-size="18" text-anchor="middle" fill="#1b2430">anhidrosis</text>
+<circle cx="124" cy="300" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="124" y="306" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="195" cy="160" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="195" y="166" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<circle cx="405" cy="160" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="405" y="166" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="476" cy="300" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="476" y="306" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<circle cx="405" cy="442" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="405" y="448" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<circle cx="195" cy="442" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="195" y="448" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<circle cx="700" cy="132" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="700" y="138" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<circle cx="710" cy="227" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="710" y="233" font-size="17" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+</svg>

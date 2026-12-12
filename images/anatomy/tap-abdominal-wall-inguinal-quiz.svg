@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="26" text-anchor="middle" fill="#1b2430" font-weight="bold">Inguinal region and Hesselbach's triangle</text>
+<polygon points="60,90 590,90 590,440 500,440 100,180 60,160" fill="#fdf1dc" stroke="none"/>
+<polygon points="100,180 500,440 500,530 60,530 60,200" fill="#f3f0ea" stroke="none"/>
+<rect x="500" y="90" width="90" height="350" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<line x1="590" y1="80" x2="590" y2="530" stroke="#1b2430" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M 60 150 Q 85 165 100 180 Q 90 200 60 205 Z" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<path d="M 490 440 L 500 436 L 590 440 L 590 470 L 480 470 Z" fill="#e3e3e3" stroke="#6b6b6b" stroke-width="2.5"/>
+<polygon points="385,357 500,190 500,437" fill="#9fd08a" fill-opacity="0.55" stroke="#4f8a3b" stroke-width="2"/>
+<path d="M 345 300 L 500 402 L 492 424 L 337 322 Z" fill="#f7c98f" fill-opacity="0.8" stroke="#c78f4f" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M 100 180 Q 300 320 500 440" fill="none" stroke="#7a6a50" stroke-width="7" stroke-linecap="round"/>
+<path d="M 380 360 L 495 193 L 525 150" fill="none" stroke="#2e6fb5" stroke-width="5" stroke-linecap="round"/>
+<path d="M 390 362 L 505 195 L 535 152" fill="none" stroke="#c0392b" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="345" cy="311" rx="22" ry="14" fill="#ffffff" stroke="#1b2430" stroke-width="3"/>
+<polygon points="482,432 515,432 488,398" fill="#ffffff" stroke="#1b2430" stroke-width="3"/>
+<circle cx="500" cy="442" r="7" fill="#bdbdbd" stroke="#6b6b6b" stroke-width="2"/>
+<path d="M 345 311 L 497 414 L 505 490" fill="none" stroke="#7d3fa6" stroke-width="3.5" stroke-dasharray="10 6"/>
+<polygon points="497,488 506,508 513,487" fill="#7d3fa6"/>
+<circle cx="100" cy="180" r="6" fill="#6b6b6b"/>
+<text x="400" y="66" font-size="18" text-anchor="middle" fill="#1b2430" font-style="italic">Right groin, front view, layers see-through</text>
+<text x="20" y="104" font-size="18" text-anchor="start" fill="#1b2430" font-style="italic">Lateral</text>
+<text x="780" y="104" font-size="18" text-anchor="end" fill="#1b2430" font-style="italic">Medial</text>
+<text x="695" y="498" font-size="18" text-anchor="middle" fill="#1b2430" font-style="italic">Purple dashes:</text>
+<text x="695" y="520" font-size="18" text-anchor="middle" fill="#1b2430" font-style="italic">indirect hernia path</text>
+<line x1="55" y1="140" x2="100" y2="180" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="100" cy="180" r="3.5" fill="#1b2430"/>
+<circle cx="55" cy="140" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="55" y="146.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+<line x1="155" y1="320" x2="200" y2="247" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="200" cy="247" r="3.5" fill="#1b2430"/>
+<circle cx="155" cy="320" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="155" y="326.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+<line x1="265" y1="420" x2="345" y2="311" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="345" cy="311" r="3.5" fill="#1b2430"/>
+<circle cx="265" cy="420" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="265" y="426.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+<line x1="405" y1="480" x2="495" y2="420" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="495" cy="420" r="3.5" fill="#1b2430"/>
+<circle cx="405" cy="480" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="405" y="486.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+<line x1="385" y1="140" x2="447" y2="270" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="447" cy="270" r="3.5" fill="#1b2430"/>
+<circle cx="385" cy="140" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="385" y="146.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">5</text>
+<line x1="635" y1="160" x2="550" y2="220" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="550" cy="220" r="3.5" fill="#1b2430"/>
+<circle cx="635" cy="160" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="635" y="166.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">6</text>
+<line x1="635" y1="330" x2="468" y2="330" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="468" cy="330" r="3.5" fill="#1b2430"/>
+<circle cx="635" cy="330" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="635" y="336.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">7</text>
+<line x1="435" y1="530" x2="500" y2="442" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="500" cy="442" r="3.5" fill="#1b2430"/>
+<circle cx="435" cy="530" r="15" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="435" y="536.5" font-size="19" text-anchor="middle" fill="#ffffff" font-weight="bold">8</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Placenta and umbilical cord (schematic)</text>
+<rect x="40" y="445" width="480" height="42" fill="#f2b8a2" stroke="#b8643c" stroke-width="2"/>
+<rect x="40" y="222" width="480" height="165" fill="#f8dede"/>
+<path d="M 40 445 L 40 385 L 180 385 L 192 300 Q 200 290 208 300 L 220 385 L 340 385 L 352 300 Q 360 290 368 300 L 380 385 L 520 385 L 520 445 Z" fill="#fbe1cc" stroke="#b8643c" stroke-width="2"/>
+<path d="M 120 222 L 120 352 M 120 258 L 80 296 L 74 342 M 120 258 L 160 296 L 166 340 M 120 300 L 98 340 M 120 300 L 142 344 M 80 296 L 58 318 M 160 296 L 182 320" fill="none" stroke="#4f8a43" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120 222 L 120 352 M 120 258 L 80 296 L 74 342 M 120 258 L 160 296 L 166 340 M 120 300 L 98 340 M 120 300 L 142 344 M 80 296 L 58 318 M 160 296 L 182 320" fill="none" stroke="#cfe8c4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 440 222 L 440 352 M 440 258 L 400 296 L 394 342 M 440 258 L 480 296 L 486 340 M 440 300 L 418 340 M 440 300 L 462 344 M 400 296 L 378 318 M 480 296 L 502 320" fill="none" stroke="#4f8a43" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 440 222 L 440 352 M 440 258 L 400 296 L 394 342 M 440 258 L 480 296 L 486 340 M 440 300 L 418 340 M 440 300 L 462 344 M 400 296 L 378 318 M 480 296 L 502 320" fill="none" stroke="#cfe8c4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280 222 L 280 385 M 280 258 L 240 296 L 234 342 M 280 258 L 320 296 L 326 340 M 280 300 L 258 340 M 280 300 L 302 344 M 240 296 L 218 318 M 320 296 L 342 320" fill="none" stroke="#4f8a43" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 280 222 L 280 385 M 280 258 L 240 296 L 234 342 M 280 258 L 320 296 L 326 340 M 280 300 L 258 340 M 280 300 L 302 344 M 240 296 L 218 318 M 320 296 L 342 320" fill="none" stroke="#cfe8c4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 75 487 C 60 475 90 465 75 452 C 60 440 90 430 75 417 C 62 405 85 398 78 386" fill="none" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+<path d="M 78 386 L 74 366 M 78 386 L 92 368 M 78 386 L 60 372" fill="none" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/>
+<path d="M 470 386 C 476 410 464 430 472 450 C 478 468 466 478 470 487" fill="none" stroke="#2e6fb5" stroke-width="7" stroke-linecap="round"/>
+<rect x="40" y="190" width="480" height="32" fill="#d6e6f7" stroke="#2e5f99" stroke-width="2"/>
+<rect x="40" y="184" width="480" height="6" fill="#ffffff" stroke="#5d6670" stroke-width="1.5"/>
+<path d="M 270 206 L 120 206 L 120 222 M 270 206 L 440 206 L 440 222" fill="none" stroke="#c0392b" stroke-width="3"/>
+<path d="M 290 214 L 136 214 M 290 214 L 456 214" fill="none" stroke="#2e6fb5" stroke-width="3"/>
+<rect x="255" y="70" width="50" height="114" fill="#eef2f7" stroke="#5d6670" stroke-width="2"/>
+<path d="M 280 72 L 280 184" stroke="#2e6fb5" stroke-width="8"/>
+<path d="M 266 72 C 260 95 272 110 266 130 C 260 150 272 165 266 184" fill="none" stroke="#c0392b" stroke-width="4"/>
+<path d="M 294 72 C 300 95 288 110 294 130 C 300 150 288 165 294 184" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="690" y="74" font-size="18" text-anchor="middle" fill="#6b7785" font-weight="bold">Cord in cross-section</text>
+<circle cx="690" cy="145" r="56" fill="#eef2f7" stroke="#5d6670" stroke-width="2"/>
+<circle cx="690" cy="160" r="19" fill="#9fc0e6" stroke="#2e6fb5" stroke-width="3"/>
+<circle cx="668" cy="122" r="11" fill="#f0b2aa" stroke="#c0392b" stroke-width="3"/>
+<circle cx="712" cy="122" r="11" fill="#f0b2aa" stroke="#c0392b" stroke-width="3"/>
+<text x="314" y="90" font-size="18" text-anchor="start" fill="#6b7785" font-weight="bold">Umbilical cord</text>
+<text x="690" y="225" font-size="18" text-anchor="middle" fill="#6b7785" font-style="italic">Wharton jelly</text>
+<text x="46" y="176" font-size="18" text-anchor="start" fill="#6b7785" font-weight="bold">Amnion</text>
+<text x="280" y="472" font-size="18" text-anchor="middle" fill="#6b7785" font-weight="bold">Myometrium</text>
+<text x="470" y="520" font-size="18" text-anchor="middle" fill="#6b7785" font-weight="bold">Endometrial vein</text>
+<line x1="470" y1="502" x2="470" y2="489" stroke="#6b7785" stroke-width="1.6"/>
+<line x1="600" y1="108" x2="657" y2="120" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="657" cy="120" r="3.5" fill="#1b2430"/>
+<circle cx="600" cy="108" r="15" fill="#1b2430"/>
+<text x="600" y="114.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="600" y1="178" x2="671" y2="163" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="671" cy="163" r="3.5" fill="#1b2430"/>
+<circle cx="600" cy="178" r="15" fill="#1b2430"/>
+<text x="600" y="184.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="560" y1="262" x2="505" y2="206" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="505" cy="206" r="3.5" fill="#1b2430"/>
+<circle cx="560" cy="262" r="15" fill="#1b2430"/>
+<text x="560" y="268.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="560" y1="312" x2="484" y2="336" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="484" cy="336" r="3.5" fill="#1b2430"/>
+<circle cx="560" cy="312" r="15" fill="#1b2430"/>
+<text x="560" y="318.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="560" y1="362" x2="508" y2="360" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="508" cy="360" r="3.5" fill="#1b2430"/>
+<circle cx="560" cy="362" r="15" fill="#1b2430"/>
+<text x="560" y="368.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="560" y1="420" x2="508" y2="420" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="508" cy="420" r="3.5" fill="#1b2430"/>
+<circle cx="560" cy="420" r="15" fill="#1b2430"/>
+<text x="560" y="426.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<line x1="330" y1="520" x2="360" y2="330" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="360" cy="330" r="3.5" fill="#1b2430"/>
+<circle cx="330" cy="520" r="15" fill="#1b2430"/>
+<text x="330" y="526.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<line x1="90" y1="520" x2="78" y2="470" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="78" cy="470" r="3.5" fill="#1b2430"/>
+<circle cx="90" cy="520" r="15" fill="#1b2430"/>
+<text x="90" y="526.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+</svg>

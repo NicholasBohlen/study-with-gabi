@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Suboccipital triangle</text>
+<text x="400" y="62" font-size="18" text-anchor="middle" fill="#4a5563" font-style="italic">Posterior view, superficial muscles removed</text>
+<path d="M170,80 H630 V150 Q400,215 170,150 Z" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<path d="M240,140 Q400,175 560,140" fill="none" stroke="#6f6f6f" stroke-width="2" stroke-dasharray="7,5"/>
+<text x="182" y="104" font-size="18" text-anchor="start" fill="#4a5563" font-style="italic">Occipital bone</text>
+<path d="M232,160 Q400,205 568,160 L570,262 Q400,300 230,262 Z" fill="#e6edf4" stroke="none"/>
+<path d="M230,262 Q400,300 570,262" fill="none" stroke="#6f6f6f" stroke-width="24"/>
+<path d="M230,262 Q400,300 570,262" fill="none" stroke="#e3e3e3" stroke-width="19"/>
+<ellipse cx="400" cy="283" rx="17" ry="14" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<ellipse cx="222" cy="256" rx="28" ry="18" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<ellipse cx="578" cy="256" rx="28" ry="18" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<path d="M300,345 Q400,372 500,345" fill="none" stroke="#6f6f6f" stroke-width="24"/>
+<path d="M300,345 Q400,372 500,345" fill="none" stroke="#e3e3e3" stroke-width="19"/>
+<polygon points="372,345 428,345 436,400 413,392 400,404 387,392 364,400" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<g id="half">
+<path d="M216,246 Q280,250 334,253 Q354,254 357,240" fill="none" stroke="#7d1f16" stroke-width="9" stroke-linecap="round"/>
+<path d="M216,246 Q280,250 334,253 Q354,254 357,240" fill="none" stroke="#c0392b" stroke-width="6" stroke-linecap="round"/>
+<path d="M318,266 L312,228 L284,206 M312,228 L340,210" fill="none" stroke="#d79b00" stroke-width="4" stroke-linecap="round"/>
+<polygon points="390,352 376,358 298,160 352,168" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="396,272 386,272 362,171 397,175" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="394,345 390,372 232,282 242,262" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="214,252 242,250 302,145 258,115" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<path d="M318,410 Q352,372 352,320 Q350,230 368,92" fill="none" stroke="#8a6300" stroke-width="7" stroke-linecap="round"/>
+<path d="M318,410 Q352,372 352,320 Q350,230 368,92" fill="none" stroke="#d79b00" stroke-width="4.5" stroke-linecap="round"/>
+<polygon points="300,158 244,256 364,329" fill="none" stroke="#3f5468" stroke-width="2" stroke-dasharray="5,4"/>
+</g>
+<use href="#half" xlink:href="#half" transform="translate(800,0) scale(-1,1)"/>
+<line x1="400" y1="420" x2="400" y2="440" stroke="#4a5563" stroke-width="1.5"/>
+<text x="400" y="460" font-size="18" text-anchor="middle" fill="#4a5563" font-style="italic">Midline</text>
+<text x="400" y="545" font-size="18" text-anchor="middle" fill="#4a5563" font-style="italic">Dashed outline: suboccipital triangle (roof, semispinalis capitis, removed)</text>
+<line x1="193" y1="175" x2="262" y2="190" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="262" cy="190" r="3" fill="#1b2430"/>
+<circle cx="193" cy="175" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="193" y="181.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="188" y1="226" x2="275" y2="250" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="275" cy="250" r="3" fill="#1b2430"/>
+<circle cx="188" cy="226" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="188" y="232.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="188" y1="305" x2="300" y2="274" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="300" cy="274" r="3" fill="#1b2430"/>
+<circle cx="188" cy="305" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="188" y="311.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="218" y1="400" x2="295" y2="304" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="295" cy="304" r="3" fill="#1b2430"/>
+<circle cx="218" cy="400" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="218" y="406.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="602" y1="165" x2="418" y2="215" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="418" cy="215" r="3" fill="#1b2430"/>
+<circle cx="602" cy="165" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="602" y="171.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="612" y1="222" x2="486" y2="226" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="486" cy="226" r="3" fill="#1b2430"/>
+<circle cx="612" cy="222" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="612" y="228.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<line x1="602" y1="295" x2="428" y2="288" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="428" cy="288" r="3" fill="#1b2430"/>
+<circle cx="602" cy="295" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="602" y="301.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<line x1="587" y1="390" x2="453" y2="358" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="453" cy="358" r="3" fill="#1b2430"/>
+<circle cx="587" cy="390" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="587" y="396.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+</svg>

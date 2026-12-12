@@ -19,6 +19,11 @@
    ],
    "notes": [
     {
+     "heading": "Diagram: Layers from skin to bone",
+     "text": "This is a block cut straight down through a limb, with the skin surface at the top and bone at the bottom. Read the layers in order: epidermis, dermis, subcutaneous tissue (superficial fascia, mostly fat), deep fascia, muscle, periosteum, then compact bone over spongy bone. Notice the skin ligaments crossing the fat to tie the dermis to the deep fascia, and the periosteum hugging the outer surface of the compact bone.",
+     "img": "images/anatomy/anat-systems-intro.svg"
+    },
+    {
      "heading": "Skin and fascia",
      "text": "- Epidermis: tough protective surface layer.\n- Dermis: dense collagen and elastic network (source of tension lines); hair follicles, arrector pili and sebaceous glands sit in its deep part.\n- Subcutaneous tissue (hypodermis) = superficial fascia: fat in a collagen mesh between dermis and deep fascia; skin ligaments tie dermis to deep fascia.\n- Deep (investing) fascia: dense sheet around all muscles; also forms intermuscular septa, retinacula, bursae and aponeuroses.\n\nBurns: first degree = superficial epidermis (sunburn); second = into superficial dermis, basal cells survive so it heals; third = full thickness, needs grafting; fourth = into fat and bone, needs reconstruction or amputation."
     },
@@ -265,6 +270,54 @@
      ],
      "answer": 3,
      "explanation": "The intervertebral disc forms a secondary cartilaginous joint (symphysis) with some movement. Synchondroses are primary cartilaginous joints like growth plates."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Dermis",
+      "Deep fascia",
+      "Subcutaneous tissue (superficial fascia)",
+      "Epidermis"
+     ],
+     "answer": 2,
+     "explanation": "The fatty layer between the dermis and the deep fascia is the subcutaneous tissue, also called superficial fascia or hypodermis.",
+     "img": "images/anatomy/anat-systems-intro-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Skin ligament",
+      "Intermuscular septum",
+      "Aponeurosis",
+      "Tendon"
+     ],
+     "answer": 0,
+     "explanation": "Skin ligaments are fibrous strands that cross the subcutaneous fat and anchor the dermis to the deep fascia.",
+     "img": "images/anatomy/anat-systems-intro-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Epimysium",
+      "Periosteum",
+      "Superficial fascia",
+      "Deep (investing) fascia"
+     ],
+     "answer": 3,
+     "explanation": "The deep investing fascia is the dense sheet that wraps the muscles, lying just under the subcutaneous fat.",
+     "img": "images/anatomy/anat-systems-intro-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Compact bone",
+      "Periosteum",
+      "Endosteum",
+      "Deep fascia"
+     ],
+     "answer": 1,
+     "explanation": "Periosteum covers the outer surface of bone. It has an outer fibrous and an inner osteogenic layer, and its arteries feed most of the compact bone.",
+     "img": "images/anatomy/anat-systems-intro-quiz.svg"
     }
    ]
   },
@@ -286,6 +339,11 @@
     "On T1-weighted MRI fat is bright and water dark; on T2-weighted MRI water is bright and fat dark."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Imaging planes and x-ray densities",
+     "text": "The top row cuts the same torso block three ways: a sagittal plane splits right from left, a coronal plane splits front from back, and an axial (transverse) plane splits top from bottom. CT collects axial slices, and multiplanar reformation reslices them into coronal and sagittal views. The bottom strip shows the four plain x-ray densities from brightest to darkest: bone, soft tissue, fat and air.",
+     "img": "images/anatomy/anat-medical-imaging.svg"
+    },
     {
      "heading": "Modalities and how they work",
      "text": "- Transmission: x-ray radiography, fluoroscopy, CT (x-rays pass through and hit a detector).\n- Transmission and reflection: ultrasound (sound echoes off tissue interfaces back to the transducer).\n- Emission: MRI (hydrogen protons in a magnetic field give off radio signal).\n\nIonizing: x-ray and CT. Non-ionizing: ultrasound and MRI.\n\nX-ray production: electrons from the cathode slam into a rotating anode; about 98% becomes heat and about 2% x-rays.\n\nRadiologist role: separate normal from abnormal, describe the abnormality, stage the disease, suggest a diagnosis or differential, recommend follow-up."
@@ -529,6 +587,54 @@
      ],
      "answer": 0,
      "explanation": "X-ray and CT use ionizing radiation, which slightly raises future cancer risk, more so in children. Sound-based imaging is ultrasound."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Coronal plane",
+      "Sagittal plane",
+      "Axial plane",
+      "Oblique plane"
+     ],
+     "answer": 1,
+     "explanation": "A sagittal plane runs vertically from front to back and divides the body into right and left parts.",
+     "img": "images/anatomy/anat-medical-imaging-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Sagittal plane",
+      "Coronal plane",
+      "Oblique plane",
+      "Axial (transverse) plane"
+     ],
+     "answer": 3,
+     "explanation": "The axial plane is horizontal and divides upper from lower parts. CT acquires contiguous axial slices.",
+     "img": "images/anatomy/anat-medical-imaging-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Fat",
+      "Air",
+      "Bone",
+      "Soft tissue"
+     ],
+     "answer": 0,
+     "explanation": "Fat is dark grey on a plain film: darker than soft tissue but not as black as air.",
+     "img": "images/anatomy/anat-medical-imaging-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Axial plane",
+      "Sagittal plane",
+      "Coronal plane",
+      "Oblique plane"
+     ],
+     "answer": 2,
+     "explanation": "A coronal plane runs vertically from side to side, parallel to the front of the body, and divides anterior from posterior.",
+     "img": "images/anatomy/anat-medical-imaging-quiz.svg"
     }
    ]
   },
@@ -550,6 +656,11 @@
     "Primary curvatures (thoracic, sacral) exist at birth and secondary curvatures (cervical, lumbar) appear with head holding and walking; scoliosis, kyphosis and lordosis are abnormal curves."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Lumbar vertebra from above",
+     "text": "Anterior is at the top. The large kidney-shaped body sits in front, and the vertebral arch (pedicles plus laminae) wraps behind the triangular vertebral foramen. Count the seven processes: one spinous, two transverse and the articular processes (only the two superior ones show from above, with their facets shaded blue). The short, square spinous process and long slender transverse processes mark this as lumbar.",
+     "img": "images/anatomy/anat-vertebral-column.svg"
+    },
     {
      "heading": "Typical vertebra",
      "text": "- Body anteriorly; vertebral arch posteriorly (pedicles + laminae).\n- Vertebral foramen holds the cord, meninges and vessels; stacked foramina form the vertebral canal.\n- Seven processes: 1 spinous (where the laminae meet), 2 transverse (pedicle-lamina junction), 4 articular (zygapophyses, superior and inferior pairs)."
@@ -797,6 +908,54 @@
      ],
      "answer": 0,
      "explanation": "In the thorax, posterior intercostal arteries give the spinal branches. Vertebral and ascending cervical arteries serve the neck."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Pedicle",
+      "Lamina",
+      "Transverse process",
+      "Superior articular process"
+     ],
+     "answer": 0,
+     "explanation": "The pedicles are the short thick bars joining the body to the rest of the arch; they form the sides of the vertebral foramen.",
+     "img": "images/anatomy/anat-vertebral-column-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Pedicle",
+      "Spinous process",
+      "Lamina",
+      "Transverse process"
+     ],
+     "answer": 2,
+     "explanation": "The laminae run from the pedicles back to meet at the spinous process. Ligamenta flava join the laminae of neighboring vertebrae, and a laminectomy removes them.",
+     "img": "images/anatomy/anat-vertebral-column-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Transverse process",
+      "Inferior articular process",
+      "Pedicle",
+      "Superior articular process"
+     ],
+     "answer": 3,
+     "explanation": "The superior articular processes project upward, and their facets form the zygapophyseal (facet) joints with the inferior articular processes of the vertebra above.",
+     "img": "images/anatomy/anat-vertebral-column-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Intervertebral foramen",
+      "Vertebral foramen",
+      "Transverse foramen",
+      "Sacral hiatus"
+     ],
+     "answer": 1,
+     "explanation": "The vertebral foramen holds the cord, meninges and vessels, and is triangular in lumbar vertebrae. Transverse foramina are found only in cervical vertebrae.",
+     "img": "images/anatomy/anat-vertebral-column-quiz.svg"
     }
    ]
   },
@@ -818,6 +977,11 @@
     "The triangle of auscultation is a thin spot for listening to the lungs, and the lumbar triangle (latissimus, external oblique, iliac crest, floor internal oblique) is a rare hernia site."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Back muscle layers in cross section",
+     "text": "A schematic slice through the lower thoracic back, with the vertebral body at the top and the skin of the back at the bottom. The deepest muscles, transversospinalis, sit in the gutter beside the spinous process, with the three erector spinae columns over them (spinalis medial, longissimus intermediate, iliocostalis lateral). The thoracolumbar fascia wraps the back of these intrinsic muscles, and the extrinsic trapezius and latissimus dorsi lie superficial to it.",
+     "img": "images/anatomy/anat-back-muscles.svg"
+    },
     {
      "heading": "Superficial extrinsic muscles",
      "text": "- Trapezius: occipital bone, nuchal ligament, thoracic spines to lateral third of clavicle, acromion and scapular spine. Elevates, retracts and depresses scapula; extends head. Motor CN XI; sensory/proprioceptive C3-C4.\n- Latissimus dorsi: lower 6 thoracic spines, thoracolumbar fascia, iliac crest to intertubercular groove of humerus. Extends and medially rotates humerus, draws shoulder down and back. Thoracodorsal nerve (C6-C8).\n- Levator scapulae: transverse processes C1-C4 to superior angle and upper medial border of scapula. Elevates and downwardly rotates scapula. Dorsal scapular nerve and cervical nerves.\n- Rhomboid minor (nuchal ligament, C7-T1 spines) and major (T2-T5 spines) to medial border of scapula. Retract and rotate scapula to depress the glenoid; fix scapula to chest wall. Dorsal scapular nerve (C4-C5)."
@@ -1061,6 +1225,54 @@
      ],
      "answer": 3,
      "explanation": "Serratus posterior superior elevates the upper ribs with T2-T5 supply. Serratus posterior inferior depresses ribs 9-12 with T9-T12 supply."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Longissimus",
+      "Iliocostalis",
+      "Spinalis",
+      "Multifidus"
+     ],
+     "answer": 1,
+     "explanation": "Iliocostalis is the most lateral erector spinae column, lying over the ribs. Longissimus is the intermediate column just medial to it.",
+     "img": "images/anatomy/anat-back-muscles-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Transversospinalis",
+      "Spinalis",
+      "Serratus posterior inferior",
+      "Rhomboid major"
+     ],
+     "answer": 0,
+     "explanation": "Transversospinalis is the deepest group, filling the angle between the spinous and transverse processes. Spinalis lies behind it against the spinous process.",
+     "img": "images/anatomy/anat-back-muscles-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Trapezius",
+      "Serratus posterior inferior",
+      "Iliocostalis",
+      "Latissimus dorsi"
+     ],
+     "answer": 3,
+     "explanation": "Latissimus dorsi is the broad superficial sheet that sweeps laterally around the lower thoracic wall toward the arm. Trapezius is the more medial superficial sheet near the spines.",
+     "img": "images/anatomy/anat-back-muscles-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Longissimus",
+      "Interspinales",
+      "Spinalis",
+      "Semispinalis"
+     ],
+     "answer": 2,
+     "explanation": "Spinalis is the most medial erector spinae column, lying right beside the spinous process and behind the transversospinalis group.",
+     "img": "images/anatomy/anat-back-muscles-quiz.svg"
     }
    ]
   },
@@ -1082,6 +1294,11 @@
     "The greater occipital nerve (posterior ramus C2) supplies skin over the back of the head, the lesser occipital nerve (anterior rami C2-C3) supplies skin behind the ear, and the suboccipital nerve has no skin branch."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Suboccipital triangle",
+     "text": "A posterior view of the upper neck with the superficial muscles and the roof (semispinalis capitis) removed; the occipital bone is at the top and C1 and C2 below. On each side the dashed triangle is bounded by rectus capitis posterior major, obliquus capitis superior and obliquus capitis inferior. In its floor, the vertebral artery runs along the posterior arch of C1 and the suboccipital nerve comes out to supply the muscles. The greater occipital nerve curves around the lower edge of obliquus capitis inferior and climbs to the back of the scalp.",
+     "img": "images/anatomy/anat-suboccipital.svg"
+    },
     {
      "heading": "Location and joints",
      "text": "- Deep to trapezius, sternocleidomastoid, splenius and semispinalis.\n- Pyramidal space below the external occipital protuberance including the posterior parts of C1 and C2.\n\nJoints from skull down:\n- Occipital condyles to C1 superior articular facets: synovial (nodding).\n- C1 inferior facets to C2 superior facets: synovial; plus the dens forming a synovial pivot with the anterior arch of C1 (rotation).\n- C2 to C3: zygapophyseal joints plus the first vertebral body-disc symphysis."
@@ -1293,6 +1510,54 @@
      ],
      "answer": 0,
      "explanation": "The dens forms a synovial pivot joint with the anterior arch of C1, allowing rotation. The symphysis type is found between vertebral bodies with a disc."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Obliquus capitis superior",
+      "Rectus capitis posterior major",
+      "Obliquus capitis inferior",
+      "Semispinalis capitis"
+     ],
+     "answer": 2,
+     "explanation": "Obliquus capitis inferior runs from the C2 spine to the C1 transverse process and forms the lower side of the triangle. It is the capitis muscle with no skull attachment.",
+     "img": "images/anatomy/anat-suboccipital-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Vertebral artery",
+      "Occipital artery",
+      "Deep cervical artery",
+      "Suboccipital nerve"
+     ],
+     "answer": 0,
+     "explanation": "The vertebral artery lies on the posterior arch of C1 in the floor of the suboccipital triangle before it turns forward toward the foramen magnum.",
+     "img": "images/anatomy/anat-suboccipital-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Rectus capitis posterior minor",
+      "Obliquus capitis superior",
+      "Splenius capitis",
+      "Rectus capitis posterior major"
+     ],
+     "answer": 3,
+     "explanation": "Rectus capitis posterior major runs from the C2 spine up to the lateral inferior nuchal line and forms the superomedial side of the triangle. The minor runs from the C1 posterior tubercle, closer to the midline.",
+     "img": "images/anatomy/anat-suboccipital-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Suboccipital nerve",
+      "Greater occipital nerve",
+      "Lesser occipital nerve",
+      "Accessory nerve"
+     ],
+     "answer": 1,
+     "explanation": "The greater occipital nerve (posterior ramus of C2) hooks around the lower border of obliquus capitis inferior and ascends to supply skin over the occiput.",
+     "img": "images/anatomy/anat-suboccipital-quiz.svg"
     }
    ]
   },
@@ -1314,6 +1579,11 @@
     "A C1 ring fracture can injure the vertebral artery if the lateral masses spread, endangering the posterior inferior cerebellar artery territory."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Lumbar puncture",
+     "text": "A midline sagittal view of the lumbar spine with the front on the left and the skin of the back on the right. The cord ends as the conus medullaris near the L1-L2 level, so below that the dural sac holds only the cauda equina floating in CSF (the lumbar cistern). The needle enters at L3-L4, just above the supracrestal line through the L4 spine, and crosses skin, fat, supraspinous ligament, interspinous ligament and ligamentum flavum before the epidural space and the dura and arachnoid.",
+     "img": "images/anatomy/anat-back-clinical.svg"
+    },
     {
      "heading": "Back pain: categories and red flags",
      "text": "Causes:\n- Trauma or mechanical: disc herniation, spondylolysis, fracture, arthritis, strain or sprain\n- Vascular: cord infarct, subarachnoid hemorrhage, spinal epidural hematoma\n- Infectious, inflammatory or neoplastic: osteomyelitis, arachnoiditis, primary or metastatic tumor\n- Degenerative or developmental: scoliosis, degenerative joint disease, ALS\n- Referred: pregnancy, menses, UTI, kidney stone, pancreatitis, pyelonephritis, cholecystitis\n\nDiagnostic groups:\n- Nonspecific: acute under 6 weeks, subacute 6-12, chronic over 12; negative straight-leg raise; no red flags\n- Radicular: pain down the leg, positive straight-leg raise, no red flags\n- Serious pathology: red flags (age under 20 or over 55, major trauma, fever, weight loss, cauda equina signs, progressive deficit)"
@@ -1564,6 +1834,54 @@
      ],
      "answer": 0,
      "explanation": "CSF is bright (hyperintense) on T2 and dark on T1. CT and plain films do not show CSF this way."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Interspinous ligament",
+      "Ligamentum flavum",
+      "Supraspinous ligament",
+      "Posterior longitudinal ligament"
+     ],
+     "answer": 1,
+     "explanation": "Ligamentum flavum joins adjacent laminae and is the last ligament the needle crosses before the epidural space.",
+     "img": "images/anatomy/anat-back-clinical-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Filum terminale",
+      "Cauda equina",
+      "Conus medullaris",
+      "Dural sac"
+     ],
+     "answer": 2,
+     "explanation": "The conus medullaris is the tapered end of the spinal cord, at about the lower L1 or upper L2 level in adults, which is why the needle goes in lower down.",
+     "img": "images/anatomy/anat-back-clinical-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Transpyloric plane",
+      "Supracrestal line",
+      "Line joining the posterior superior iliac spines",
+      "Subcostal plane"
+     ],
+     "answer": 1,
+     "explanation": "The supracrestal line joins the tops of the iliac crests and crosses the L4 spinous process, a quick landmark for the L3-L4 and L4-L5 spaces.",
+     "img": "images/anatomy/anat-back-clinical-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Spinal cord",
+      "Epidural fat and veins",
+      "Conus medullaris",
+      "Cauda equina in the lumbar cistern"
+     ],
+     "answer": 3,
+     "explanation": "Below the conus, the nerve roots of the cauda equina float in CSF in the lumbar cistern, where a midline needle can usually pass without damaging them.",
+     "img": "images/anatomy/anat-back-clinical-quiz.svg"
     }
    ]
   },
@@ -1585,6 +1903,11 @@
     "Oogenesis starts before birth; primary oocytes stall in the diplotene stage of prophase I until puberty, and each yields only one mature oocyte plus polar bodies."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Gametogenesis, sperm vs egg",
+     "text": "The top row is the male line, which starts at puberty; the bottom row is the female line, which starts before birth. Follow the arrows: meiosis I halves the chromosome number and meiosis II splits the chromatids. One primary spermatocyte gives four sperm, but one primary oocyte gives one egg plus small polar bodies, and its meiosis II finishes only at fertilization.",
+     "img": "images/anatomy/emb-intro.svg"
+    },
     {
      "heading": "Stages and terms",
      "text": "- Zygote: a single totipotent cell made at fertilization.\n- Conceptus: the zygote and all its products, embryonic and non-embryonic (placenta, membranes).\n- Embryonic period: weeks 3 to 8. Fetal period: week 9 to birth.\n- Neonate: birth to 1 month. Infant: 1 to 12 months. Childhood: infancy to puberty. Puberty: reproductive organs mature.\n\nDirectional terms in the embryo: dorsal (back), ventral (belly), cranial (head), caudal (tail). The median plane splits right and left; any parallel plane is sagittal. A transverse (axial) plane splits cranial from caudal, and a frontal (coronal) plane splits ventral from dorsal."
@@ -1834,6 +2157,54 @@
      ],
      "answer": 4,
      "explanation": "Homologs pair and swap segments only in meiosis I. Spindles, cytokinesis and DNA replication occur in mitosis too."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Spermatogonium",
+      "Primary spermatocyte",
+      "Secondary spermatocyte",
+      "Spermatid"
+     ],
+     "answer": 1,
+     "explanation": "The primary spermatocyte is the large cell that goes through meiosis I, after a long prophase of about 22 days, to make two secondary spermatocytes.",
+     "img": "images/anatomy/emb-intro-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Secondary spermatocyte",
+      "Sperm",
+      "Primary spermatocyte",
+      "Spermatid"
+     ],
+     "answer": 3,
+     "explanation": "Spermatids are the four haploid cells left after meiosis II. Spermiogenesis then remodels them into sperm with no further division.",
+     "img": "images/anatomy/emb-intro-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Primary oocyte",
+      "Oogonium",
+      "Secondary oocyte",
+      "Primordial germ cell"
+     ],
+     "answer": 0,
+     "explanation": "Primary oocytes start meiosis I before birth and rest in diplotene of prophase I until puberty.",
+     "img": "images/anatomy/emb-intro-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Spermatid",
+      "Secondary oocyte",
+      "Polar body",
+      "Corona radiata cell"
+     ],
+     "answer": 2,
+     "explanation": "Oocyte divisions are unequal: the egg keeps nearly all the cytoplasm and the small leftover cell is a polar body, so one primary oocyte makes only one egg.",
+     "img": "images/anatomy/emb-intro-quiz.svg"
     }
    ]
   },
@@ -1855,6 +2226,11 @@
     "IVF uses gonadotropins, egg retrieval, insemination or ICSI, and transfer at the 8-cell or blastocyst stage; its risks mostly come from multiple births."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Ovulation to implantation",
+     "text": "Read it from the ovary on the right toward the uterus on the left. A vesicular follicle releases the secondary oocyte, the fimbriae sweep it into the tube, and fertilization happens in the wide ampulla. Cleavage goes on in the tube, a morula forms about day 3, and the blastocyst sheds its zona pellucida and implants in the endometrium. The corpus luteum left in the ovary makes the progesterone that keeps the endometrium in its secretory phase.",
+     "img": "images/anatomy/emb-week-1.svg"
+    },
     {
      "heading": "Ovarian cycle",
      "text": "Hypothalamus (GnRH) to anterior pituitary (FSH and LH) to ovary.\n\nFollicular phase (days 1-14):\n- FSH grows 15-20 primordial follicles into primary follicles; one matures and the rest become atretic.\n- The zona pellucida forms around the oocyte.\n- Theca folliculi: theca interna (vascular, glandular, makes estrogen with granulosa cells) and theca externa (capsule, no known hormone role).\n- Vesicular (graafian, antral) follicle: a fluid antrum; the cumulus oophorus holds the oocyte, and some cumulus cells form the corona radiata.\n\nOvulation: an LH surge finishes meiosis I and starts meiosis II. The stigma bulges and ruptures, releasing the secondary oocyte 12-24 hours after the LH peak.\n\nLuteal phase (days 14-28): granulosa and theca interna cells become lutein cells of the corpus luteum, which makes progesterone and some estrogen. No pregnancy: it degenerates in about 10 days into the corpus albicans. Pregnancy: hCG keeps it alive until the placenta takes over at about 3 months."
@@ -2093,6 +2469,54 @@
      ],
      "answer": 1,
      "explanation": "The LH surge triggers ovulation and completion of meiosis I. FSH mainly starts follicle growth."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Vesicular follicle",
+      "Corpus albicans",
+      "Corpus luteum",
+      "Primordial follicle"
+     ],
+     "answer": 2,
+     "explanation": "After ovulation, granulosa and theca interna cells become the lutein cells of the corpus luteum, which makes progesterone. Without pregnancy it shrinks into the corpus albicans.",
+     "img": "images/anatomy/emb-week-1-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Ampulla of the uterine tube",
+      "Isthmus of the uterine tube",
+      "Infundibulum",
+      "Uterine cavity"
+     ],
+     "answer": 0,
+     "explanation": "Fertilization normally happens in the ampulla, the wide middle part of the tube. It is also the most common site of ectopic pregnancy.",
+     "img": "images/anatomy/emb-week-1-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Blastocyst",
+      "Zygote",
+      "Two-cell stage",
+      "Morula"
+     ],
+     "answer": 3,
+     "explanation": "The morula is a tightly packed ball of about 16 cells at about day 3, still moving through the tube inside its zona pellucida.",
+     "img": "images/anatomy/emb-week-1-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Morula",
+      "Blastocyst",
+      "Secondary oocyte",
+      "Corpus luteum"
+     ],
+     "answer": 1,
+     "explanation": "Once fluid fills a cavity, the embryo is a blastocyst with an inner cell mass and a trophoblast. It loses its zona pellucida in the uterus before it implants.",
+     "img": "images/anatomy/emb-week-1-quiz.svg"
     }
    ]
   },
@@ -2114,6 +2538,11 @@
     "A hydatidiform mole is trophoblast with little or no embryo, makes very high hCG, and must be fully removed because it can become choriocarcinoma."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Implanted embryo at the end of week 2",
+     "text": "Work from the outside in: syncytiotrophoblast with lacunae of maternal blood, cytotrophoblast, then extraembryonic mesoderm lining the extraembryonic coelom (chorionic cavity). The bilaminar disc hangs from the connecting stalk, with the epiblast facing the amniotic cavity above and the hypoblast facing the yolk sac below. In week 3, epiblast cells move through the primitive streak to make all three germ layers, so this disc is where gastrulation starts.",
+     "img": "images/anatomy/emb-weeks-2-3.svg"
+    },
     {
      "heading": "Week 2: implantation and the bilaminar disc",
      "text": "- Trophoblast over the embryoblast splits into an inner cytotrophoblast (mononucleated, dividing) and an outer syncytiotrophoblast (multinucleated, no cell borders, does not divide).\n- Embryoblast becomes a bilaminar disc: hypoblast (cuboidal, faces blastocyst cavity) and epiblast (columnar, faces amniotic cavity). Amnioblasts from the epiblast line the amnion.\n- Day 9: lacunae form in the syncytium. Exocoelomic (Heuser) membrane plus hypoblast line the primitive yolk sac.\n- Days 11-12: blastocyst fully embedded. Lacunae join maternal sinusoids, so maternal blood flows through the trophoblast (uteroplacental circulation). Syncytiotrophoblast makes hCG.\n- Extraembryonic mesoderm appears, hollows into the extraembryonic coelom (chorionic cavity), and splits into somatic (lines cytotrophoblast and amnion) and splanchnic (covers yolk sac) layers."
@@ -2360,6 +2789,54 @@
      ],
      "answer": 0,
      "explanation": "The connecting stalk suspends the embryo in the chorionic sac and becomes the cord. The allantois only extends into it."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Cytotrophoblast",
+      "Syncytiotrophoblast",
+      "Hypoblast",
+      "Decidua"
+     ],
+     "answer": 1,
+     "explanation": "The outer, multinucleated syncytiotrophoblast erodes maternal sinusoids so blood fills its lacunae, and it makes hCG.",
+     "img": "images/anatomy/emb-weeks-2-3-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Epiblast",
+      "Hypoblast",
+      "Amnion",
+      "Cytotrophoblast"
+     ],
+     "answer": 0,
+     "explanation": "The epiblast is the columnar layer facing the amniotic cavity. In week 3 its cells pass through the primitive streak to form all three germ layers.",
+     "img": "images/anatomy/emb-weeks-2-3-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Amniotic cavity",
+      "Extraembryonic coelom",
+      "Yolk sac",
+      "Lacuna"
+     ],
+     "answer": 2,
+     "explanation": "The secondary yolk sac lies under the hypoblast and is covered by splanchnic extraembryonic mesoderm.",
+     "img": "images/anatomy/emb-weeks-2-3-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Prechordal plate",
+      "Allantois",
+      "Notochord",
+      "Connecting stalk"
+     ],
+     "answer": 3,
+     "explanation": "The connecting stalk is extraembryonic mesoderm that hangs the embryo, amnion and yolk sac in the chorionic cavity. It becomes the umbilical cord.",
+     "img": "images/anatomy/emb-weeks-2-3-quiz.svg"
     }
    ]
   },
@@ -2381,6 +2858,11 @@
     "Limb buds appear at the start of week 5, digital rays form by weeks 6-7, and crown-rump length is used to stage the embryo; the embryonic period spans Carnegie stages 1-23."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Late week 3 transverse section",
+     "text": "This is a cross-section through a flat embryo before lateral folding, ectoderm on top and endoderm (roof of the yolk sac) below. Read the mesoderm from the midline out: notochord, somite (paraxial), intermediate mesoderm, then lateral plate. The lateral plate splits around the intraembryonic coelom into a parietal layer under the ectoderm and a visceral layer over the endoderm. Neural crest cells sit at the dorsolateral edges of the neural tube.",
+     "img": "images/anatomy/emb-week-3-development.svg"
+    },
     {
      "heading": "Neurulation and neural crest",
      "text": "- Neural plate (neuroectoderm) is induced by notochord and mesoderm: FGF up, BMP4 down.\n- Plate lengthens (convergent extension), edges rise as neural folds around a neural groove.\n- Folds fuse starting in the cervical region and zip cranially and caudally; open ends are the cranial and caudal neuropores.\n- Cranial neuropore closes about day 25, caudal about day 28. The neural tube becomes brain and spinal cord.\n\nBMP levels set ectoderm fate: high gives epidermis, middle gives neural crest, low gives neural ectoderm.\n\nNeural crest: cells at the fold edges undergo epithelial-to-mesenchymal transition and migrate widely (for example melanocytes, cranial and spinal ganglia, adrenal medulla). Not the spinal cord itself.\n\nOther ectoderm derivatives: CNS, PNS, sensory epithelium of ear, nose and eye, epidermis with hair and nails, subcutaneous and mammary glands, pituitary, tooth enamel."
@@ -2630,6 +3112,54 @@
      ],
      "answer": 2,
      "explanation": "The cloacal membrane breaks down in week 7 to open the anus. The oropharyngeal membrane is the one that ruptures in week 4."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Somite (paraxial mesoderm)",
+      "Intermediate mesoderm",
+      "Notochord",
+      "Neural crest cells"
+     ],
+     "answer": 0,
+     "explanation": "The large block right beside the neural tube is the somite, made from paraxial mesoderm; it later gives sclerotome, myotome and dermatome.",
+     "img": "images/anatomy/emb-week-3-development-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Parietal (somatic) mesoderm",
+      "Intermediate mesoderm",
+      "Somite (paraxial mesoderm)",
+      "Visceral (splanchnic) mesoderm"
+     ],
+     "answer": 1,
+     "explanation": "The small mass between the somite and the lateral plate is intermediate mesoderm, which forms urogenital structures such as kidneys and gonads.",
+     "img": "images/anatomy/emb-week-3-development-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Parietal (somatic) mesoderm",
+      "Endoderm",
+      "Visceral (splanchnic) mesoderm",
+      "Intermediate mesoderm"
+     ],
+     "answer": 2,
+     "explanation": "The lateral plate layer below the coelom, lying on the endoderm, is visceral (splanchnic) mesoderm; with endoderm it forms the gut wall.",
+     "img": "images/anatomy/emb-week-3-development-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Notochord",
+      "Somite (paraxial mesoderm)",
+      "Surface ectoderm",
+      "Neural crest cells"
+     ],
+     "answer": 3,
+     "explanation": "Neural crest cells come from the edges of the neural folds and migrate by epithelial-to-mesenchymal transition to form things like ganglia and melanocytes.",
+     "img": "images/anatomy/emb-week-3-development-quiz.svg"
     }
    ]
   },
@@ -2651,6 +3181,11 @@
     "Placenta accreta and percreta are abnormal villus invasion of the myometrium, and placenta previa lies over the internal os and causes painless late bleeding."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Placenta and umbilical cord",
+     "text": "Fetal side is on top (amnion, chorionic plate, villi) and maternal side is below (decidua basalis over the myometrium). Spiral arteries spray maternal blood into the intervillous space around the villi, and endometrial veins drain it. Decidual septa split the maternal side into cotyledons. Colors show vessel type, not oxygen: the 2 umbilical arteries carry poorly oxygenated blood and the single umbilical vein carries oxygen-rich blood.",
+     "img": "images/anatomy/emb-third-month.svg"
+    },
     {
      "heading": "Fetal age and milestones",
      "text": "Measuring age: CRL (first trimester), crown-heel length, biparietal diameter, head and abdominal circumference, femur length, foot length.\n\n- Weeks 9-12: head is half the CRL, broad face, wide eyes, low ears, fused eyelids, gut in the cord (back by week 11; failure = omphalocele). By 12: primary ossification centers in long bones and skull, external genitalia, urine into amniotic fluid.\n- Weeks 13-16: coordinated limb movement by 14 (not felt yet), slow eye movements, active ossification. By 16: ears near final position, eyes face forward, ovaries have primordial follicles.\n- Weeks 17-20: quickening; vernix caseosa (dead skin plus sebum) protects skin; lanugo holds it on; brown fat for heat. Uterus by 18, vaginal canalization begins; testes start to descend but stay on the posterior abdominal wall by 20.\n- Weeks 21-25: big weight gain, rapid eye movements (21), blink and startle (22-23), type II pneumocytes make surfactant, fingernails by 24. Preterm babies risk RDS; steroids to the mother speed surfactant.\n- Weeks 26-29: lungs can exchange gas, CNS controls rhythmic breathing and temperature, bone marrow becomes main blood site.\n- Weeks 30-34: pupillary reflex, chubby limbs, usually head-down by 30 (sometimes 36); 32+ weeks usually survive.\n- Weeks 35-38: firm grasp, turns toward light; head and abdomen circumferences about equal at 36; foot slightly longer than femur at 37. Term: CRL about 360 mm, about 3400 g, testes in scrotum.\n\nLow birth weight (under 2500 g) is not always prematurity: about a third are small for gestational age. IUGR causes include placental insufficiency, preeclampsia, multiples, infection, heart anomalies, poor nutrition, hormones and teratogens."
@@ -2912,6 +3447,54 @@
      ],
      "answer": 1,
      "explanation": "Expulsion runs from full cervical dilation to delivery of the baby. Full dilation is also the end of the first (dilatation) stage."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Umbilical vein",
+      "Umbilical artery",
+      "Vitelline duct",
+      "Allantois"
+     ],
+     "answer": 0,
+     "explanation": "The single large vessel in the cord is the umbilical vein, which returns oxygen-rich blood from the placenta to the fetus.",
+     "img": "images/anatomy/emb-third-month-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Chorionic plate",
+      "Intervillous space",
+      "Decidua basalis",
+      "Amniotic cavity"
+     ],
+     "answer": 1,
+     "explanation": "The space around the villi is the intervillous space, filled with maternal blood that enters through the spiral arteries.",
+     "img": "images/anatomy/emb-third-month-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Decidua capsularis",
+      "Chorion frondosum",
+      "Decidua basalis",
+      "Decidua parietalis"
+     ],
+     "answer": 2,
+     "explanation": "The decidua basalis is the maternal part of the placenta, lying under the chorion frondosum.",
+     "img": "images/anatomy/emb-third-month-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Umbilical artery",
+      "Endometrial vein",
+      "Chorionic artery",
+      "Spiral artery"
+     ],
+     "answer": 3,
+     "explanation": "Spiral endometrial arteries run through the decidua basalis and empty maternal blood into the intervillous spaces.",
+     "img": "images/anatomy/emb-third-month-quiz.svg"
     }
    ]
   },
@@ -2933,6 +3516,11 @@
     "Ultrasound is the first-line, non-ionizing, low-cost imaging test, and MRI adds high soft-tissue detail when an anomaly needs a closer look."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Critical period and test timing",
+     "text": "The top curve shows that the embryonic period (weeks 3-8) is the highest-risk window for induced malformations, while the fetal period carries lower risk. The bars below show when each invasive test is done: CVS at 10-12 weeks, amniocentesis at 15-18 weeks and PUBS after 18 weeks. All three can give a karyotype, but only PUBS samples fetal blood directly.",
+     "img": "images/anatomy/emb-birth-defects.svg"
+    },
     {
      "heading": "Terms and timing",
      "text": "Birth defect = congenital malformation = congenital anomaly: structural, behavioral, functional or metabolic problems present at birth. Teratology and dysmorphology study them.\n\nCauses: environmental, genetic, multifactorial.\n\nTiming: the embryonic period (weeks 3-8) is the highest-risk window for induced defects; risk falls in the fetal period.\n\nTypes:\n- Malformation: during formation of a structure, mostly weeks 3-8 (some as early as week 2). Heterotaxy (abnormal organ arrangement) may come from the time body axes are set.\n- Disruption: destruction of a structure already formed, like an amniotic band cutting off a limb.\n- Deformation: prolonged mechanical force molding a part, often musculoskeletal and sometimes reversible (clubfoot from compression).\n\nSyndrome: group of anomalies with a known shared cause (Down syndrome). Association: group that occurs together more than chance, cause unknown (VACTERL); not a diagnosis, but one finding should prompt a look for the rest."
@@ -3194,6 +3782,54 @@
      ],
      "answer": 0,
      "explanation": "PUBS uses the umbilical vein after 18 weeks and allows direct treatment such as transfusion. Amniocentesis samples fluid, not blood."
+    },
+    {
+     "q": "In the diagram, which stage or test is labeled 3?",
+     "options": [
+      "Chorionic villus sampling (CVS)",
+      "Amniocentesis",
+      "PUBS",
+      "Fetal MRI"
+     ],
+     "answer": 0,
+     "explanation": "CVS is the earliest of the three tests, a biopsy of chorionic villi done at 10-12 weeks.",
+     "img": "images/anatomy/emb-birth-defects-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which stage or test is labeled 1?",
+     "options": [
+      "Fetal period",
+      "Embryonic period",
+      "Pre-implantation period",
+      "Third trimester"
+     ],
+     "answer": 1,
+     "explanation": "Weeks 3-8 are the embryonic period, when most malformations start and teratogen risk is highest.",
+     "img": "images/anatomy/emb-birth-defects-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which stage or test is labeled 5?",
+     "options": [
+      "Amniocentesis",
+      "Chorionic villus sampling (CVS)",
+      "PUBS",
+      "Fetal heart monitoring"
+     ],
+     "answer": 2,
+     "explanation": "PUBS draws blood from the umbilical vein after 18 weeks and is the only one of these that samples fetal blood directly.",
+     "img": "images/anatomy/emb-birth-defects-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which stage or test is labeled 4?",
+     "options": [
+      "PUBS",
+      "Chorionic villus sampling (CVS)",
+      "Fetal ultrasound",
+      "Amniocentesis"
+     ],
+     "answer": 3,
+     "explanation": "Amniocentesis is done at 15-18 weeks, once there is enough amniotic fluid, and gives a karyotype from shed fetal cells.",
+     "img": "images/anatomy/emb-birth-defects-quiz.svg"
     }
    ]
   },
@@ -3215,6 +3851,11 @@
     "Retinoic acid blocks FGF signaling and is a limb teratogen in weeks 4 to 8; clubfoot is the most common limb deformation."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Somites and limb bud signaling",
+     "text": "Panel A is a cross section of the week 4 embryo with the back at the top. Each somite splits into a dorsolateral dermomyotome (muscle and dermis) and a ventromedial sclerotome that moves toward the notochord to build vertebrae and ribs, while the somatic layer of lateral plate mesoderm lies just under the ectoderm and supplies limb bud mesenchyme. Panel B shows a limb bud from above: the AER along the distal rim drives proximal to distal growth through the progress zone, and the ZPA at the posterior base sets the anterior-posterior axis.",
+     "img": "images/anatomy/emb-musculoskeletal-limbs.svg"
+    },
     {
      "heading": "Somites, bone and cartilage",
      "text": "- Paraxial mesoderm beside the notochord and neural tube segments into somites.\n- Sclerotome (ventromedial): becomes mesenchyme that forms vertebrae and ribs. Mesenchyme can become fibroblasts, chondroblasts or osteoblasts.\n- Dermomyotome (dorsolateral): myotome makes myoblasts; dermatome makes dermis.\n- Cartilage appears in week 5. Hyaline (synovial joints), fibrocartilage (intervertebral discs), elastic (auricle).\n\n- Intramembranous ossification: osteoblasts lay osteoid directly in a membrane, no cartilage first. Most flat bones.\n- Endochondral ossification: cartilage model first. Primary center in the diaphysis; secondary centers in the epiphyses after birth. The growth plate lengthens the bone until it is replaced by bone at the end of growth.\n- Joints start as an interzone in week 6 and look adult by the end of week 8. Synovial joints: the edge of the interzone makes the capsule, the center cavitates into the joint cavity."
@@ -3482,6 +4123,54 @@
      ],
      "answer": 3,
      "explanation": "Deep back (epaxial) muscles come from the epimere and are supplied by dorsal rami. Body wall muscles such as rectus and intercostals come from the hypomere and get ventral rami."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Sclerotome",
+      "Dermomyotome",
+      "Intermediate mesoderm",
+      "Notochord"
+     ],
+     "answer": 0,
+     "explanation": "The sclerotome is the ventromedial part of the somite next to the notochord; it becomes the mesenchyme that forms the vertebrae and ribs.",
+     "img": "images/anatomy/emb-musculoskeletal-limbs-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Sclerotome",
+      "Dermomyotome",
+      "Splanchnic lateral plate mesoderm",
+      "Neural crest"
+     ],
+     "answer": 1,
+     "explanation": "The dermomyotome is the dorsolateral plate of the somite. Its myotome gives muscle and its dermatome gives the dermis of the back.",
+     "img": "images/anatomy/emb-musculoskeletal-limbs-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Zone of polarizing activity",
+      "Progress zone",
+      "Apical ectodermal ridge",
+      "Dorsal ectoderm"
+     ],
+     "answer": 2,
+     "explanation": "The AER is the thickened ectoderm along the distal rim of the bud. It makes FGF8 and keeps the underlying progress zone growing out.",
+     "img": "images/anatomy/emb-musculoskeletal-limbs-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Apical ectodermal ridge",
+      "Progress zone",
+      "Somatic lateral plate mesoderm",
+      "Zone of polarizing activity"
+     ],
+     "answer": 3,
+     "explanation": "The ZPA sits at the posterior base of the bud and signals with sonic hedgehog to pattern the anterior-posterior (thumb to little finger) axis.",
+     "img": "images/anatomy/emb-musculoskeletal-limbs-quiz.svg"
     }
    ]
   },
@@ -3503,6 +4192,11 @@
     "Acrania with meroencephaly results from failure of the cranial neuropore to close in week 4 and is not compatible with life."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Newborn skull from above",
+     "text": "The skull is viewed from above with the face at the top. The metopic suture runs between the two frontal bones, the coronal suture separates frontal from parietal bones, the sagittal suture runs between the parietals, and the lambdoid suture separates the parietals from the occipital bone. The anterior fontanelle (diamond, closes at 18 to 24 months) sits where metopic, coronal and sagittal meet; the posterior fontanelle (triangle, closes at 2 to 3 months) sits where sagittal meets lambdoid. Early fusion of a suture stops growth across it, so sagittal gives scaphocephaly and metopic gives trigonocephaly.",
+     "img": "images/anatomy/emb-cranium-development.svg"
+    },
     {
      "heading": "Cell sources",
      "text": "- Paraxial mesoderm: somitomeres in the head, somites from the occipital region down. Each somite gives a ventromedial sclerotome and a dorsolateral dermomyotome\n- By the end of week 4 sclerotome becomes mesenchyme, which makes fibroblasts, chondroblasts and osteoblasts\n- Neural crest in the head also becomes mesenchyme and builds most facial and anterior skull bone; Hox genes guide its migration\n- Lateral plate mesoderm contributes a smaller part\n\nRule of thumb: neural crest builds the face; paraxial mesoderm builds most of the vault and posterior base."
@@ -3730,6 +4424,54 @@
      ],
      "answer": 3,
      "explanation": "The chordal chondrocranium, behind the notochord tip, comes from occipital somites and forms the occipital base. The prechordal part in front is neural crest derived."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Sagittal suture",
+      "Metopic suture",
+      "Coronal suture",
+      "Lambdoid suture"
+     ],
+     "answer": 0,
+     "explanation": "The sagittal suture runs front to back between the two parietal bones. Early fusion here gives a long, narrow head (scaphocephaly).",
+     "img": "images/anatomy/emb-cranium-development-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Sagittal suture",
+      "Metopic suture",
+      "Coronal suture",
+      "Squamous suture"
+     ],
+     "answer": 1,
+     "explanation": "The metopic suture lies between the two frontal bones in front of the anterior fontanelle. Early fusion gives a triangular forehead (trigonocephaly).",
+     "img": "images/anatomy/emb-cranium-development-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Posterior fontanelle",
+      "Anterolateral fontanelle",
+      "Anterior fontanelle",
+      "Posterolateral fontanelle"
+     ],
+     "answer": 2,
+     "explanation": "The diamond-shaped anterior fontanelle sits where the metopic, coronal and sagittal sutures meet and is the last to close, at 18 to 24 months.",
+     "img": "images/anatomy/emb-cranium-development-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Coronal suture",
+      "Sagittal suture",
+      "Metopic suture",
+      "Lambdoid suture"
+     ],
+     "answer": 3,
+     "explanation": "The lambdoid suture runs down and out from the posterior fontanelle and separates the parietal bones from the occipital bone.",
+     "img": "images/anatomy/emb-cranium-development-quiz.svg"
     }
    ]
   },
@@ -3751,6 +4493,11 @@
     "The thyroid starts at the foramen cecum and descends in front of the hyoid via the thyroglossal duct; a remnant causes a midline cyst that rises with tongue protrusion, and lingual thyroid is the most common ectopic site."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Arches, clefts and pouches",
+     "text": "This is a schematic section through the left half of the pharyngeal region, outside on the left and the pharynx toward the midline on the right. Each arch carries its own cartilage, nerve and artery. Between two arches a cleft (ectoderm, white) points in from the outside and a pouch (endoderm, blue) points out from the pharynx, with a thin membrane where they meet. Only the first cleft (external acoustic meatus) and first membrane (tympanic membrane) persist; pouch 2 forms the palatine tonsil and pouch 3 the inferior parathyroids and thymus.",
+     "img": "images/anatomy/emb-pharyngeal-arches.svg"
+    },
     {
      "heading": "Structure of the pharyngeal apparatus",
      "text": "- Arches: mesoderm (paraxial and lateral plate) plus neural crest from the hindbrain, covered by ectoderm outside and endoderm inside\n- Clefts (grooves): ectoderm between arches on the outside\n- Pouches: endoderm outpocketings between arches on the inside\n- Membranes: where cleft and pouch meet\n- Numbered craniocaudally; arch 5 is rudimentary\n- Each arch keeps its nerve, so the nerve tells you the arch origin of a muscle\n\nNeural crest also builds the conotruncal cushions of the heart, so craniofacial defects often come with outflow tract defects."
@@ -4018,6 +4765,54 @@
      ],
      "answer": 4,
      "explanation": "The ultimopharyngeal body from pouch 4 fuses with the thyroid and spreads C cells, which come from neural crest. The thyroglossal duct carries follicular tissue, not C cells."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Meckel's cartilage",
+      "Reichert's cartilage",
+      "Thyroid cartilage",
+      "Cricoid cartilage"
+     ],
+     "answer": 0,
+     "explanation": "Meckel's cartilage is the first arch cartilage. Its dorsal end gives the malleus and incus, and the mandible forms in membrane beside it.",
+     "img": "images/anatomy/emb-pharyngeal-arches-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Trigeminal nerve (CN V3)",
+      "Facial nerve (CN VII)",
+      "Glossopharyngeal nerve (CN IX)",
+      "Recurrent laryngeal nerve"
+     ],
+     "answer": 1,
+     "explanation": "The nerve of the second arch is the facial nerve, which is why the muscles of facial expression, stapedius and posterior digastric are supplied by CN VII.",
+     "img": "images/anatomy/emb-pharyngeal-arches-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "First pharyngeal cleft",
+      "First pharyngeal pouch",
+      "First pharyngeal membrane",
+      "Cervical sinus"
+     ],
+     "answer": 2,
+     "explanation": "The first membrane lies where the first cleft meets the first pouch and becomes the tympanic membrane.",
+     "img": "images/anatomy/emb-pharyngeal-arches-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "First pharyngeal pouch",
+      "Second pharyngeal cleft",
+      "Third pharyngeal pouch",
+      "Second pharyngeal pouch"
+     ],
+     "answer": 3,
+     "explanation": "The second pouch lies between arches 2 and 3 on the pharyngeal side and forms the palatine tonsil and tonsillar fossa.",
+     "img": "images/anatomy/emb-pharyngeal-arches-quiz.svg"
     }
    ]
   },
@@ -11627,6 +12422,11 @@
    ],
    "notes": [
     {
+     "heading": "Diagram: intercostal space in cross-section",
+     "text": "This is a coronal cut through one intercostal space, with the outside of the body on the left. The three muscle layers run from outside in: external, internal, then innermost intercostal. The vein, artery and nerve sit in the costal groove under the rib above, between the internal and innermost layers, in VAN order from top to bottom. A chest tube or needle goes in just above the rib below to stay clear of that bundle.",
+     "img": "images/anatomy/tap-thoracic-wall.svg"
+    },
+    {
      "heading": "Skeleton, apertures and landmarks",
      "text": "- Shape: truncated cone, narrow at the top, flattened front to back.\n- Superior aperture (inlet): body of T1, first ribs and their cartilages, and the manubrium. It is kidney shaped and slopes down and forward.\n- Inferior aperture (outlet): body of T12, ribs 11 and 12, and costal cartilages 7-12 (the costal margin). The diaphragm closes it.\n- Suprapleural membrane (Sibson's fascia): extension of endothoracic fascia from the C7 transverse process to the inner edge of rib 1; it caps the cervical pleura.\n\nSternum:\n- Manubrium: jugular notch, notches for the sternoclavicular joints, first costal cartilage on its side.\n- Sternal angle: manubrium-body junction at the T4/T5 disc, where costal cartilage 2 attaches.\n- Body takes cartilages 3-6; the xiphisternal junction takes cartilage 7. The xiphoid may be bifid.\n- The sternum is subcutaneous, so it is used for bone marrow aspiration (for example to work up leukemia)."
     },
@@ -11893,6 +12693,54 @@
      ],
      "answer": 0,
      "explanation": "Neighboring intercostal nerves overlap, so successive levels are often blocked. The nerve lies at the lower border of the rib in the costal groove, not along the upper border."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "External intercostal",
+      "Internal intercostal",
+      "Innermost intercostal",
+      "Transversus thoracis"
+     ],
+     "answer": 2,
+     "explanation": "Layer 3 is the deepest muscle layer of the lateral wall, the innermost intercostal. The neurovascular bundle runs between it and the internal intercostal.",
+     "img": "images/anatomy/tap-thoracic-wall-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Intercostal nerve",
+      "Intercostal vein",
+      "Intercostal artery",
+      "Internal thoracic artery"
+     ],
+     "answer": 0,
+     "explanation": "In the costal groove the order from top to bottom is vein, artery, nerve, so the lowest of the three is the nerve. That is why a nerve block aims at the lower edge of the rib above.",
+     "img": "images/anatomy/tap-thoracic-wall-quiz.svg"
+    },
+    {
+     "q": "In the diagram, what does the path labeled 8 show?",
+     "options": [
+      "Intercostal nerve block at the lower border of the rib above",
+      "Chest tube or thoracentesis entry just above the rib below",
+      "Bone marrow aspiration site",
+      "Course of the superior epigastric artery"
+     ],
+     "answer": 1,
+     "explanation": "The path enters just above the upper border of the lower rib. This avoids the main vein, artery and nerve, which hug the lower border of the rib above.",
+     "img": "images/anatomy/tap-thoracic-wall-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Innermost intercostal",
+      "Subcostalis",
+      "External intercostal",
+      "Internal intercostal"
+     ],
+     "answer": 3,
+     "explanation": "The middle layer is the internal intercostal. Its fibers run down and back and it is most active in expiration.",
+     "img": "images/anatomy/tap-thoracic-wall-quiz.svg"
     }
    ]
   },
@@ -11913,6 +12761,11 @@
     "The canal resists herniation by its obliquity plus guarding, slit-valve, flap-valve, shutter and ball-valve mechanisms."
    ],
    "notes": [
+    {
+     "heading": "Diagram: inguinal canal and Hesselbach's triangle",
+     "text": "This is the right groin seen from the front with the layers made see-through, so lateral is on the left. The canal (orange band) runs down and medially from the deep ring to the superficial ring, just above the inguinal ligament. The inferior epigastric vessels are the key landmark: indirect hernias start lateral to them at the deep ring (purple path), while direct hernias push through Hesselbach's triangle medial to them.",
+     "img": "images/anatomy/tap-abdominal-wall-inguinal.svg"
+    },
     {
      "heading": "Layers and the canal",
      "text": "- Abdominal wall layers, outside in: skin, subcutaneous fat, Scarpa's fascia, external oblique, internal oblique, transversus abdominis, transversalis fascia, preperitoneal fat, peritoneum.\n- Groin = junction of anterior abdominal wall and thigh.\n- Canal: about 4 cm, 1.5 cm above the medial half of the inguinal ligament, from deep ring to superficial ring. In a newborn the deep ring sits almost right behind the superficial ring, so there is little obliquity.\n- Deep ring: oval hole in transversalis fascia, about 1.3 cm above the inguinal ligament midway between ASIS and pubic symphysis, lateral to the inferior epigastric artery. Its margins give the internal spermatic fascia.\n- Superficial ring: triangular hole in the external oblique aponeurosis, above and medial to the pubic tubercle, with a strong lateral crus, a thin medial crus and intercrural fibers. Its margins give the external spermatic fascia."
@@ -12180,6 +13033,54 @@
      ],
      "answer": 4,
      "explanation": "A narrow-necked hernia in a young man is indirect and can descend into the scrotum. Spontaneous reduction lying down and bilateral presentation are typical of direct hernias."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Superficial inguinal ring",
+      "Deep inguinal ring",
+      "Femoral ring",
+      "Umbilical ring"
+     ],
+     "answer": 1,
+     "explanation": "Opening 3 sits above the middle of the inguinal ligament, lateral to the inferior epigastric vessels. It is the deep ring in the transversalis fascia, where indirect hernias enter the canal.",
+     "img": "images/anatomy/tap-abdominal-wall-inguinal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Inferior epigastric vessels",
+      "Superficial epigastric vessels",
+      "Deep circumflex iliac vessels",
+      "Testicular vessels"
+     ],
+     "answer": 0,
+     "explanation": "These vessels run up and medially from just above the inguinal ligament toward the rectus. They divide indirect hernias (lateral) from direct hernias (medial).",
+     "img": "images/anatomy/tap-abdominal-wall-inguinal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Deep inguinal ring",
+      "Femoral triangle",
+      "Lumbocostal triangle",
+      "Hesselbach's (inguinal) triangle"
+     ],
+     "answer": 3,
+     "explanation": "Area 7 is bounded by the inferior epigastric vessels, the lateral edge of rectus abdominis and the inguinal ligament. Direct hernias push through it.",
+     "img": "images/anatomy/tap-abdominal-wall-inguinal-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Deep inguinal ring",
+      "Saphenous opening",
+      "Superficial inguinal ring",
+      "Obturator canal"
+     ],
+     "answer": 2,
+     "explanation": "Opening 4 is the triangular gap in the external oblique aponeurosis just above the pubic tubercle. Its margins give the external spermatic fascia.",
+     "img": "images/anatomy/tap-abdominal-wall-inguinal-quiz.svg"
     }
    ]
   },
@@ -12201,6 +13102,11 @@
     "A tuberculous psoas abscess tracks down inside the psoas sheath under the inguinal ligament to appear in the upper thigh."
    ],
    "notes": [
+    {
+     "heading": "Diagram: diaphragm openings and posterior wall muscles",
+     "text": "This is a front view with the organs removed, so the patient's right is on the left of the image. Read the three big openings from top to bottom: IVC through the central tendon at T8, esophagus at T10, and aorta behind the median arcuate ligament at T12. Below the diaphragm, psoas major lies beside the lumbar spine, quadratus lumborum runs lateral to it up to rib 12, and iliacus fills the iliac fossa. Note the right crus reaches lower than the left.",
+     "img": "images/anatomy/tap-posterior-abdominal-wall.svg"
+    },
     {
      "heading": "Bones and muscles",
      "text": "- Lumbar vertebrae: largest, growing from L1 to L5; short thick pedicles, long thin transverse processes, stubby spines; articular processes face medial and lateral, which favors flexion and extension.\n- Sacrum: five fused vertebrae, wedge shaped, with anterior and posterior foramina for the rami.\n- Ilium: iliac fossa on its inner side helps form the wall.\n- Ribs 11 and 12: single head facet, no neck or tubercle, no anterior joint. Rib 12 lies behind the top of both kidneys and anchors many muscles.\n\nMuscles:\n- Psoas major: T12 and lumbar bodies, discs and transverse processes; passes behind the lateral inguinal ligament; joins iliacus at the lesser trochanter. Anterior rami L1-L4. Main hip flexor; with the thigh fixed it flexes the trunk (sitting up).\n- Psoas minor: in about 60% of people; T12-L1 to pectineal line and iliopectineal eminence; L1; weak lumbar flexor.\n- Quadratus lumborum: iliolumbar ligament and nearby iliac crest to the medial half of rib 12; subcostal nerve and L1-L3; lateral flexion, and fixes rib 12 so the diaphragm can pull.\n- Iliacus: iliac fossa and upper sacrum to the lesser trochanter; femoral nerve (L2-L4); flexes the hip."
@@ -12468,6 +13374,54 @@
      ],
      "answer": 3,
      "explanation": "Quadratus lumborum laterally flexes the spine and anchors rib 12 so the diaphragm can contract against it. Psoas major mainly flexes the hip."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Esophageal hiatus",
+      "Aortic hiatus",
+      "Caval opening",
+      "Opening for the splanchnic nerves"
+     ],
+     "answer": 2,
+     "explanation": "Opening 2 is in the central tendon on the right at T8. It carries the IVC and the right phrenic nerve.",
+     "img": "images/anatomy/tap-posterior-abdominal-wall-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Aortic hiatus",
+      "Esophageal hiatus",
+      "Caval opening",
+      "Lumbocostal triangle"
+     ],
+     "answer": 0,
+     "explanation": "The aorta leaves the thorax behind the median arcuate ligament at T12, along with the thoracic duct and azygos vein.",
+     "img": "images/anatomy/tap-posterior-abdominal-wall-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Psoas major",
+      "Quadratus lumborum",
+      "Iliacus",
+      "Transversus abdominis"
+     ],
+     "answer": 1,
+     "explanation": "Muscle 6 runs from the iliac crest up to rib 12, lateral to psoas. It laterally flexes the spine and fixes rib 12 so the diaphragm can pull.",
+     "img": "images/anatomy/tap-posterior-abdominal-wall-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Iliacus",
+      "Quadratus lumborum",
+      "Psoas minor",
+      "Psoas major"
+     ],
+     "answer": 3,
+     "explanation": "Muscle 8 lies right beside the lumbar vertebrae and runs down to join iliacus. Psoas major is the main hip flexor, supplied by anterior rami L1 to L4.",
+     "img": "images/anatomy/tap-posterior-abdominal-wall-quiz.svg"
     }
    ]
   },
@@ -12488,6 +13442,11 @@
     "The cardinal ligament carries the uterine vessels, uterosacral ligaments form the rectouterine folds, and a tear in the pubocervical sling can cause urinary incontinence."
    ],
    "notes": [
+    {
+     "heading": "Diagram: bony pelvis and the pelvic brim",
+     "text": "This is a front view of the pelvic girdle: two hip bones plus the sacrum and coccyx. The green dashed ring is the pelvic brim (inlet), running from the sacral promontory along the arcuate lines to the pubic symphysis. Above it is the false pelvis between the iliac wings; below it is the true pelvis that matters in childbirth. The sacroiliac joints sit on each side of the sacrum, and the acetabulum is on the outer side of each hip bone.",
+     "img": "images/anatomy/tap-bony-pelvis.svg"
+    },
     {
      "heading": "Hip bone and pelvis functions",
      "text": "- Ilium: largest, fan shaped, superior. Ischium: strongest, posteroinferior; we sit on the ischial tuberosities. Pubis: most delicate, anteroinferior.\n- The three meet in the acetabulum (horseshoe-shaped lunate surface with hyaline cartilage), joined in development by the triradiate cartilage.\n- Pubis: body, superior and inferior rami, pubic tubercle (inguinal ligament attaches), obturator crest and groove. Inferior pubic ramus joins the ischial ramus around the obturator foramen.\n- Ischium: body, ramus, tuberosity, spine; greater and lesser sciatic notches.\n- Ilium: iliac crest from ASIS to PSIS, AIIS and PIIS below them; gluteal surface for gluteal muscles; medial surface split into iliac fossa (iliacus) and auricular surface (sacroiliac joint).\n- Sacrum: five fused vertebrae; coccyx: four fused pieces.\n- Functions: carry weight from trunk to legs, anchor big muscles, protect pelvic viscera, and support the birth canal."
@@ -12755,6 +13714,54 @@
      ],
      "answer": 2,
      "explanation": "The cardinal (transverse cervical) ligament runs to the side wall and carries the uterine vessels. Uterosacral ligaments run back to the sacrum and carry nerves from the hypogastric plexus."
+    },
+    {
+     "q": "In the diagram, what does the dashed ring labeled 7 mark?",
+     "options": [
+      "Pelvic outlet",
+      "Pelvic brim (inlet)",
+      "Iliac crest",
+      "Arcuate line of the rectus sheath"
+     ],
+     "answer": 1,
+     "explanation": "The dashed ring runs from the sacral promontory along the arcuate lines to the pubic symphysis. It separates the false pelvis above from the true pelvis below.",
+     "img": "images/anatomy/tap-bony-pelvis-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Pubic symphysis",
+      "Sacroiliac joint",
+      "Obturator foramen",
+      "Ischial tuberosity"
+     ],
+     "answer": 0,
+     "explanation": "Structure 8 is the midline joint between the two pubic bodies. It is a secondary cartilaginous joint with a fibrocartilage disc.",
+     "img": "images/anatomy/tap-bony-pelvis-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Pubic symphysis",
+      "Hip joint",
+      "Lumbosacral joint",
+      "Sacroiliac joint"
+     ],
+     "answer": 3,
+     "explanation": "Joint 6 lies between the sacrum and the ilium. It is a strong plane synovial joint held by anterior, interosseous and posterior sacroiliac ligaments, the posterior being strongest.",
+     "img": "images/anatomy/tap-bony-pelvis-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Obturator foramen",
+      "Greater sciatic notch",
+      "Acetabulum",
+      "Iliac fossa"
+     ],
+     "answer": 2,
+     "explanation": "Structure 3 is the cup on the outer side of the hip bone where ilium, ischium and pubis fuse, joined in development by the triradiate cartilage.",
+     "img": "images/anatomy/tap-bony-pelvis-quiz.svg"
     }
    ]
   },
@@ -12776,6 +13783,11 @@
     "The phrenic nerve (C3-C5, mainly C4) runs down on scalenus anterior, which is why a cervical plexus block is avoided in patients with respiratory disease."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Deep cervical fascia in cross section",
+     "text": "A horizontal slice through the lower neck at C7, with the front at the top. The green investing layer rings the whole neck and splits around SCM and trapezius, the blue pretracheal layer wraps the strap muscles, thyroid, trachea and esophagus, and the purple prevertebral layer surrounds the vertebra and its muscles. Notice the yellow retropharyngeal space between the visceral and prevertebral layers, the path an abscess can follow into the mediastinum, and the carotid sheath with the artery medial, IJV lateral and vagus behind.",
+     "img": "images/anatomy/hn-neck-fascia-posterior-triangle.svg"
+    },
     {
      "heading": "Superficial fascia and platysma",
      "text": "The superficial cervical fascia is a fatty layer between skin and the investing layer. It carries cutaneous nerves, superficial vessels and nodes, and the platysma.\n\n- Platysma: thin muscle sheet from the fascia over pectoralis major and deltoid up to the mandible, covering the external and anterior jugular veins.\n- Nerve: cervical branch of CN VII. Action: pulls the corner of the mouth down and tenses neck skin.\n- Clinical: protect the cervical branch in neck surgery; close skin and platysma in separate layers or the muscle pulls the wound apart and scars badly.\n- Anterior jugular veins start under the chin, enter the suprasternal space where the jugular arch joins them, then pass deep to SCM to drain into the external jugular vein."
@@ -13027,6 +14039,54 @@
      ],
      "answer": 3,
      "explanation": "The great auricular nerve (C2-C3) climbs across SCM to supply skin over the parotid, ear and mastoid. The lesser occipital supplies scalp behind the ear, not the parotid region."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Pretracheal layer",
+      "Investing layer",
+      "Prevertebral layer",
+      "Alar fascia"
+     ],
+     "answer": 1,
+     "explanation": "The investing layer is the outer ring of deep fascia around the whole neck. It splits to enclose SCM and trapezius and forms the roof of the posterior triangle.",
+     "img": "images/anatomy/hn-neck-fascia-posterior-triangle-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Prevertebral space",
+      "Suprasternal space",
+      "Retropharyngeal space",
+      "Carotid sheath"
+     ],
+     "answer": 2,
+     "explanation": "The retropharyngeal space lies between the visceral (buccopharyngeal) fascia in front and the prevertebral fascia behind, and it leads down into the posterior mediastinum.",
+     "img": "images/anatomy/hn-neck-fascia-posterior-triangle-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Carotid sheath",
+      "Retropharyngeal lymph node",
+      "Lateral lobe of thyroid",
+      "Vertebral artery"
+     ],
+     "answer": 0,
+     "explanation": "The carotid sheath holds the common carotid artery medially, the internal jugular vein laterally and the vagus nerve behind them.",
+     "img": "images/anatomy/hn-neck-fascia-posterior-triangle-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Investing layer",
+      "Buccopharyngeal fascia",
+      "Pretracheal layer",
+      "Prevertebral layer"
+     ],
+     "answer": 3,
+     "explanation": "The prevertebral layer is a tube around the vertebral column and its muscles. It forms the floor of the posterior triangle and covers the cervical and brachial plexuses.",
+     "img": "images/anatomy/hn-neck-fascia-posterior-triangle-quiz.svg"
     }
    ]
   },
@@ -13048,6 +14108,11 @@
     "The trachea starts at C6 below the cricoid; tracheostomy usually divides the thyroid isthmus and opens rings 2-3, while cricothyrotomy is the emergency airway."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Subdivisions of the anterior triangle",
+     "text": "A side view of the neck with the midline (front) on the left and the mastoid on the right. The anterior triangle lies between the midline, the lower border of the mandible and the anterior border of SCM. The two bellies of digastric and the superior belly of omohyoid split it into the submental (green), digastric (peach), carotid (blue) and muscular (lavender) triangles. Notice the submandibular gland in the digastric triangle and the carotid bifurcation in the carotid triangle.",
+     "img": "images/anatomy/hn-neck-anterior-triangle.svg"
+    },
     {
      "heading": "Subdivisions of the anterior triangle",
      "text": "- Submental: between the two anterior bellies of digastric with the hyoid body as base; floor is the two mylohyoids and their midline raphe. Holds a few lymph nodes and the submental veins, which form the anterior jugular veins.\n- Digastric (submandibular): bounded by both bellies of digastric and the mandible (plus a line from the mandibular angle to the mastoid). Roof carries platysma and the cervical branch of CN VII. Floor is mylohyoid in front and hyoglossus behind. Contents: submandibular gland and nodes, CN XII, mylohyoid nerve and vessels, facial artery and vein, submental vessels; posteriorly the lower parotid, external carotid artery and retromandibular vein.\n- Carotid: bounded by the posterior belly of digastric, the superior belly of omohyoid and SCM. Contains the carotid sheath (carotids medial, IJV lateral, vagus posterior), ansa cervicalis on the sheath, and deep cervical nodes along the IJV.\n- Muscular: bounded by the superior belly of omohyoid, SCM and the midline. Holds the infrahyoid muscles and the neck viscera."
@@ -13298,6 +14363,54 @@
      ],
      "answer": 0,
      "explanation": "The inferior glands vary in position and can sit inside the thyroid, elsewhere in the neck or in the superior mediastinum. The superior glands are the more constant pair."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Muscular triangle",
+      "Carotid triangle",
+      "Digastric triangle",
+      "Occipital triangle"
+     ],
+     "answer": 1,
+     "explanation": "The carotid triangle is bounded by the posterior belly of digastric, the superior belly of omohyoid and SCM. It contains the carotid sheath and the carotid bifurcation.",
+     "img": "images/anatomy/hn-neck-anterior-triangle-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Digastric triangle",
+      "Submental triangle",
+      "Carotid triangle",
+      "Muscular triangle"
+     ],
+     "answer": 0,
+     "explanation": "The digastric (submandibular) triangle sits between the two bellies of digastric and the mandible, and the submandibular gland fills most of it.",
+     "img": "images/anatomy/hn-neck-anterior-triangle-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Posterior belly of digastric",
+      "Stylohyoid",
+      "Sternohyoid",
+      "Superior belly of omohyoid"
+     ],
+     "answer": 3,
+     "explanation": "The superior belly of omohyoid runs down and back from the hyoid across the carotid sheath, separating the carotid triangle above from the muscular triangle below.",
+     "img": "images/anatomy/hn-neck-anterior-triangle-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Anterior belly of digastric",
+      "Stylohyoid",
+      "Posterior belly of digastric",
+      "Mylohyoid"
+     ],
+     "answer": 2,
+     "explanation": "The posterior belly of digastric runs from the mastoid notch to the intermediate tendon at the hyoid. It is supplied by CN VII and forms the upper border of the carotid triangle.",
+     "img": "images/anatomy/hn-neck-anterior-triangle-quiz.svg"
     }
    ]
   },
@@ -13319,6 +14432,11 @@
     "Subclavian central lines risk pneumothorax and arterial puncture; the right IJV gives a straight path through the brachiocephalic vein to the SVC and right heart."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Root of the neck",
+     "text": "A front view of the right root of the neck with the clavicle removed and the midline on the right. Scalenus anterior is the landmark: the subclavian vein crosses in front of it, the subclavian artery passes behind it, and the phrenic nerve runs down its front. The vertebral artery, thyrocervical trunk and internal thoracic artery leave the first part of the subclavian, medial to the muscle, and the transverse cervical and suprascapular branches cross in front of the muscle.",
+     "img": "images/anatomy/hn-neck-great-vessels-prevertebral.svg"
+    },
     {
      "heading": "Common and internal carotid arteries",
      "text": "- Common carotid: left from the aortic arch, right from the brachiocephalic trunk. No branches before it divides at the upper border of the thyroid cartilage (C4).\n- In the carotid sheath: artery medial, IJV lateral, vagus deep between them. Sympathetic trunk lies behind the artery, outside the sheath. SCM and infrahyoid muscles overlap the sheath; trachea, esophagus, larynx and pharynx are medial; thyroid is anteromedial and the inferior thyroid artery passes behind the sheath.\n- Carotid sinus: dilation at the end of the common carotid and start of the internal carotid; baroreceptor for blood pressure; CN IX (carotid sinus nerve) and CN X.\n- Carotid body: small mass on the deep side of the bifurcation; chemoreceptor for blood oxygen; same nerves.\n- Carotid pulse: press back between larynx and SCM against the anterior tubercle of C6 (carotid tubercle).\n- Internal carotid: starts lateral to the external carotid then moves behind and medial; no neck branches; enters the skull via the carotid canal."
@@ -13571,6 +14689,54 @@
      ],
      "answer": 1,
      "explanation": "The vertebral artery arises from the first part of the subclavian, medial to scalenus anterior, and usually enters the C6 transverse foramen. The deep cervical artery comes from the costocervical trunk on the second part."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Scalenus medius",
+      "Scalenus anterior",
+      "Longus colli",
+      "Sternohyoid"
+     ],
+     "answer": 1,
+     "explanation": "Scalenus anterior runs from the anterior tubercles of C3-C6 to the scalene tubercle of the first rib, with the subclavian vein in front of it and the artery behind it.",
+     "img": "images/anatomy/hn-neck-great-vessels-prevertebral-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Vagus nerve",
+      "Sympathetic trunk",
+      "Ansa cervicalis",
+      "Phrenic nerve"
+     ],
+     "answer": 3,
+     "explanation": "The phrenic nerve (C3-C5) descends on the front of scalenus anterior and enters the thorax between the subclavian vein and artery.",
+     "img": "images/anatomy/hn-neck-great-vessels-prevertebral-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Thyrocervical trunk",
+      "Costocervical trunk",
+      "Internal thoracic artery",
+      "Dorsal scapular artery"
+     ],
+     "answer": 0,
+     "explanation": "The thyrocervical trunk leaves the first part of the subclavian artery and gives the inferior thyroid, transverse cervical and suprascapular arteries.",
+     "img": "images/anatomy/hn-neck-great-vessels-prevertebral-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Inferior thyroid artery",
+      "Internal thoracic artery",
+      "Vertebral artery",
+      "Common carotid artery"
+     ],
+     "answer": 2,
+     "explanation": "The vertebral artery rises from the first part of the subclavian, medial to scalenus anterior, and enters the transverse foramen of C6.",
+     "img": "images/anatomy/hn-neck-great-vessels-prevertebral-quiz.svg"
     }
    ]
   },
@@ -13592,6 +14758,11 @@
     "The parotid gets secretomotor fibers from CN IX via the lesser petrosal nerve, otic ganglion and auriculotemporal nerve; its capsule is sensed by the great auricular nerve, and miswired regrowth after parotidectomy gives Frey syndrome."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Five layers of the scalp",
+     "text": "A block of scalp and skull cut straight down, from the hair at the top to the brain below. Skin, dense connective tissue and the galea are bound tightly and move as one unit, while the loose areolar layer lets them slide over the pericranium. Notice the emissary vein running from a scalp vein through the loose layer and the skull into the superior sagittal sinus, which is why the loose layer is called the danger space.",
+     "img": "images/anatomy/hn-scalp-face-parotid.svg"
+    },
     {
      "heading": "Scalp layers, nerves and vessels",
      "text": "The scalp covers the calvaria from the superciliary arches to the superior nuchal line, down to the zygomatic arches. The face runs from below the brows to the lower border of the mandible, out to the ears.\n\n- Skin: thick, many hair follicles and sebaceous glands, so sebaceous cysts are common.\n- Dense connective tissue: binds skin to the galea; full of vessels and nerves. It holds cut arteries open so they cannot retract, so wounds bleed a lot but heal quickly.\n- Galea aponeurotica: tendon sheet joining frontal and occipital bellies of occipitofrontalis; slides freely on the pericranium; continues laterally as temporal fascia.\n- Loose areolar tissue: separates galea from pericranium; contains emissary veins linking scalp veins to diploic veins and dural sinuses.\n- Pericranium: periosteum of the skull, fused at the sutures.\n- Sensory: in front of ears and vertex, supratrochlear and supraorbital (V1), zygomaticotemporal (V2), auriculotemporal (V3). Behind them, great auricular, lesser occipital, greater occipital (C2) and third occipital (C3). Rich innervation makes scalp wounds very painful.\n- Arteries: superficial temporal, posterior auricular and occipital (external carotid); supraorbital and supratrochlear (ophthalmic, from internal carotid). Internal and external carotid systems anastomose at the temple and vertex.\n- Veins follow the arteries; the deep temporal region drains to the pterygoid plexus."
@@ -13855,6 +15026,54 @@
      ],
      "answer": 2,
      "explanation": "Emissary veins in the subaponeurotic layer connect scalp veins to diploic veins and the dural sinuses, which makes that layer the danger zone. The deep facial vein is the facial, not scalp, route to the pterygoid plexus."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 4?",
+     "options": [
+      "Galea aponeurotica",
+      "Loose areolar tissue",
+      "Pericranium",
+      "Dense connective tissue"
+     ],
+     "answer": 1,
+     "explanation": "The loose areolar layer is the danger space of the scalp. Infection and blood spread easily along it, and emissary veins cross it to reach the dural sinuses.",
+     "img": "images/anatomy/hn-scalp-face-parotid-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Skin",
+      "Galea aponeurotica",
+      "Loose areolar tissue",
+      "Dense connective tissue"
+     ],
+     "answer": 3,
+     "explanation": "The dense connective tissue layer carries the scalp vessels and nerves and holds cut arteries open, so scalp wounds bleed heavily.",
+     "img": "images/anatomy/hn-scalp-face-parotid-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Pericranium",
+      "Galea aponeurotica",
+      "Dura mater",
+      "Loose areolar tissue"
+     ],
+     "answer": 0,
+     "explanation": "The pericranium is the periosteum on the outer skull. A cephalhematoma collects beneath it and is limited by the sutures.",
+     "img": "images/anatomy/hn-scalp-face-parotid-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Diploic vein",
+      "Superficial temporal vein",
+      "Emissary vein",
+      "Angular vein"
+     ],
+     "answer": 2,
+     "explanation": "Emissary veins are valveless veins that link scalp veins through the skull to the dural venous sinuses, a route for infection to reach the cranial cavity.",
+     "img": "images/anatomy/hn-scalp-face-parotid-quiz.svg"
     }
    ]
   },
@@ -13876,6 +15095,11 @@
     "The pterygopalatine fossa links the middle cranial fossa, orbit, nose, palate and infratemporal fossa; its ganglion relays CN VII parasympathetic fibers from the greater petrosal nerve to the lacrimal, nasal and palatal glands."
    ],
    "notes": [
+    {
+     "heading": "Diagram: V3 branches around lateral pterygoid",
+     "text": "Schematic side view with the front of the head on the left. V3 drops through foramen ovale and splits; dashed segments run deep to lateral pterygoid. Use the muscle as the landmark: deep temporal and masseteric nerves leave its upper border, the buccal nerve slips out between its two heads, and the lingual and inferior alveolar nerves appear at its lower border. The chorda tympani joins the lingual nerve from behind, which is how taste from the front of the tongue reaches CN VII.",
+     "img": "images/anatomy/hn-temporal-infratemporal-pterygopalatine.svg"
+    },
     {
      "heading": "Temporal fossa and temporal fascia",
      "text": "- Boundaries: superior temporal line above, zygomatic arch below, zygomatic and frontal bones in front, the temporal line and supramastoid crest behind. Floor is frontal, parietal, temporal and greater wing of sphenoid, which meet at the H-shaped pterion.\n- Zygomatic arch: temporal process of the zygomatic bone in front, zygomatic process of the temporal bone behind.\n- Contents: temporalis; superficial temporal artery (pulse at the temple) and its middle temporal branch; deep temporal arteries (maxillary) and deep temporal nerves (V3); auriculotemporal nerve (V3) to temple and ear skin; zygomaticotemporal nerve (V2) to temple skin, which also carries lacrimal secretomotor fibers.\n- Temporal fascia: dense sheet over temporalis that also gives it attachment. Continuous above with the galea and attached to the superior temporal line. Below, it splits into superficial and deep layers to the outer and inner edges of the zygomatic arch, with a fat pad, the zygomaticotemporal nerve and deep temporal artery branches between them. Superficial temporal vessels and the auriculotemporal nerve cross its surface.\n- Hollowing of the temples: loss of that fat pad from poor blood flow or denervation; a cosmetic concern in young patients."
@@ -14140,6 +15364,54 @@
      ],
      "answer": 3,
      "explanation": "Masseter spasm holds the jaw shut and is supplied by the masseteric nerve from the anterior division of V3. Buccinator is a CN VII muscle and does not close the jaw."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Buccal nerve",
+      "Masseteric nerve",
+      "Lingual nerve",
+      "Auriculotemporal nerve"
+     ],
+     "answer": 0,
+     "explanation": "The buccal nerve passes between the two heads of lateral pterygoid. It is the only sensory branch of the anterior division, supplying cheek skin and mucosa.",
+     "img": "images/anatomy/hn-temporal-infratemporal-pterygopalatine-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Inferior alveolar nerve",
+      "Lingual nerve",
+      "Nerve to mylohyoid",
+      "Hypoglossal nerve"
+     ],
+     "answer": 1,
+     "explanation": "The lingual nerve leaves the lower border of lateral pterygoid and runs forward to the tongue, carrying general sensation and the chorda tympani taste fibers.",
+     "img": "images/anatomy/hn-temporal-infratemporal-pterygopalatine-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Greater petrosal nerve",
+      "Lesser petrosal nerve",
+      "Chorda tympani",
+      "Auriculotemporal nerve"
+     ],
+     "answer": 2,
+     "explanation": "The chorda tympani is a CN VII branch that joins the lingual nerve in the infratemporal fossa, bringing taste from the anterior two-thirds of the tongue.",
+     "img": "images/anatomy/hn-temporal-infratemporal-pterygopalatine-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Masseteric nerve",
+      "Zygomaticotemporal nerve",
+      "Buccal nerve",
+      "Deep temporal nerves"
+     ],
+     "answer": 3,
+     "explanation": "The deep temporal nerves come off the anterior division of V3 above the upper border of lateral pterygoid and climb to supply temporalis.",
+     "img": "images/anatomy/hn-temporal-infratemporal-pterygopalatine-quiz.svg"
     }
    ]
   },
@@ -14161,6 +15433,11 @@
     "Cranial nerves group into somatic motor to myotome muscles (III, IV, VI, XII), pharyngeal arch nerves (V, VII, IX, X, XI) and special sense nerves (I, II, VIII)."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Openings of the internal skull base",
+     "text": "Looking down on the skull base with the front at the top. Green is the anterior fossa, peach the middle fossa and blue the posterior fossa; the lesser wings and the petrous ridges form the borders. In the middle fossa, follow the curved line of openings from front to back: superior orbital fissure, foramen rotundum (V2), foramen ovale (V3) and foramen spinosum (middle meningeal artery). Each opening is labeled on one side only.",
+     "img": "images/anatomy/hn-skull-cervical-cranial-nerves.svg"
+    },
     {
      "heading": "Skull divisions and joints",
      "text": "Neurocranium (8 bones): frontal, occipital, sphenoid, ethmoid (unpaired); parietal and temporal (paired). It has a roof (calvaria) and a floor (cranial base). It protects the brain and meninges, gives passage to nerves and vessels, and can deform and recover at birth.\n\nViscerocranium (14 bones): mandible and vomer (unpaired); maxilla, zygomatic, nasal, lacrimal, palatine and inferior concha (paired). It protects special sense organs, anchors facial and chewing muscles, carries the TMJ and protects facial neurovasculature.\n\nJoint types:\n- Sutures (fibrous): serrate (sagittal), denticulate (lambdoid), plane (between palatine bones)\n- Synchondroses (primary cartilaginous) of the base: spheno-ethmoidal and spheno-occipital, ossify about age 16 to 30\n- Synovial: the TMJ, between the mandibular head and the mandibular fossa of the temporal squama"
@@ -14416,6 +15693,54 @@
      ],
      "answer": 1,
      "explanation": "Arch-derived muscles of chewing, facial expression, pharynx and larynx are supplied by V, VII, IX, X and XI. III, IV, VI and XII supply myotome-derived eye and tongue muscles."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Superior orbital fissure",
+      "Optic canal",
+      "Foramen rotundum",
+      "Inferior orbital fissure"
+     ],
+     "answer": 0,
+     "explanation": "The superior orbital fissure is the slit under the lesser wing. It carries CN III, IV, V1 and VI into the orbit.",
+     "img": "images/anatomy/hn-skull-cervical-cranial-nerves-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 6?",
+     "options": [
+      "Foramen ovale",
+      "Foramen spinosum",
+      "Foramen lacerum",
+      "Foramen rotundum"
+     ],
+     "answer": 1,
+     "explanation": "Foramen spinosum is the small opening just behind and lateral to foramen ovale. The middle meningeal artery enters the skull through it.",
+     "img": "images/anatomy/hn-skull-cervical-cranial-nerves-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 8?",
+     "options": [
+      "Hypoglossal canal",
+      "Internal acoustic meatus",
+      "Jugular foramen",
+      "Foramen magnum"
+     ],
+     "answer": 2,
+     "explanation": "The jugular foramen sits at the back of the petrous bone and carries CN IX, X and XI and the internal jugular vein.",
+     "img": "images/anatomy/hn-skull-cervical-cranial-nerves-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 2?",
+     "options": [
+      "Foramen rotundum",
+      "Superior orbital fissure",
+      "Carotid canal",
+      "Optic canal"
+     ],
+     "answer": 3,
+     "explanation": "The optic canal lies just in front of and beside the sella turcica. It carries CN II and the ophthalmic artery.",
+     "img": "images/anatomy/hn-skull-cervical-cranial-nerves-quiz.svg"
     }
    ]
   },
@@ -14437,6 +15762,11 @@
     "Orbital floor blowout fractures herniate tissue into the maxillary sinus, can trap the inferior rectus and inferior oblique, and may injure the infraorbital nerve."
    ],
    "notes": [
+    {
+     "heading": "Diagram: Nerves of eye movement, lid and pupil",
+     "text": "The patient's right eye seen from the front, so the nose is on your right. Each arrow is the gaze direction used to test one muscle on its own; every muscle is CN III except lateral rectus (CN VI) and superior oblique (CN IV). The right panel shows the sympathetic supply from the superior cervical ganglion to the superior tarsal muscle and dilator pupillae, which is what is lost in Horner syndrome.",
+     "img": "images/anatomy/hn-head-and-neck.svg"
+    },
     {
      "heading": "Eye movements and the orbit",
      "text": "- CN III: superior, inferior and medial recti, inferior oblique, levator palpebrae, pupil constriction. Lesion = down and out, full ptosis, dilated pupil\n- CN IV: superior oblique, depresses the adducted eye. Lesion = vertical diplopia going downstairs\n- CN VI: lateral rectus. Lies right beside the internal carotid in the cavernous sinus, so it is affected first by an aneurysm there\n- Sympathetics (superior cervical ganglion) supply the superior tarsal muscle and dilator pupillae: loss = partial ptosis and miosis\n\nFractures: medial wall (lamina papyracea) can trap the medial rectus; floor fractures drop orbital contents into the maxillary sinus and threaten the infraorbital nerve.\n\nPupillary light reflex: afferent CN II, efferent CN III. Corneal reflex: afferent nasociliary branch of V1, efferent CN VII."
@@ -14700,6 +16030,54 @@
      ],
      "answer": 4,
      "explanation": "A slow crescent-shaped subdural bleed comes from torn bridging veins. An arterial middle meningeal bleed would be rapid and lens shaped (epidural)."
+    },
+    {
+     "q": "In the diagram, which structure is labeled 1?",
+     "options": [
+      "Lateral rectus",
+      "Medial rectus",
+      "Superior oblique",
+      "Inferior rectus"
+     ],
+     "answer": 0,
+     "explanation": "Lateral rectus abducts the eye and is supplied by CN VI, so a CN VI lesion stops the eye moving outward.",
+     "img": "images/anatomy/hn-head-and-neck-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 5?",
+     "options": [
+      "Inferior oblique",
+      "Superior oblique",
+      "Inferior rectus",
+      "Superior rectus"
+     ],
+     "answer": 1,
+     "explanation": "Superior oblique is tested by looking down and in. It is the only muscle supplied by CN IV, which is why CN IV palsy causes trouble going downstairs.",
+     "img": "images/anatomy/hn-head-and-neck-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 7?",
+     "options": [
+      "Ciliary ganglion",
+      "Stellate ganglion",
+      "Superior cervical ganglion",
+      "Pterygopalatine ganglion"
+     ],
+     "answer": 2,
+     "explanation": "Sympathetic fibers to the eye come from the superior cervical ganglion. Damage along this path gives Horner syndrome.",
+     "img": "images/anatomy/hn-head-and-neck-quiz.svg"
+    },
+    {
+     "q": "In the diagram, which structure is labeled 3?",
+     "options": [
+      "Superior rectus",
+      "Inferior rectus",
+      "Medial rectus",
+      "Inferior oblique"
+     ],
+     "answer": 3,
+     "explanation": "Inferior oblique is tested by looking up and in, toward the nose, and is supplied by CN III.",
+     "img": "images/anatomy/hn-head-and-neck-quiz.svg"
     }
    ]
   }

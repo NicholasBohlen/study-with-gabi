@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" text-anchor="middle" font-weight="bold" fill="#1b2430">Internal skull base: openings and contents</text>
+<defs><clipPath id="sk"><ellipse cx="400" cy="300" rx="140" ry="225"/></clipPath></defs>
+<ellipse cx="400" cy="300" rx="140" ry="225" fill="#e2e2e2"/>
+<g clip-path="url(#sk)"><polygon points="250,60 550,60 545,170 450,200 415,215 385,215 350,200 255,170" fill="#dcefd5"/><polygon points="255,170 350,200 385,215 415,215 450,200 545,170 550,395 460,322 425,302 375,302 340,322 250,395" fill="#fbe0c8"/><polygon points="250,395 340,322 375,302 425,302 460,322 550,395 550,540 250,540" fill="#d6e8f7"/></g>
+<g clip-path="url(#sk)"><polyline points="255,170 350,200 385,215 415,215 450,200 545,170" fill="none" stroke="#7a7a7a" stroke-width="3"/><polyline points="250,395 340,322 375,302 425,302 460,322 550,395" fill="none" stroke="#7a7a7a" stroke-width="3"/></g>
+<ellipse cx="400" cy="300" rx="140" ry="225" fill="none" stroke="#7a7a7a" stroke-width="3"/>
+<polygon points="400,82 392,118 408,118" fill="#e2e2e2" stroke="#7a7a7a" stroke-width="2"/>
+<ellipse cx="386" cy="135" rx="9" ry="26" fill="#ffffff" stroke="#7a7a7a" stroke-width="2" stroke-dasharray="3 3"/>
+<ellipse cx="414" cy="135" rx="9" ry="26" fill="#ffffff" stroke="#7a7a7a" stroke-width="2" stroke-dasharray="3 3"/>
+<ellipse cx="400" cy="258" rx="22" ry="17" fill="#d0d0d0" stroke="#7a7a7a" stroke-width="2"/>
+<ellipse cx="400" cy="447" rx="36" ry="45" fill="#ffffff" stroke="#7a7a7a" stroke-width="2"/>
+<polygon points="298,196 356,214 352,222 302,206" fill="#4a4a4a"/>
+<ellipse cx="370" cy="226" rx="5" ry="5" fill="#4a4a4a"/>
+<ellipse cx="355" cy="247" rx="5" ry="5" fill="#4a4a4a"/>
+<ellipse cx="340" cy="276" rx="6" ry="9" fill="#4a4a4a"/>
+<ellipse cx="322" cy="294" rx="4" ry="4" fill="#4a4a4a"/>
+<ellipse cx="338" cy="350" rx="7" ry="5" fill="#4a4a4a"/>
+<ellipse cx="313" cy="405" rx="10" ry="7" fill="#4a4a4a"/>
+<ellipse cx="353" cy="430" rx="4" ry="4" fill="#4a4a4a"/>
+<polygon points="502,196 444,214 448,222 498,206" fill="#4a4a4a"/>
+<ellipse cx="430" cy="226" rx="5" ry="5" fill="#4a4a4a"/>
+<ellipse cx="445" cy="247" rx="5" ry="5" fill="#4a4a4a"/>
+<ellipse cx="460" cy="276" rx="6" ry="9" fill="#4a4a4a"/>
+<ellipse cx="478" cy="294" rx="4" ry="4" fill="#4a4a4a"/>
+<ellipse cx="462" cy="350" rx="7" ry="5" fill="#4a4a4a"/>
+<ellipse cx="487" cy="405" rx="10" ry="7" fill="#4a4a4a"/>
+<ellipse cx="447" cy="430" rx="4" ry="4" fill="#4a4a4a"/>
+<rect x="120" y="532" width="20" height="18" fill="#dcefd5" stroke="#7a7a7a"/>
+<text x="148" y="548" font-size="18" text-anchor="start" fill="#1b2430">Anterior fossa</text>
+<rect x="320" y="532" width="20" height="18" fill="#fbe0c8" stroke="#7a7a7a"/>
+<text x="348" y="548" font-size="18" text-anchor="start" fill="#1b2430">Middle fossa</text>
+<rect x="520" y="532" width="20" height="18" fill="#d6e8f7" stroke="#7a7a7a"/>
+<text x="548" y="548" font-size="18" text-anchor="start" fill="#1b2430">Posterior fossa</text>
+<line x1="384" y1="125" x2="246" y2="112" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="310" y1="203" x2="246" y2="188" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="334" y1="276" x2="246" y2="272" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="331" y1="350" x2="246" y2="344" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="303" y1="405" x2="246" y2="410" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="350" y1="432" x2="246" y2="478" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="430" y1="226" x2="554" y2="172" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="408" y1="242" x2="554" y2="221" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="445" y1="247" x2="554" y2="276" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="478" y1="294" x2="554" y2="341" stroke="#4a4a4a" stroke-width="1.5"/>
+<line x1="436" y1="447" x2="554" y2="436" stroke="#4a4a4a" stroke-width="1.5"/>
+<text x="240" y="110" font-size="18" text-anchor="end" fill="#1b2430">Cribriform plate</text>
+<text x="240" y="131" font-size="18" text-anchor="end" fill="#1b2430">(CN I)</text>
+<text x="240" y="185" font-size="18" text-anchor="end" fill="#1b2430">Superior orbital fissure</text>
+<text x="240" y="206" font-size="18" text-anchor="end" fill="#1b2430">(III, IV, V1, VI)</text>
+<text x="240" y="275" font-size="18" text-anchor="end" fill="#1b2430">Foramen ovale</text>
+<text x="240" y="296" font-size="18" text-anchor="end" fill="#1b2430">(V3)</text>
+<text x="240" y="340" font-size="18" text-anchor="end" fill="#1b2430">Internal acoustic</text>
+<text x="240" y="361" font-size="18" text-anchor="end" fill="#1b2430">meatus (VII, VIII)</text>
+<text x="240" y="410" font-size="18" text-anchor="end" fill="#1b2430">Jugular foramen</text>
+<text x="240" y="431" font-size="18" text-anchor="end" fill="#1b2430">(IX, X, XI, IJV)</text>
+<text x="240" y="480" font-size="18" text-anchor="end" fill="#1b2430">Hypoglossal canal</text>
+<text x="240" y="501" font-size="18" text-anchor="end" fill="#1b2430">(XII)</text>
+<text x="560" y="170" font-size="18" text-anchor="start" fill="#1b2430">Optic canal</text>
+<text x="560" y="191" font-size="18" text-anchor="start" fill="#1b2430">(II, ophthalmic a.)</text>
+<text x="560" y="226" font-size="18" text-anchor="start" fill="#1b2430">Sella turcica</text>
+<text x="560" y="280" font-size="18" text-anchor="start" fill="#1b2430">Foramen rotundum</text>
+<text x="560" y="301" font-size="18" text-anchor="start" fill="#1b2430">(V2)</text>
+<text x="560" y="345" font-size="18" text-anchor="start" fill="#1b2430">Foramen spinosum</text>
+<text x="560" y="366" font-size="18" text-anchor="start" fill="#1b2430">(middle meningeal a.)</text>
+<text x="560" y="440" font-size="18" text-anchor="start" fill="#1b2430">Foramen magnum</text>
+<text x="560" y="461" font-size="18" text-anchor="start" fill="#1b2430">(medulla, vertebral aa.)</text>
+</svg>

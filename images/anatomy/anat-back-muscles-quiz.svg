@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Back muscle layers in cross section</text>
+<text x="400" y="62" font-size="18" text-anchor="middle" fill="#4a5563" font-style="italic">Lower thoracic level, schematic, back at the bottom</text>
+<path d="M140,90 C125,300 240,440 400,452 C560,440 675,300 660,90 Z" fill="#fdf1d6" stroke="none"/>
+<path d="M140,90 C125,300 240,440 400,452 C560,440 675,300 660,90" fill="none" stroke="#b08a5a" stroke-width="2.5"/>
+<g id="half">
+<path d="M355,190 L306,262 Q245,300 215,250 Q195,205 200,90" fill="none" stroke="#6f6f6f" stroke-width="16" stroke-linecap="round"/>
+<path d="M355,190 L306,262 Q245,300 215,250 Q195,205 200,90" fill="none" stroke="#e3e3e3" stroke-width="11" stroke-linecap="round"/>
+<polygon points="365,226 365,254 306,280 300,260" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<polygon points="392,292 378,286 364,262 338,272 340,305 366,325 393,328" fill="#e9967a" stroke="#b5654a" stroke-width="2"/>
+<polygon points="393,330 366,327 360,350 372,368 394,372" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="338,274 298,284 284,312 292,355 325,375 370,372 358,350 364,327 340,306" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<polygon points="296,285 252,292 234,325 250,360 290,358 284,313" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<path d="M396,378 C340,384 300,378 282,368 C250,372 222,356 226,318 L240,292" fill="none" stroke="#3f5468" stroke-width="3"/>
+<path d="M392,398 Q280,402 228,355 Q190,315 182,215" fill="none" stroke="#b5654a" stroke-width="15" stroke-linecap="round"/>
+<path d="M392,398 Q280,402 228,355 Q190,315 182,215" fill="none" stroke="#f6c9b3" stroke-width="11" stroke-linecap="round"/>
+<path d="M398,420 Q345,424 300,412 Q268,403 250,390" fill="none" stroke="#b5654a" stroke-width="13" stroke-linecap="round"/>
+<path d="M398,420 Q345,424 300,412 Q268,403 250,390" fill="none" stroke="#eea58a" stroke-width="9" stroke-linecap="round"/>
+</g>
+<use href="#half" xlink:href="#half" transform="translate(800,0) scale(-1,1)"/>
+<ellipse cx="400" cy="165" rx="50" ry="42" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<polygon points="362,195 438,195 440,250 420,284 410,290 390,290 380,284 360,250" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<polygon points="390,286 410,286 406,374 394,374" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2.5"/>
+<circle cx="400" cy="243" r="21" fill="#ffffff" stroke="#6f6f6f" stroke-width="2"/>
+<circle cx="400" cy="243" r="10" fill="#f3d27a" stroke="#d79b00" stroke-width="2"/>
+<text x="400" y="171" font-size="18" text-anchor="middle" fill="#4a5563" font-style="italic">Body</text>
+<text x="400" y="545" font-size="18" text-anchor="middle" fill="#4a5563" font-style="italic">Posterior (skin of back)</text>
+<line x1="288" y1="499" x2="330" y2="421" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="330" cy="421" r="3" fill="#1b2430"/>
+<circle cx="288" cy="499" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="288" y="505.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="138" y1="327" x2="206" y2="326" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="206" cy="326" r="3" fill="#1b2430"/>
+<circle cx="138" cy="327" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="138" y="333.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="113" y1="234" x2="262" y2="325" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="262" cy="325" r="3" fill="#1b2430"/>
+<circle cx="113" cy="234" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="113" y="240.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="218" y1="456" x2="318" y2="335" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="318" cy="335" r="3" fill="#1b2430"/>
+<circle cx="218" cy="456" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="218" y="462.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="572" y1="406" x2="422" y2="350" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="422" cy="350" r="3" fill="#1b2430"/>
+<circle cx="572" cy="406" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="572" y="412.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="627" y1="324" x2="435" y2="300" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="435" cy="300" r="3" fill="#1b2430"/>
+<circle cx="627" cy="324" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="627" y="330.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<line x1="517" y1="472" x2="487" y2="378" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="487" cy="378" r="3" fill="#1b2430"/>
+<circle cx="517" cy="472" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="517" y="478.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+</svg>

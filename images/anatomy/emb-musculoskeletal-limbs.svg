@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Somites and limb bud signaling</text>
+<line x1="400" y1="62" x2="400" y2="540" stroke="#c8ccd2" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="200" y="76" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b2430">A. Somite, cross section (week 4)</text>
+<text x="600" y="76" font-size="18" text-anchor="middle" font-weight="bold" fill="#1b2430">B. Limb bud, dorsal view (week 5)</text>
+<path d="M 28 315 C 28 165 110 100 200 100 C 290 100 372 165 372 315" fill="none" stroke="#7d8794" stroke-width="3"/>
+<ellipse cx="200" cy="152" rx="30" ry="40" fill="#cfe0f3" stroke="#2e5d8a" stroke-width="2.5"/>
+<line x1="200" y1="126" x2="200" y2="178" stroke="#2e5d8a" stroke-width="2"/>
+<circle cx="200" cy="216" r="15" fill="#e3e3e3" stroke="#555c66" stroke-width="2.5"/>
+<path d="M 132 318 Q 200 346 268 318" fill="none" stroke="#7d8794" stroke-width="3"/>
+<ellipse cx="114" cy="152" rx="40" ry="12" transform="rotate(-28 114 152)" fill="#f4b6a0" stroke="#b5563a" stroke-width="2.5"/>
+<ellipse cx="138" cy="208" rx="30" ry="24" fill="#ece3d2" stroke="#8a7a5c" stroke-width="2.5"/>
+<ellipse cx="88" cy="232" rx="13" ry="10" fill="#f2f2f2" stroke="#8b9099" stroke-width="2"/>
+<path d="M 76 238 C 56 250 46 276 44 312" fill="none" stroke="#4f8a3c" stroke-width="13" stroke-linecap="round"/>
+<path d="M 76 238 C 56 250 46 276 44 312" fill="none" stroke="#cfe8c2" stroke-width="8" stroke-linecap="round"/>
+<path d="M 96 248 C 92 270 104 300 130 316" fill="none" stroke="#4f8a3c" stroke-width="13" stroke-linecap="round"/>
+<path d="M 96 248 C 92 270 104 300 130 316" fill="none" stroke="#cfe8c2" stroke-width="8" stroke-linecap="round"/>
+<circle cx="170" cy="254" r="10" fill="#f2c9c4" stroke="#c0392b" stroke-width="2.5"/>
+<ellipse cx="286" cy="152" rx="40" ry="12" transform="rotate(28 286 152)" fill="#f4b6a0" stroke="#b5563a" stroke-width="2.5"/>
+<ellipse cx="262" cy="208" rx="30" ry="24" fill="#ece3d2" stroke="#8a7a5c" stroke-width="2.5"/>
+<ellipse cx="312" cy="232" rx="13" ry="10" fill="#f2f2f2" stroke="#8b9099" stroke-width="2"/>
+<path d="M 324 238 C 344 250 354 276 356 312" fill="none" stroke="#4f8a3c" stroke-width="13" stroke-linecap="round"/>
+<path d="M 324 238 C 344 250 354 276 356 312" fill="none" stroke="#cfe8c2" stroke-width="8" stroke-linecap="round"/>
+<path d="M 304 248 C 308 270 296 300 270 316" fill="none" stroke="#4f8a3c" stroke-width="13" stroke-linecap="round"/>
+<path d="M 304 248 C 308 270 296 300 270 316" fill="none" stroke="#cfe8c2" stroke-width="8" stroke-linecap="round"/>
+<circle cx="230" cy="254" r="10" fill="#f2c9c4" stroke="#c0392b" stroke-width="2.5"/>
+<rect x="410" y="100" width="28" height="400" rx="6" fill="#f6e2cf" stroke="#9c7a5b" stroke-width="2.5"/>
+<path d="M 438 162 C 520 150 578 170 604 214 C 624 250 624 290 604 326 C 578 370 520 390 438 378 Z" fill="#e4f1dc" stroke="#4f8a3c" stroke-width="2.5"/>
+<path d="M 560 186 C 596 210 606 250 606 270 C 606 290 596 330 560 354 C 578 326 584 296 584 270 C 584 244 578 214 560 186 Z" fill="#bfe0ad" stroke="#4f8a3c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M 568 184 C 590 196 600 206 604 214 C 624 250 624 290 604 326 C 600 334 590 344 568 356" fill="none" stroke="#2f6f4f" stroke-width="9" stroke-linecap="round"/>
+<ellipse cx="482" cy="356" rx="30" ry="14" fill="#f3c3d6" stroke="#a04670" stroke-width="2.5"/>
+<text x="530" y="140" font-size="18" text-anchor="middle" fill="#5b6470">Anterior (cranial)</text>
+<text x="604" y="406" font-size="18" text-anchor="middle" fill="#5b6470">Posterior (caudal)</text>
+<line x1="460" y1="520" x2="600" y2="520" stroke="#5b6470" stroke-width="2"/>
+<path d="M 600 520 L 590 514 L 590 526 Z" fill="#5b6470"/>
+<text x="456" y="526" font-size="18" text-anchor="end" fill="#5b6470">Proximal</text>
+<text x="606" y="526" font-size="18" text-anchor="start" fill="#5b6470">Distal</text>
+<text x="430" y="468" font-size="18" text-anchor="middle" fill="#5b6470" transform="rotate(-90 430 468)">Body</text>
+<line x1="292" y1="104" x2="226" y2="130" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="226" cy="130" r="3" fill="#1b2430"/>
+<text x="298" y="110.0" font-size="18" text-anchor="start" fill="#1b2430">Neural tube</text>
+<line x1="200" y1="372" x2="200" y2="231" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="200" cy="231" r="3" fill="#1b2430"/>
+<text x="200" y="390" font-size="18" text-anchor="middle" fill="#1b2430">Notochord</text>
+<line x1="70" y1="116" x2="100" y2="142" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="100" cy="142" r="3" fill="#1b2430"/>
+<text x="70" y="110" font-size="18" text-anchor="middle" fill="#1b2430">Dermomyotome</text>
+<line x1="100" y1="372" x2="128" y2="224" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="128" cy="224" r="3" fill="#1b2430"/>
+<text x="100" y="390" font-size="18" text-anchor="middle" fill="#1b2430">Sclerotome</text>
+<line x1="318" y1="410" x2="352" y2="282" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="352" cy="282" r="3" fill="#1b2430"/>
+<text x="318" y="428" font-size="18" text-anchor="middle" fill="#1b2430">Somatic lateral</text>
+<text x="318" y="449" font-size="18" text-anchor="middle" fill="#1b2430">plate mesoderm</text>
+<line x1="628" y1="230" x2="614" y2="236" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="614" cy="236" r="3" fill="#1b2430"/>
+<text x="634" y="225.5" font-size="18" text-anchor="start" fill="#1b2430">Apical ectodermal</text>
+<text x="634" y="246.5" font-size="18" text-anchor="start" fill="#1b2430">ridge (AER)</text>
+<line x1="628" y1="296" x2="592" y2="286" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="592" cy="286" r="3" fill="#1b2430"/>
+<text x="634" y="302.0" font-size="18" text-anchor="start" fill="#1b2430">Progress zone</text>
+<line x1="520" y1="446" x2="486" y2="368" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="486" cy="368" r="3" fill="#1b2430"/>
+<text x="520" y="464" font-size="18" text-anchor="middle" fill="#1b2430">Zone of polarizing</text>
+<text x="520" y="485" font-size="18" text-anchor="middle" fill="#1b2430">activity (ZPA)</text>
+</svg>

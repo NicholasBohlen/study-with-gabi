@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="36" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Deep cervical fascia: cross section</text>
+<g transform="translate(400 308) scale(0.86) translate(-400 -300)">
+<ellipse cx="400" cy="300" rx="232" ry="202" fill="#fbeee6" stroke="#9c7b6b" stroke-width="2.5"/>
+<ellipse cx="400" cy="300" rx="215" ry="185" fill="#fafafa" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="400" cy="400" rx="118" ry="84" fill="#efe6f4" stroke="#8a4fa0" stroke-width="3"/>
+<path d="M 330 312 Q 400 300 470 312 Q 400 336 330 322 Z" fill="#fff1b8" stroke="none"/>
+<ellipse cx="400" cy="220" rx="96" ry="92" fill="#e8f0fb" stroke="#3d5fa8" stroke-width="3"/>
+<ellipse cx="362" cy="148" rx="30" ry="9" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="438" cy="148" rx="30" ry="9" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<path d="M 338 190 Q 330 230 352 262 Q 372 262 374 230 Q 376 200 400 176 Q 424 200 426 230 Q 428 262 448 262 Q 470 230 462 190 Q 440 166 400 166 Q 360 166 338 190 Z" fill="#f2c6c2" stroke="#a35a55" stroke-width="2"/>
+<circle cx="400" cy="214" r="30" fill="#ffffff" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 384 238 A 26 26 0 1 1 416 238" fill="none" stroke="#9a9a9a" stroke-width="6"/>
+<ellipse cx="400" cy="275" rx="30" ry="15" fill="#f4b8a0" stroke="#b5654a" stroke-width="2"/>
+<circle cx="400" cy="372" r="36" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 368 392 L 345 405 L 345 418 L 372 408 Z M 432 392 L 455 405 L 455 418 L 428 408 Z" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<path d="M 388 404 L 392 452 L 408 452 L 412 404 Z" fill="#e3e3e3" stroke="#6f6f6f" stroke-width="2"/>
+<ellipse cx="372" cy="338" rx="14" ry="8" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="428" cy="338" rx="14" ry="8" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="312" cy="400" rx="26" ry="16" transform="rotate(-20 312 400)" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="488" cy="400" rx="26" ry="16" transform="rotate(20 488 400)" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="360" cy="448" rx="30" ry="18" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<ellipse cx="440" cy="448" rx="30" ry="18" fill="#f4b8a0" stroke="#b5654a" stroke-width="1.5"/>
+<circle cx="288" cy="272" r="31" fill="#ffffff" stroke="#555555" stroke-width="2.5"/>
+<circle cx="300" cy="266" r="10" fill="#c0392b"/>
+<circle cx="276" cy="264" r="12" fill="#2e6fb5"/>
+<circle cx="288" cy="287" r="6" fill="#d79b00"/>
+<circle cx="512" cy="272" r="31" fill="#ffffff" stroke="#555555" stroke-width="2.5"/>
+<circle cx="500" cy="266" r="10" fill="#c0392b"/>
+<circle cx="524" cy="264" r="12" fill="#2e6fb5"/>
+<circle cx="512" cy="287" r="6" fill="#d79b00"/>
+<ellipse cx="252" cy="168" rx="44" ry="20" transform="rotate(-40 252 168)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="548" cy="168" rx="44" ry="20" transform="rotate(40 548 168)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="262" cy="428" rx="58" ry="17" transform="rotate(38 262 428)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+<ellipse cx="538" cy="428" rx="58" ry="17" transform="rotate(-38 538 428)" fill="#f4b8a0" stroke="#2f8a4a" stroke-width="3"/>
+</g>
+<text x="400" y="90" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430" font-style="italic">Anterior</text>
+<text x="400" y="548" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430" font-style="italic">Posterior</text>
+<text x="400" y="375" font-size="18" text-anchor="middle" font-weight="normal" fill="#1b2430">C7</text>
+<line x1="107.4" y1="120.0" x2="267" y2="196" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="267" cy="196" r="3" fill="#1b2430"/>
+<circle cx="107.4" cy="120.0" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="107.4" y="126.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<line x1="87.6" y1="205.5" x2="219" y2="274" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="219" cy="274" r="3" fill="#1b2430"/>
+<circle cx="87.6" cy="205.5" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="87.6" y="212.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<line x1="66.5" y1="345.9" x2="281" y2="284" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="281" cy="284" r="3" fill="#1b2430"/>
+<circle cx="66.5" cy="345.9" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="66.5" y="352.4" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<line x1="86.6" y1="477.9" x2="262" y2="427" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="262" cy="427" r="3" fill="#1b2430"/>
+<circle cx="86.6" cy="477.9" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="86.6" y="484.4" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<line x1="703.2" y1="113.3" x2="467" y2="198" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="467" cy="198" r="3" fill="#1b2430"/>
+<circle cx="703.2" cy="113.3" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="703.2" y="119.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<line x1="728.8" y1="209.8" x2="436" y2="256" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="436" cy="256" r="3" fill="#1b2430"/>
+<circle cx="728.8" cy="209.8" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="728.8" y="216.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<line x1="664.0" y1="322.0" x2="445" y2="322" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="445" cy="322" r="3" fill="#1b2430"/>
+<circle cx="664.0" cy="322.0" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="664.0" y="328.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+<line x1="693.2" y1="444.6" x2="499" y2="377" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="499" cy="377" r="3" fill="#1b2430"/>
+<circle cx="693.2" cy="444.6" r="14" fill="#1b2430" stroke="#ffffff" stroke-width="2"/>
+<text x="693.2" y="451.1" font-size="18" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+</svg>

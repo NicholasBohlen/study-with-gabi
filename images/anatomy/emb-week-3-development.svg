@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+<text x="400" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#1b2430">Late week 3 embryo: transverse section</text>
+<rect x="60" y="160" width="112" height="140" rx="8" fill="#f6c9b0" stroke="#b8643c" stroke-width="2"/>
+<rect x="628" y="160" width="112" height="140" rx="8" fill="#f6c9b0" stroke="#b8643c" stroke-width="2"/>
+<path d="M 52 210 L 150 210 Q 162 210 162 226 Q 162 242 150 242 L 52 242 Z" fill="#ffffff" stroke="#b8643c" stroke-width="2"/>
+<path d="M 748 210 L 650 210 Q 638 210 638 226 Q 638 242 650 242 L 748 242 Z" fill="#ffffff" stroke="#b8643c" stroke-width="2"/>
+<rect x="40" y="211" width="18" height="30" fill="#ffffff"/>
+<rect x="742" y="211" width="18" height="30" fill="#ffffff"/>
+<ellipse cx="200" cy="232" rx="26" ry="24" fill="#fbe1cc" stroke="#b8643c" stroke-width="2"/>
+<ellipse cx="600" cy="232" rx="26" ry="24" fill="#fbe1cc" stroke="#b8643c" stroke-width="2"/>
+<ellipse cx="288" cy="215" rx="58" ry="46" fill="#f2a98c" stroke="#b8643c" stroke-width="2"/>
+<ellipse cx="512" cy="215" rx="58" ry="46" fill="#f2a98c" stroke="#b8643c" stroke-width="2"/>
+<rect x="56" y="300" width="688" height="13" rx="6" fill="#cfe8c4" stroke="#4f8a43" stroke-width="2"/>
+<circle cx="400" cy="280" r="17" fill="#d5d8dc" stroke="#5d6670" stroke-width="2"/>
+<ellipse cx="400" cy="208" rx="42" ry="52" fill="#a9c8ec" stroke="#2e5f99" stroke-width="2.5"/>
+<ellipse cx="400" cy="208" rx="8" ry="32" fill="#ffffff" stroke="#2e5f99" stroke-width="1.5"/>
+<circle cx="352" cy="166" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="343" cy="173" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="354" cy="178" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="340" cy="162" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="348" cy="159" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="448" cy="166" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="457" cy="173" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="446" cy="178" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="460" cy="162" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<circle cx="452" cy="159" r="5" fill="#9b7fd0" stroke="#5b3f8f" stroke-width="1"/>
+<path d="M 56 152 L 330 152 C 360 152 365 140 400 140 C 435 140 440 152 470 152 L 744 152" fill="none" stroke="#2e5f99" stroke-width="14" stroke-linecap="round"/>
+<path d="M 56 152 L 330 152 C 360 152 365 140 400 140 C 435 140 440 152 470 152 L 744 152" fill="none" stroke="#d6e6f7" stroke-width="10" stroke-linecap="round"/>
+<text x="745" y="132" font-size="18" text-anchor="end" fill="#6b7785" font-weight="bold">Ectoderm</text>
+<text x="745" y="340" font-size="18" text-anchor="end" fill="#6b7785" font-weight="bold">Endoderm</text>
+<text x="745" y="370" font-size="18" text-anchor="end" fill="#6b7785" font-style="italic">(roof of yolk sac)</text>
+<text x="20" y="545" font-size="18" text-anchor="start" fill="#6b7785" font-style="italic">Mesoderm is in peach shades; the white slits are the intraembryonic coelom.</text>
+<line x1="400" y1="82" x2="400" y2="165" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="400" cy="165" r="3.5" fill="#1b2430"/>
+<text x="400" y="76" font-size="18" text-anchor="middle" fill="#1b2430" font-weight="bold">Neural tube</text>
+<line x1="520" y1="100" x2="452" y2="164" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="452" cy="164" r="3.5" fill="#1b2430"/>
+<text x="538" y="106" font-size="18" text-anchor="start" fill="#1b2430" font-weight="bold">Neural crest cells</text>
+<line x1="130" y1="96" x2="105" y2="178" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="105" cy="178" r="3.5" fill="#1b2430"/>
+<text x="30" y="82" font-size="18" text-anchor="start" fill="#1b2430" font-weight="bold">Parietal (somatic)</text>
+<text x="30" y="103" font-size="18" text-anchor="start" fill="#1b2430" font-weight="bold">mesoderm</text>
+<line x1="110" y1="400" x2="105" y2="275" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="105" cy="275" r="3.5" fill="#1b2430"/>
+<text x="30" y="420" font-size="18" text-anchor="start" fill="#1b2430" font-weight="bold">Visceral (splanchnic)</text>
+<text x="30" y="441" font-size="18" text-anchor="start" fill="#1b2430" font-weight="bold">mesoderm</text>
+<line x1="400" y1="420" x2="400" y2="288" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="400" cy="288" r="3.5" fill="#1b2430"/>
+<text x="400" y="444" font-size="18" text-anchor="middle" fill="#1b2430" font-weight="bold">Notochord</text>
+<line x1="288" y1="470" x2="280" y2="240" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="280" cy="240" r="3.5" fill="#1b2430"/>
+<text x="288" y="494" font-size="18" text-anchor="middle" fill="#1b2430" font-weight="bold">Somite</text>
+<text x="288" y="515" font-size="18" text-anchor="middle" fill="#1b2430" font-weight="bold">(paraxial mesoderm)</text>
+<line x1="600" y1="420" x2="600" y2="245" stroke="#1b2430" stroke-width="1.6"/>
+<circle cx="600" cy="245" r="3.5" fill="#1b2430"/>
+<text x="600" y="444" font-size="18" text-anchor="middle" fill="#1b2430" font-weight="bold">Intermediate</text>
+<text x="600" y="465" font-size="18" text-anchor="middle" fill="#1b2430" font-weight="bold">mesoderm</text>
+</svg>
