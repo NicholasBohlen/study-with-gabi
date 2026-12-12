@@ -3486,6 +3486,542 @@
    ]
   },
   {
+   "id": "emb-cranium-development",
+   "block": "Embryology",
+   "title": "Development of the cranium",
+   "source": "Development of the cranium",
+   "points": [
+    "The skull forms from mesenchyme of three sources: neural crest (most of the face and front of the skull), paraxial mesoderm (somitomeres and occipital somites) and lateral plate mesoderm.",
+    "Sclerotome cells become migratory mesenchyme that gives rise to fibroblasts, chondroblasts and osteoblasts; osteoblasts lay down bone matrix.",
+    "Intramembranous ossification turns mesenchyme directly into bone and builds the flat calvarial bones; endochondral ossification replaces a cartilage model and builds the skull base.",
+    "The neurocranium has a membranous part (calvaria) and a cartilaginous part (chondrocranium, the base).",
+    "Chondrocranium parts: parachordal cartilage forms the occipital base around the foramen magnum, hypophyseal cartilage forms the sphenoid body, trabeculae cranii form the ethmoid body, otic capsules form the petrous and mastoid temporal, nasal capsules help form the ethmoid.",
+    "Skull base in front of the notochord tip is neural crest derived (prechordal); behind it is paraxial mesoderm derived (chordal).",
+    "The viscerocranium mainly comes from first arch neural crest: maxillary prominence forms maxilla, zygomatic and squamous temporal; mandibular prominence forms the mandible beside Meckel's cartilage.",
+    "Sutures and fontanelles allow molding at birth and rapid brain growth; fontanelles close in order from posterior and anterolateral (2 to 3 months) to anterior (18 to 24 months).",
+    "Craniosynostosis is early suture fusion that stops growth perpendicular to that suture: sagittal gives scaphocephaly, bilateral coronal gives brachycephaly, unilateral coronal gives plagiocephaly, metopic gives trigonocephaly.",
+    "Acrania with meroencephaly results from failure of the cranial neuropore to close in week 4 and is not compatible with life."
+   ],
+   "notes": [
+    {
+     "heading": "Cell sources",
+     "text": "- Paraxial mesoderm: somitomeres in the head, somites from the occipital region down. Each somite gives a ventromedial sclerotome and a dorsolateral dermomyotome\n- By the end of week 4 sclerotome becomes mesenchyme, which makes fibroblasts, chondroblasts and osteoblasts\n- Neural crest in the head also becomes mesenchyme and builds most facial and anterior skull bone; Hox genes guide its migration\n- Lateral plate mesoderm contributes a smaller part\n\nRule of thumb: neural crest builds the face; paraxial mesoderm builds most of the vault and posterior base."
+    },
+    {
+     "heading": "Two ways to make bone",
+     "text": "Intramembranous (no cartilage stage): flat bones of the vault such as frontal and parietal, plus most of the facial bones.\n- Mesenchyme condenses into osteoblasts\n- Primary ossification centers secrete osteoid that mineralizes\n- Spicules radiate out from the centers\n- Spicules fuse into outer and inner tables of compact bone with spongy diploe between, carved by osteoclasts\n\nEndochondral (cartilage model first): skull base and limb bones. Hyaline cartilage templates are replaced by bone."
+    },
+    {
+     "heading": "Neurocranium",
+     "text": "Membranous neurocranium (calvaria): flat bones joined by sutures and fontanelles. At birth the soft bones overlap and mold; the occipital lengthens and parietals may override, then the head rounds out within days. Brain growth is fastest in the first 2 years.\n\nFontanelle closure:\n- Posterior and anterolateral: about 2 to 3 months\n- Posterolateral: about 12 months\n- Anterior: 18 to 24 months (last)\n- Metopic suture: fuses around 8 years\n\nBulging anterior fontanelle = raised ICP (meningitis, hydrocephalus, bleed). Sunken = dehydration or malnutrition.\n\nChondrocranium (base): separate cartilages fuse and ossify into occipital, sphenoid, ethmoid and the petrous/mastoid temporal bones. Prechordal part is neural crest; chordal part is occipital somite mesoderm."
+    },
+    {
+     "heading": "Viscerocranium",
+     "text": "Mostly first arch neural crest.\n\nMembranous: maxillary prominence gives maxilla, zygomatic and squamous temporal; mandibular prominence gives the mandible, which forms in membrane beside Meckel's cartilage (with some endochondral growth at the condyle).\n\nCartilaginous:\n- Arch 1 dorsal end: malleus and incus\n- Arch 2 dorsal end: stapes and styloid process\n- Arch 3: greater horn of hyoid (and per the slides, contributes to the upper thyroid cartilage horn)"
+    },
+    {
+     "heading": "Clinical correlations",
+     "text": "Acrania and meroencephaly: failed closure of the cranial end of the neural tube in week 4; vault absent and brain partly missing, often with rachischisis. Fatal, about 1 in 10,000 births.\n\nCraniosynostosis: growth stops across the fused suture and continues parallel to it.\n- Scaphocephaly: sagittal, about half of cases, long narrow head\n- Brachycephaly: bilateral coronal, about 30%, short broad tall head\n- Plagiocephaly (synostotic): one coronal suture, asymmetric flattened side\n- Trigonocephaly: metopic, triangular forehead with a midline ridge\n- Genes: MSX2, ALX4, FGFR1, FGFR2, TWIST. Risks: maternal valproate, smoking, thyroid disease\n\nPositional plagiocephaly is from lying in one position, not fusion, and is the most common infant head deformity; managed by repositioning."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Three mesenchyme sources for the skull",
+     "back": "Neural crest, paraxial mesoderm and lateral plate mesoderm."
+    },
+    {
+     "front": "What sclerotome mesenchyme differentiates into",
+     "back": "Fibroblasts, chondroblasts and osteoblasts."
+    },
+    {
+     "front": "Cell that directly secretes bone matrix",
+     "back": "Osteoblast."
+    },
+    {
+     "front": "Intramembranous ossification definition",
+     "back": "Bone forms directly from mesenchyme with no cartilage stage."
+    },
+    {
+     "front": "Endochondral ossification builds which part of the skull?",
+     "back": "The skull base (chondrocranium)."
+    },
+    {
+     "front": "Layers of a mature calvarial bone",
+     "back": "Outer and inner compact tables with spongy diploe between."
+    },
+    {
+     "front": "Parachordal cartilage forms",
+     "back": "Base of the occipital bone around the foramen magnum."
+    },
+    {
+     "front": "Hypophyseal cartilage forms",
+     "back": "Body of the sphenoid."
+    },
+    {
+     "front": "Trabeculae cranii form",
+     "back": "Body of the ethmoid (ala orbitalis gives the lesser sphenoid wing)."
+    },
+    {
+     "front": "Otic capsule forms",
+     "back": "Petrous and mastoid parts of the temporal bone."
+    },
+    {
+     "front": "Prechordal vs chordal chondrocranium origin",
+     "back": "Prechordal (in front of notochord): neural crest. Chordal (behind): occipital somite mesoderm."
+    },
+    {
+     "front": "Bones from the maxillary prominence",
+     "back": "Maxilla, zygomatic and squamous temporal."
+    },
+    {
+     "front": "Bones from Meckel's cartilage",
+     "back": "Malleus and incus (mandible forms in membrane beside it)."
+    },
+    {
+     "front": "Last major fontanelle to close and when",
+     "back": "Anterior fontanelle, 18 to 24 months."
+    },
+    {
+     "front": "Fontanelles closing at 2 to 3 months",
+     "back": "Posterior and anterolateral (sphenoidal)."
+    },
+    {
+     "front": "Bulging vs sunken anterior fontanelle",
+     "back": "Bulging: raised intracranial pressure. Sunken: dehydration or malnutrition."
+    },
+    {
+     "front": "Scaphocephaly",
+     "back": "Early sagittal fusion; long narrow skull; most common type."
+    },
+    {
+     "front": "Brachycephaly",
+     "back": "Early bilateral coronal fusion; short broad tower-like skull."
+    },
+    {
+     "front": "Trigonocephaly",
+     "back": "Early metopic fusion; triangular forehead with midline ridge."
+    },
+    {
+     "front": "Genes linked to craniosynostosis",
+     "back": "FGFR1, FGFR2, MSX2, ALX4, TWIST."
+    },
+    {
+     "front": "Cause of acrania with meroencephaly",
+     "back": "Failure of the cranial neuropore to close in week 4."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 3-month-old boy has a long, narrow head with a palpable ridge in the midline of the vault. Imaging shows one suture fused while the coronal and lambdoid sutures are open. Which suture fused early?",
+     "options": [
+      "Metopic",
+      "Sagittal",
+      "Bilateral coronal",
+      "Unilateral coronal",
+      "Lambdoid"
+     ],
+     "answer": 1,
+     "explanation": "Early sagittal fusion blocks side-to-side growth so the head elongates front to back (scaphocephaly). Bilateral coronal fusion makes a short, broad head."
+    },
+    {
+     "q": "An infant has a short, broad, tall skull. Molecular testing finds an FGFR2 mutation. Which pattern of suture fusion best explains the shape?",
+     "options": [
+      "Sagittal",
+      "Metopic",
+      "No fusion, positional flattening",
+      "Unilateral lambdoid",
+      "Bilateral coronal"
+     ],
+     "answer": 4,
+     "explanation": "Bilateral coronal fusion stops front-to-back growth, giving brachycephaly; FGFR2 is a classic syndromic gene. Sagittal fusion gives the opposite long narrow shape."
+    },
+    {
+     "q": "A 10-month-old has a triangular forehead with a midline ridge and close-set eyes. Which suture closed prematurely?",
+     "options": [
+      "Coronal",
+      "Sagittal",
+      "Metopic",
+      "Squamosal",
+      "Lambdoid"
+     ],
+     "answer": 2,
+     "explanation": "Early fusion of the metopic (frontal) suture produces trigonocephaly. Unilateral coronal fusion would cause an asymmetric, twisted forehead."
+    },
+    {
+     "q": "A 4-month-old who always sleeps on the same side has a flat area on the back of the head. All sutures are open on imaging. What is the best next step?",
+     "options": [
+      "Repositioning during sleep",
+      "Genetic testing for TWIST",
+      "Urgent surgical release of the lambdoid suture",
+      "MRI for hydrocephalus",
+      "Cranial vault reconstruction"
+     ],
+     "answer": 0,
+     "explanation": "Positional plagiocephaly comes from external pressure, not suture fusion, and usually resolves with repositioning. Surgery is reserved for true synostosis."
+    },
+    {
+     "q": "A febrile 6-month-old is irritable and vomiting. The soft spot at the front of the head is tense and bulging. Which is the most appropriate interpretation?",
+     "options": [
+      "Normal finding at this age",
+      "Dehydration",
+      "Early fontanelle closure",
+      "Raised intracranial pressure",
+      "Craniosynostosis"
+     ],
+     "answer": 3,
+     "explanation": "A bulging anterior fontanelle signals raised intracranial pressure, as with meningitis, and needs urgent workup. A sunken fontanelle would point to dehydration."
+    },
+    {
+     "q": "Prenatal ultrasound at 16 weeks shows no cranial vault and grossly abnormal exposed brain tissue. Failure of which event caused this?",
+     "options": [
+      "Fusion of the palatal shelves",
+      "Closure of the cranial neuropore",
+      "Migration of neural crest into arch 1",
+      "Fusion of the metopic suture",
+      "Ossification of the chondrocranium"
+     ],
+     "answer": 1,
+     "explanation": "Acrania with meroencephaly results from the cranial end of the neural tube failing to close in week 4. Neural crest migration defects affect the face, not the vault."
+    },
+    {
+     "q": "In a genetic mouse model, the hypophyseal cartilage fails to form. Which adult bone is most affected?",
+     "options": [
+      "Parietal",
+      "Basilar occipital",
+      "Petrous temporal",
+      "Body of the ethmoid",
+      "Body of the sphenoid"
+     ],
+     "answer": 4,
+     "explanation": "The hypophyseal cartilage, around the pituitary, forms the sphenoid body. The parachordal cartilage forms the occipital base instead."
+    },
+    {
+     "q": "Which pairing of bone and ossification type is correct?",
+     "options": [
+      "Parietal - endochondral",
+      "Frontal - endochondral",
+      "Sphenoid body - endochondral",
+      "Maxilla - endochondral",
+      "Zygomatic - endochondral"
+     ],
+     "answer": 2,
+     "explanation": "The sphenoid body is part of the chondrocranium and forms on a cartilage model. Parietal, frontal, maxilla and zygomatic are membrane bones."
+    },
+    {
+     "q": "A child has hypoplasia of the maxilla, zygomatic bones and mandible with normal calvarial bones. Abnormal behavior of which cell population best explains this pattern?",
+     "options": [
+      "Neural crest cells of the first arch",
+      "Occipital somite sclerotome",
+      "Lateral plate mesoderm of the limb bud",
+      "Notochord",
+      "Surface ectoderm of the otic placode"
+     ],
+     "answer": 0,
+     "explanation": "The facial skeleton comes mainly from first arch neural crest mesenchyme. Occipital somites build the posterior skull base, not the face."
+    },
+    {
+     "q": "During a teaching session, a student is asked which part of the skull is formed from paraxial mesoderm behind the tip of the notochord. Which is correct?",
+     "options": [
+      "Prechordal chondrocranium",
+      "Maxilla",
+      "Nasal capsule",
+      "Chordal chondrocranium including the occipital base",
+      "Malleus"
+     ],
+     "answer": 3,
+     "explanation": "The chordal chondrocranium, behind the notochord tip, comes from occipital somites and forms the occipital base. The prechordal part in front is neural crest derived."
+    }
+   ]
+  },
+  {
+   "id": "emb-pharyngeal-arches",
+   "block": "Embryology",
+   "title": "Pharyngeal apparatus, tongue, thyroid and salivary glands",
+   "source": "Pharyngeal apparatus, tongue, thyroid and salivary glands",
+   "points": [
+    "The pharyngeal apparatus appears in week 4 as six arches (four visible externally) with clefts outside (ectoderm), pouches inside (endoderm) and membranes between them; each arch has its own cartilage, muscle, nerve and artery.",
+    "Arch 1 (V3): Meckel's cartilage gives malleus, incus and the sphenomandibular ligament; muscles of mastication, mylohyoid, anterior digastric, tensor tympani, tensor veli palatini; artery becomes the maxillary artery.",
+    "Arch 2 (VII): Reichert's cartilage gives stapes, styloid, stylohyoid ligament, lesser horn and upper hyoid body; muscles of facial expression, stapedius, stylohyoid, posterior digastric.",
+    "Arch 3 (IX) gives the greater horn and lower hyoid body and only stylopharyngeus; arch 4 (superior laryngeal of X) gives cricothyroid, pharyngeal constrictors and levator veli palatini; arch 6 (recurrent laryngeal of X) gives intrinsic laryngeal muscles; 4 and 6 cartilages form the laryngeal cartilages.",
+    "Pouches: 1 forms the middle ear, mastoid antrum and auditory tube; 2 the palatine tonsil; 3 the inferior parathyroids and thymus; 4 the superior parathyroids and ultimopharyngeal body (C cells).",
+    "Only the first cleft persists (external acoustic meatus) and only the first membrane persists (tympanic membrane); clefts 2 to 4 sink into the cervical sinus, whose remnants cause lateral cervical cysts, sinuses and fistulas along the anterior SCM border.",
+    "Third pouch parathyroids end up inferior because the descending thymus drags them down; that is also why ectopic inferior parathyroids are found low in the neck or chest.",
+    "Treacher Collins and Pierre Robin are first arch syndromes; DiGeorge (22q11.2) is failed third and fourth pouch development from neural crest disturbance, giving no thymus or parathyroids, hypocalcemia, T-cell deficiency and outflow tract defects.",
+    "Anterior two thirds of the tongue come from arch 1 lateral lingual swellings (sensation V3, taste VII chorda tympani); posterior third from arch 3 hypopharyngeal eminence (IX); muscles come from occipital myotomes (XII).",
+    "The thyroid starts at the foramen cecum and descends in front of the hyoid via the thyroglossal duct; a remnant causes a midline cyst that rises with tongue protrusion, and lingual thyroid is the most common ectopic site."
+   ],
+   "notes": [
+    {
+     "heading": "Structure of the pharyngeal apparatus",
+     "text": "- Arches: mesoderm (paraxial and lateral plate) plus neural crest from the hindbrain, covered by ectoderm outside and endoderm inside\n- Clefts (grooves): ectoderm between arches on the outside\n- Pouches: endoderm outpocketings between arches on the inside\n- Membranes: where cleft and pouch meet\n- Numbered craniocaudally; arch 5 is rudimentary\n- Each arch keeps its nerve, so the nerve tells you the arch origin of a muscle\n\nNeural crest also builds the conotruncal cushions of the heart, so craniofacial defects often come with outflow tract defects."
+    },
+    {
+     "heading": "Arch derivatives",
+     "text": "Arch 1 (mandibular, CN V3)\n- Meckel's cartilage: malleus, incus, sphenomandibular ligament, lingula; mandible forms in membrane beside it\n- Muscles: temporalis, masseter, pterygoids, mylohyoid, anterior digastric, tensor tympani, tensor veli palatini\n- Artery: maxillary\n\nArch 2 (hyoid, CN VII)\n- Reichert's cartilage: stapes, styloid, stylohyoid ligament, lesser horn and upper body of hyoid\n- Muscles: facial expression (incl. buccinator, platysma), stapedius, stylohyoid, posterior digastric\n\nArch 3 (CN IX): greater horn and lower body of hyoid; stylopharyngeus only\n\nArch 4 (superior laryngeal of X): cricothyroid, pharyngeal constrictors, levator veli palatini\n\nArch 6 (recurrent laryngeal of X): intrinsic laryngeal muscles\n\nArches 4 and 6 cartilages: thyroid, cricoid, arytenoid, corniculate, cuneiform"
+    },
+    {
+     "heading": "Pouches, clefts and membranes",
+     "text": "- Pouch 1: tubotympanic recess becomes the middle ear cavity, mastoid antrum and auditory tube; contributes to the eardrum\n- Pouch 2: tonsillar crypts and palatine tonsil (lymphoid tissue by about week 20); tonsillar fossa remains\n- Pouch 3: dorsal part = inferior parathyroid; ventral part = thymus. Thymus migrates to behind the sternum, pulling the parathyroid down\n- Pouch 4: dorsal part = superior parathyroid; ventral part = ultimopharyngeal body, which joins the thyroid as calcitonin-producing C cells (neural crest origin)\n- Cleft 1: external acoustic meatus. Clefts 2 to 4: overgrown by arch 2 into the cervical sinus, which normally disappears\n- Membrane 1: tympanic membrane\n\nClinical: lateral cervical (branchial) cyst = cervical sinus remnant, usually second cleft, below the angle of the jaw along the anterior SCM, painless and seen in older children or young adults. External sinus opens low on the anterior SCM border; internal sinus opens into the tonsillar sinus; a fistula runs from tonsillar sinus to neck skin (second pouch plus second groove).\n\nAccessory thymus can sit near an inferior parathyroid; ectopic inferior parathyroids can lie at the carotid bifurcation or in the thorax. Superior glands are more constant."
+    },
+    {
+     "heading": "Arch and pouch syndromes",
+     "text": "Treacher Collins (mandibulofacial dysostosis): autosomal dominant, poor neural crest migration into arch 1; small maxilla, mandible and zygomatic arches, down-slanting eyes, lower lid defects, malformed ears.\n\nPierre Robin sequence: small mandible first, which pushes the tongue back (glossoptosis, airway trouble), which blocks palatal shelf closure (cleft palate).\n\nDiGeorge (22q11.2 deletion): disturbed neural crest migration; absent thymus and parathyroids, hypocalcemia (seizures), T-cell immune deficiency (infections), cleft palate, low-set notched ears, small jaw, aortic arch and outflow defects such as truncus arteriosus. Chest film lacks a thymic shadow."
+    },
+    {
+     "heading": "Tongue, thyroid and salivary glands",
+     "text": "Tongue: end of week 4. Median tuberculum impar and two lateral lingual swellings from arch 1; lateral swellings overgrow and form the anterior two thirds (midline groove and septum mark the fusion). Copula from arch 2 is overgrown by the hypopharyngeal eminence (arches 3 and 4), which forms the posterior third; terminal sulcus marks the junction. Arch 4 also forms the epiglottis region. Muscles: occipital myotomes, CN XII (palatoglossus is X).\n\nSensory: anterior two thirds general = lingual V3; taste = chorda tympani VII (except vallate papillae = IX); posterior third = IX; far back = superior laryngeal X.\n\nAnkyloglossia: short frenulum reaching the tip. Bifid tongue: incomplete fusion of lateral lingual swellings.\n\nThyroid: first endocrine gland (early week 4), endodermal thickening between tuberculum impar and copula at the future foramen cecum. Descends in front of hyoid and larynx, reaches the front of the trachea by week 7, functions by end of month 3. Thyroglossal duct normally vanishes. Cysts are midline near the hyoid and rise with swallowing or tongue protrusion; infected cysts can open as a midline sinus. Lingual thyroid is the commonest ectopic site; rule it out before removing a neck mass so the only thyroid tissue is not taken.\n\nSalivary glands: epithelial buds into mesenchyme, connective tissue from neural crest. Parotid (week 6) from oral ectoderm; submandibular (week 6) from endoderm in the floor of the stomodeum; sublingual (week 8) from multiple endodermal buds with 10 to 12 ducts."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Nerve of arch 1",
+     "back": "Mandibular division of the trigeminal nerve (V3)."
+    },
+    {
+     "front": "Skeletal derivatives of Meckel's cartilage",
+     "back": "Malleus, incus, sphenomandibular ligament, lingula of mandible."
+    },
+    {
+     "front": "Muscles of arch 1",
+     "back": "Muscles of mastication, mylohyoid, anterior digastric, tensor tympani, tensor veli palatini."
+    },
+    {
+     "front": "Artery derived from arch 1",
+     "back": "Maxillary artery (part of it)."
+    },
+    {
+     "front": "Derivatives of Reichert's cartilage",
+     "back": "Stapes, styloid process, stylohyoid ligament, lesser horn and upper body of hyoid."
+    },
+    {
+     "front": "Muscles of arch 2",
+     "back": "Facial expression muscles, stapedius, stylohyoid, posterior digastric (CN VII)."
+    },
+    {
+     "front": "Only muscle from arch 3",
+     "back": "Stylopharyngeus (CN IX)."
+    },
+    {
+     "front": "Arch 4 muscles and nerve",
+     "back": "Cricothyroid, pharyngeal constrictors, levator veli palatini; superior laryngeal nerve of X."
+    },
+    {
+     "front": "Arch 6 muscles and nerve",
+     "back": "Intrinsic laryngeal muscles; recurrent laryngeal nerve of X."
+    },
+    {
+     "front": "Pouch 1 derivatives",
+     "back": "Middle ear cavity, mastoid antrum, auditory tube."
+    },
+    {
+     "front": "Pouch 2 derivative",
+     "back": "Palatine tonsil (and tonsillar fossa)."
+    },
+    {
+     "front": "Pouch 3 derivatives",
+     "back": "Inferior parathyroid glands (dorsal) and thymus (ventral)."
+    },
+    {
+     "front": "Pouch 4 derivatives",
+     "back": "Superior parathyroid glands and ultimopharyngeal body (C cells)."
+    },
+    {
+     "front": "Why third pouch parathyroids become inferior",
+     "back": "The thymus drags them down as it descends into the chest."
+    },
+    {
+     "front": "Only cleft and membrane that persist",
+     "back": "Cleft 1 = external acoustic meatus; membrane 1 = tympanic membrane."
+    },
+    {
+     "front": "Usual location of a branchial cyst",
+     "back": "Lateral neck along the anterior border of SCM, just below the angle of the mandible."
+    },
+    {
+     "front": "Course of a branchial fistula",
+     "back": "Tonsillar sinus to the skin of the lateral neck (persistent second pouch and second groove)."
+    },
+    {
+     "front": "Pierre Robin sequence order",
+     "back": "Micrognathia, then glossoptosis, then cleft palate."
+    },
+    {
+     "front": "DiGeorge syndrome key features",
+     "back": "No thymus or parathyroids, hypocalcemia, T-cell deficiency, outflow tract defects; 22q11.2 deletion."
+    },
+    {
+     "front": "Origin of the anterior two thirds of the tongue",
+     "back": "Lateral lingual swellings of arch 1."
+    },
+    {
+     "front": "Origin of the posterior third of the tongue",
+     "back": "Hypopharyngeal eminence (arch 3, part of arch 4)."
+    },
+    {
+     "front": "Origin and nerve of the tongue muscles",
+     "back": "Occipital myotomes; hypoglossal nerve (palatoglossus is vagus)."
+    },
+    {
+     "front": "Taste to the anterior two thirds of the tongue",
+     "back": "Chorda tympani of CN VII (vallate papillae by IX)."
+    },
+    {
+     "front": "Thyroglossal duct cyst exam sign",
+     "back": "Midline neck mass that moves up when the tongue is protruded or on swallowing."
+    },
+    {
+     "front": "Germ layer origin of the parotid vs submandibular gland",
+     "back": "Parotid from oral ectoderm; submandibular from endoderm of the stomodeum floor."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 7-year-old girl has a painless, smooth swelling just below the angle of the mandible along the front edge of the sternocleidomastoid. It does not move with tongue protrusion. Remnants of which structure most likely caused it?",
+     "options": [
+      "Thyroglossal duct",
+      "Cervical sinus",
+      "First pharyngeal pouch",
+      "Tuberculum impar",
+      "Ultimopharyngeal body"
+     ],
+     "answer": 1,
+     "explanation": "A lateral cervical cyst comes from persisting cervical sinus, usually the second cleft, along the anterior SCM border. A thyroglossal cyst is midline and moves with the tongue."
+    },
+    {
+     "q": "A 4-year-old has a soft midline neck mass near the hyoid that rises when he sticks out his tongue. Before excision, the surgeon orders a thyroid scan. Why?",
+     "options": [
+      "To rule out a branchial fistula",
+      "To confirm a dermoid cyst",
+      "To check for thymic remnants",
+      "To measure calcitonin output",
+      "To make sure the mass is not the child's only thyroid tissue"
+     ],
+     "answer": 4,
+     "explanation": "Ectopic thyroid along the descent path can mimic a thyroglossal cyst, and removing it could leave the child without thyroid tissue. Branchial anomalies sit laterally and would not explain a midline mass."
+    },
+    {
+     "q": "A 2-week-old has seizures, recurrent infections, low-set ears and truncus arteriosus. Calcium is low and T cells are markedly reduced. Which embryonic structures failed to develop normally?",
+     "options": [
+      "First and second arches",
+      "Second and third clefts",
+      "Third and fourth pouches",
+      "First pouch and first cleft",
+      "Fourth and sixth arch cartilages"
+     ],
+     "answer": 2,
+     "explanation": "DiGeorge syndrome reflects failure of pouches 3 and 4, which form the thymus and parathyroids. First and second arch defects give facial and ear malformations without immune or calcium problems."
+    },
+    {
+     "q": "A newborn has a very small jaw, the tongue falls back and obstructs the airway, and there is a U-shaped cleft palate. What was the primary defect in this sequence?",
+     "options": [
+      "Micrognathia",
+      "Glossoptosis",
+      "Cleft palate",
+      "Absent thymus",
+      "Low-set ears"
+     ],
+     "answer": 0,
+     "explanation": "In Pierre Robin sequence the small mandible comes first, displacing the tongue backward, which then blocks palatal closure. The cleft palate is a downstream result, not the cause."
+    },
+    {
+     "q": "A neonate has small zygomatic arches and mandible, down-slanting eyes, notched lower lids and malformed external ears. Inheritance appears autosomal dominant. Which mechanism is most likely?",
+     "options": [
+      "Deletion of 22q11.2",
+      "Failure of the third pouch",
+      "Persistent cervical sinus",
+      "Insufficient neural crest migration into the first arch",
+      "Failure of the thyroid to descend"
+     ],
+     "answer": 3,
+     "explanation": "Treacher Collins syndrome results from poor neural crest migration into arch 1. 22q11.2 deletion causes DiGeorge, which centers on thymus, parathyroid and heart defects."
+    },
+    {
+     "q": "During neck surgery a parathyroid gland is found near the bifurcation of the common carotid artery, far below the thyroid. From which pouch did this gland most likely arise?",
+     "options": [
+      "First",
+      "Third",
+      "Second",
+      "Fourth",
+      "Sixth"
+     ],
+     "answer": 1,
+     "explanation": "Third pouch parathyroids migrate with the thymus, so they are the ones that end up ectopic in low positions. Fourth pouch (superior) glands are more constant in position."
+    },
+    {
+     "q": "An injury to a nerve leaves a patient unable to wrinkle the forehead or close the eye, with hyperacusis on that side. All affected muscles derive from which arch?",
+     "options": [
+      "First",
+      "Sixth",
+      "Third",
+      "Fourth",
+      "Second"
+     ],
+     "answer": 4,
+     "explanation": "Facial expression muscles and stapedius come from arch 2 and are supplied by CN VII. First arch muscles are for chewing and are supplied by V3."
+    },
+    {
+     "q": "A child has repeated ear infections following colds. The tube that lets nasopharyngeal infection reach the middle ear forms from which embryonic structure?",
+     "options": [
+      "First pharyngeal cleft",
+      "Second pharyngeal pouch",
+      "First pharyngeal pouch",
+      "First pharyngeal membrane",
+      "Second pharyngeal arch"
+     ],
+     "answer": 2,
+     "explanation": "The tubotympanic recess of pouch 1 becomes the middle ear cavity and auditory tube. The first cleft forms the external acoustic meatus, outside the eardrum."
+    },
+    {
+     "q": "A patient has a voice that cannot reach high pitches after injury to the nerve of the fourth arch. Which muscle is paralyzed?",
+     "options": [
+      "Cricothyroid",
+      "Posterior cricoarytenoid",
+      "Stylopharyngeus",
+      "Thyroarytenoid",
+      "Tensor veli palatini"
+     ],
+     "answer": 0,
+     "explanation": "Cricothyroid is the arch 4 muscle supplied by the superior laryngeal (external) branch of X and tenses the vocal folds. The other intrinsic laryngeal muscles are arch 6 (recurrent laryngeal)."
+    },
+    {
+     "q": "A toddler's lingual frenulum attaches right at the tongue tip and limits protrusion, affecting speech and feeding. What is the diagnosis?",
+     "options": [
+      "Bifid tongue",
+      "Macroglossia",
+      "Lingual thyroid",
+      "Ankyloglossia",
+      "Thyroglossal sinus"
+     ],
+     "answer": 3,
+     "explanation": "A short frenulum reaching the tip is ankyloglossia (tongue tie). A bifid tongue is a deep midline cleft from incomplete fusion of the lateral lingual swellings."
+    },
+    {
+     "q": "A lesion abolishes general sensation on the posterior third of the tongue and the gag afferent, but taste and touch on the front of the tongue are normal. The affected mucosa developed from which structure?",
+     "options": [
+      "Lateral lingual swellings",
+      "Hypopharyngeal eminence of arch 3",
+      "Tuberculum impar",
+      "Copula of arch 2",
+      "Occipital myotomes"
+     ],
+     "answer": 1,
+     "explanation": "The posterior third of the tongue comes from the arch 3 hypopharyngeal eminence and is supplied by CN IX. The lateral lingual swellings form the anterior two thirds, supplied by V3."
+    },
+    {
+     "q": "The parafollicular cells that secrete calcitonin reach the thyroid by way of which structure?",
+     "options": [
+      "Thyroglossal duct",
+      "Second pouch tonsillar bud",
+      "Third pouch ventral wing",
+      "Foramen cecum",
+      "Ultimopharyngeal body of the fourth pouch"
+     ],
+     "answer": 4,
+     "explanation": "The ultimopharyngeal body from pouch 4 fuses with the thyroid and spreads C cells, which come from neural crest. The thyroglossal duct carries follicular tissue, not C cells."
+    }
+   ]
+  },
+  {
    "id": "ue-01-overview",
    "block": "Upper limb",
    "title": "Upper limb conceptual overview",
@@ -12219,6 +12755,1951 @@
      ],
      "answer": 2,
      "explanation": "The cardinal (transverse cervical) ligament runs to the side wall and carries the uterine vessels. Uterosacral ligaments run back to the sacrum and carry nerves from the hypogastric plexus."
+    }
+   ]
+  },
+  {
+   "id": "hn-neck-fascia-posterior-triangle",
+   "block": "Head and neck",
+   "title": "Neck fascia and posterior triangle",
+   "source": "Neck fascia and posterior triangle",
+   "points": [
+    "The deep cervical fascia has three sheaths (investing, pretracheal, prevertebral), and these planes decide where a neck infection can travel, including down into the mediastinum.",
+    "The platysma sits in the superficial fascia, is supplied by the cervical branch of the facial nerve, and must be sutured separately from skin to avoid a widened scar.",
+    "The investing layer wraps SCM and trapezius, splits around the parotid and submandibular glands, and forms the stylomandibular ligament and the suprasternal space.",
+    "The carotid sheath holds the common and internal carotid arteries, internal jugular vein and vagus nerve; the sympathetic trunk lies just outside it on the prevertebral fascia.",
+    "The retropharyngeal (danger) space runs from the skull base through the superior into the posterior mediastinum, so a retropharyngeal abscess can spread into the chest.",
+    "Retropharyngeal abscess is the most common deep neck infection and peaks in children under 4, when retropharyngeal lymph nodes are still present.",
+    "SCM is supplied by the accessory nerve for movement and C2-C3 for proprioception; one side tilts the head to the same side and turns the face to the opposite side.",
+    "The posterior triangle has an investing-layer roof and a prevertebral-fascia floor over splenius, levator scapulae and scalenus medius; the accessory nerve runs superficially in its roof.",
+    "The four cutaneous cervical plexus branches (lesser occipital, great auricular, transverse cervical, supraclavicular) emerge at Erb's point on the posterior border of SCM.",
+    "The phrenic nerve (C3-C5, mainly C4) runs down on scalenus anterior, which is why a cervical plexus block is avoided in patients with respiratory disease."
+   ],
+   "notes": [
+    {
+     "heading": "Superficial fascia and platysma",
+     "text": "The superficial cervical fascia is a fatty layer between skin and the investing layer. It carries cutaneous nerves, superficial vessels and nodes, and the platysma.\n\n- Platysma: thin muscle sheet from the fascia over pectoralis major and deltoid up to the mandible, covering the external and anterior jugular veins.\n- Nerve: cervical branch of CN VII. Action: pulls the corner of the mouth down and tenses neck skin.\n- Clinical: protect the cervical branch in neck surgery; close skin and platysma in separate layers or the muscle pulls the wound apart and scars badly.\n- Anterior jugular veins start under the chin, enter the suprasternal space where the jugular arch joins them, then pass deep to SCM to drain into the external jugular vein."
+    },
+    {
+     "heading": "Deep cervical fascia and carotid sheath",
+     "text": "- Investing layer: encloses SCM and trapezius. Attaches to ligamentum nuchae, hyoid, mandible, mastoid, superior nuchal line and external occipital protuberance above, and scapular spine, acromion, clavicle and manubrium below. Splits around the parotid and submandibular glands. Thickened between styloid and mandibular angle as the stylomandibular ligament. Two layers at the jugular notch form the suprasternal space (anterior jugular veins, jugular arch, sternal head of SCM).\n- Pretracheal layer: a muscular part around the infrahyoid strap muscles and a visceral part around thyroid, trachea and esophagus. Attaches to tracheal rings 2-4 behind the thyroid isthmus, fuses with the front of the carotid sheath, and continues as the buccopharyngeal fascia.\n- Prevertebral layer: a tube around the vertebral column and its muscles from the skull base to about T4. Covers the cervical plexus and brachial plexus trunks; its extension around the subclavian artery and brachial plexus is the axillary sheath. Pierced by the four cutaneous cervical plexus nerves.\n- Alar fascia: thin loose layer from the skull to about C7 that subdivides the retropharyngeal space.\n- Carotid sheath: common and internal carotid arteries, IJV, vagus, carotid sinus nerve, sympathetic fibers and some deep cervical nodes. Runs from the carotid canal and jugular foramen to the aortic arch. The sympathetic trunk lies behind it, outside the sheath."
+    },
+    {
+     "heading": "Fascial spaces and spread of infection",
+     "text": "- Retropharyngeal (danger) space: between the buccopharyngeal fascia in front and the prevertebral fascia behind, bounded by the carotid sheaths laterally. Extends from the skull base to the diaphragm via the superior and posterior mediastinum. Normally lets the pharynx and esophagus glide during swallowing.\n- Retropharyngeal abscess: bulge in the pharyngeal wall, fever, painful swallowing, stiff neck, noisy breathing. Mostly in children under 4 from suppurating retropharyngeal nodes after tonsil, throat, sinus or adenoid infection. In adults usually trauma (fish bone) or dental infection.\n- Prevertebral space: behind the prevertebral fascia, in front of the vertebral bodies. Contains prevertebral muscles, cervical and brachial plexuses, phrenic nerve and vertebral vessels.\n- Tuberculous cervical vertebral abscess can lift the prevertebral fascia down to the superior mediastinum, bulge behind SCM, or break into the retropharyngeal space and narrow the airway."
+    },
+    {
+     "heading": "Sternocleidomastoid and torticollis",
+     "text": "SCM divides each side of the neck into anterior and posterior triangles.\n\n- Origins: sternal head from the manubrium, clavicular head from the medial third of the clavicle. The lesser supraclavicular fossa between the heads overlies the lower IJV, a site for central line access.\n- Insertion: lateral mastoid process and lateral half of the superior nuchal line.\n- Nerves: accessory nerve (motor, enters about 3 cm below the mastoid tip); C2-C3 (proprioception).\n- Relations: great auricular nerve, transverse cervical nerve and EJV cross it superficially; cervical plexus lies deep to its upper half and carotid sheath deep to its lower part.\n- Action: one side tilts the head to the same shoulder and turns the face to the other side; both flex the head forward and help lift the thorax in forced inspiration.\n- Torticollis: head tilted to one side with the chin to the other, from spasm or contracture of SCM and trapezius. Congenital muscular type (fibrosis in SCM around birth) is most common; also spasmodic, rheumatic and reflex (inflamed nodes irritating CN XI)."
+    },
+    {
+     "heading": "Posterior triangle and cervical plexus",
+     "text": "- Borders: posterior border of SCM, anterior border of trapezius, middle third of clavicle; apex at the superior nuchal line. Roof is the investing layer; floor is prevertebral fascia over splenius, levator scapulae and scalenus medius.\n- Inferior belly of omohyoid splits it into an upper occipital triangle and a lower omoclavicular (subclavian) triangle.\n- EJV: formed by the posterior auricular vein and posterior division of the retromandibular vein; crosses SCM, pierces the roof low and ends in the subclavian vein.\n- Contents: accessory nerve (emerges just above the middle of SCM's posterior border, runs in the roof, goes under trapezius about 5 cm above the clavicle), cutaneous cervical plexus branches, brachial plexus trunks, C2-C3 branches to trapezius and levator scapulae, subclavian artery (deep to scalenus anterior) and vein (in front of it), transverse cervical and suprascapular arteries, occipital artery at the apex, lymph nodes, inferior belly of omohyoid.\n- Clinical: supraclavicular nodes are the commonest cause of swelling; a left one (Virchow's node) can signal upper abdominal cancer. Guard CN XI during node biopsy.\n- Cervical plexus: loops of C1-C4 anterior rami on scalenus medius, deep to SCM and prevertebral fascia. Cutaneous: lesser occipital (C2), great auricular (C2-C3), transverse cervical (C2-C3), supraclavicular (C3-C4). Ansa cervicalis: superior root C1 riding with CN XII, inferior root C2-C3 looping around the IJV. Phrenic nerve C3-C5 on scalenus anterior.\n- Cervical plexus block at Erb's point (posterior SCM border, junction of upper and middle thirds); avoided in respiratory disease because the phrenic nerve may be blocked too."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Nerve supply of platysma",
+     "back": "Cervical branch of the facial nerve (CN VII)"
+    },
+    {
+     "front": "Why suture skin and platysma separately in a neck wound?",
+     "back": "Otherwise the contracting platysma pulls the skin edges apart and leaves an ugly scar"
+    },
+    {
+     "front": "Three sheaths of the deep cervical fascia",
+     "back": "Investing, pretracheal, prevertebral"
+    },
+    {
+     "front": "Which fascial layer splits to enclose SCM and trapezius?",
+     "back": "Investing layer of deep cervical fascia"
+    },
+    {
+     "front": "Stylomandibular ligament is a thickening of which layer?",
+     "back": "Investing layer, between the styloid process and the angle of the mandible"
+    },
+    {
+     "front": "Contents of the suprasternal space",
+     "back": "Lower anterior jugular veins, the jugular arch, and the sternal head of SCM"
+    },
+    {
+     "front": "Pretracheal fascia attaches to which tracheal rings behind the thyroid isthmus?",
+     "back": "Rings 2, 3 and 4"
+    },
+    {
+     "front": "The axillary sheath is an extension of which fascia?",
+     "back": "Prevertebral fascia"
+    },
+    {
+     "front": "Contents of the carotid sheath",
+     "back": "Common and internal carotid arteries, IJV, vagus nerve, carotid sinus nerve, sympathetic fibers, some deep cervical nodes"
+    },
+    {
+     "front": "Where is the cervical sympathetic trunk relative to the carotid sheath?",
+     "back": "Outside it, between the sheath and the prevertebral fascia"
+    },
+    {
+     "front": "Boundaries of the retropharyngeal (danger) space",
+     "back": "Buccopharyngeal fascia in front, prevertebral fascia behind, carotid sheaths laterally"
+    },
+    {
+     "front": "Inferior extent of the retropharyngeal space",
+     "back": "Through the superior mediastinum into the posterior mediastinum, down to the diaphragm"
+    },
+    {
+     "front": "Why is retropharyngeal abscess most common under age 4?",
+     "back": "Retropharyngeal lymph nodes are present then and can suppurate; they regress later"
+    },
+    {
+     "front": "Contents of the prevertebral space",
+     "back": "Prevertebral and paraspinal muscles, cervical and brachial plexuses, phrenic nerve, vertebral artery and vein"
+    },
+    {
+     "front": "Motor nerve to SCM and trapezius",
+     "back": "Spinal accessory nerve (CN XI); C2-C3 carry proprioception"
+    },
+    {
+     "front": "Action of one SCM",
+     "back": "Tilts the head to the same shoulder and turns the face to the opposite side"
+    },
+    {
+     "front": "Lesser supraclavicular fossa overlies what?",
+     "back": "The lower end of the internal jugular vein (central line site)"
+    },
+    {
+     "front": "Most common type of torticollis",
+     "back": "Congenital muscular torticollis, from fibrous tissue in SCM around birth"
+    },
+    {
+     "front": "Roof and floor of the posterior triangle",
+     "back": "Roof: investing layer. Floor: prevertebral fascia over splenius, levator scapulae, scalenus medius"
+    },
+    {
+     "front": "Muscle that divides the posterior triangle",
+     "back": "Inferior belly of omohyoid (occipital triangle above, omoclavicular below)"
+    },
+    {
+     "front": "Tributaries joining the formation of the external jugular vein",
+     "back": "Posterior auricular vein and posterior division of the retromandibular vein; ends in the subclavian vein"
+    },
+    {
+     "front": "Course of CN XI in the posterior triangle",
+     "back": "Emerges just above the middle of SCM's posterior border, runs superficially in the roof, passes under trapezius about 5 cm above the clavicle"
+    },
+    {
+     "front": "Virchow's node",
+     "back": "Enlarged left supraclavicular node that can signal upper abdominal malignancy"
+    },
+    {
+     "front": "Roots of the four cutaneous cervical plexus branches",
+     "back": "Lesser occipital C2; great auricular C2-C3; transverse cervical C2-C3; supraclavicular C3-C4"
+    },
+    {
+     "front": "Roots of the ansa cervicalis",
+     "back": "Superior root C1 (travels with CN XII); inferior root C2-C3, looping around the IJV"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 3-year-old has had fever, drooling and painful swallowing for two days after a sore throat. He holds his neck stiffly and has noisy breathing. Exam shows a bulge in the posterior pharyngeal wall. Imaging shows the collection tracking toward the chest. Through which pathway is the infection most likely to reach the mediastinum?",
+     "options": [
+      "Suprasternal space",
+      "Retropharyngeal (danger) space",
+      "Carotid sheath",
+      "Submandibular space",
+      "Pretracheal space around the thyroid"
+     ],
+     "answer": 1,
+     "explanation": "The retropharyngeal space runs uninterrupted from the skull base into the posterior mediastinum, and young children have retropharyngeal nodes that suppurate. The carotid sheath is a vessel sleeve, not the classic route for this pharyngeal bulge."
+    },
+    {
+     "q": "A man with spinal tuberculosis develops a soft swelling behind the sternocleidomastoid and some difficulty breathing. MRI shows pus collected in front of the C3-C4 vertebral bodies but deep to the fascia covering the scalene muscles. Which space contains this collection?",
+     "options": [
+      "Prevertebral space",
+      "Suprasternal space",
+      "Retropharyngeal space",
+      "Parapharyngeal space"
+     ],
+     "answer": 0,
+     "explanation": "Pus from a vertebral body lifts the prevertebral fascia and lies in the prevertebral space, which can bulge laterally behind SCM. It only enters the retropharyngeal space if it perforates the prevertebral layer."
+    },
+    {
+     "q": "After excision of an enlarged lymph node from the posterior triangle, a patient cannot shrug the shoulder on that side and the shoulder droops. Head rotation strength is normal. Which nerve was most likely injured?",
+     "options": [
+      "Great auricular nerve",
+      "Phrenic nerve",
+      "Spinal accessory nerve",
+      "Supraclavicular nerve",
+      "Transverse cervical nerve"
+     ],
+     "answer": 2,
+     "explanation": "CN XI runs superficially in the roof of the posterior triangle, so it is easily cut during node biopsy; injury there spares SCM (already innervated higher) but weakens trapezius. The supraclavicular nerves are sensory only."
+    },
+    {
+     "q": "A surgeon closes a transverse neck laceration with a single layer of sutures through the skin only. Weeks later the scar is wide and puckered. Which structure, left unrepaired, most likely caused this?",
+     "options": [
+      "Platysma",
+      "Sternocleidomastoid",
+      "Investing layer of deep fascia",
+      "Omohyoid",
+      "Pretracheal fascia"
+     ],
+     "answer": 0,
+     "explanation": "Platysma fibers lie just under the skin and, if not sutured as their own layer, pull the wound edges apart. SCM is deeper and does not insert into the skin."
+    },
+    {
+     "q": "An anesthesiologist injects local anesthetic at the posterior border of the sternocleidomastoid, at the junction of its upper and middle thirds, for neck surgery. Shortly after, the patient, who has COPD, becomes short of breath. Which nerve was most likely also blocked?",
+     "options": [
+      "Vagus nerve",
+      "Spinal accessory nerve",
+      "Hypoglossal nerve",
+      "Phrenic nerve",
+      "Great auricular nerve"
+     ],
+     "answer": 3,
+     "explanation": "The phrenic nerve (C3-C5) arises from the same plexus and runs on scalenus anterior close to the block site; losing one hemidiaphragm is poorly tolerated with lung disease. The great auricular nerve is blocked intentionally and causes only numbness."
+    },
+    {
+     "q": "A newborn delivered by difficult breech birth develops a firm lump in the right side of the neck. By two weeks the head is tilted toward the right shoulder and the chin is turned to the left. Which muscle is most likely affected?",
+     "options": [
+      "Right sternocleidomastoid",
+      "Right trapezius",
+      "Left sternocleidomastoid",
+      "Left scalenus anterior"
+     ],
+     "answer": 0,
+     "explanation": "A shortened SCM tilts the head toward its own side and turns the chin away, so a right-sided fibrosed SCM gives right tilt with chin to the left. Trapezius does not turn the face to the opposite side."
+    },
+    {
+     "q": "A 62-year-old man with weight loss and early satiety has a hard, nontender node just above the medial end of the left clavicle. Which is the most likely explanation?",
+     "options": [
+      "Retropharyngeal abscess",
+      "Tuberculous prevertebral abscess",
+      "Reflex torticollis",
+      "Thyroid enlargement within the pretracheal fascia",
+      "Metastasis from an upper abdominal malignancy"
+     ],
+     "answer": 4,
+     "explanation": "An enlarged left supraclavicular (Virchow's) node can be the first sign of upper abdominal cancer. A thyroid mass would lie in the anterior neck, not the posterior triangle above the clavicle."
+    },
+    {
+     "q": "During a carotid endarterectomy, the surgeon opens the carotid sheath. Which structure would NOT be found inside it?",
+     "options": [
+      "Internal jugular vein",
+      "Vagus nerve",
+      "Cervical sympathetic trunk",
+      "Common carotid artery",
+      "Carotid sinus nerve"
+     ],
+     "answer": 2,
+     "explanation": "The sympathetic trunk lies behind the sheath, sandwiched between it and the prevertebral fascia. The vagus nerve, IJV and carotid arteries are all inside."
+    },
+    {
+     "q": "A central venous catheter is placed through a small triangular depression between the sternal and clavicular heads of the sternocleidomastoid. Which vessel is the target?",
+     "options": [
+      "External jugular vein",
+      "Internal jugular vein",
+      "Subclavian artery",
+      "Anterior jugular vein"
+     ],
+     "answer": 1,
+     "explanation": "The lesser supraclavicular fossa overlies the lower end of the IJV. The EJV lies superficial to SCM and drains into the subclavian vein further laterally."
+    },
+    {
+     "q": "A thyroid mass moves up and down with swallowing because the gland is wrapped in fascia attached to the larynx and trachea. Which fascial layer encloses the thyroid?",
+     "options": [
+      "Investing layer",
+      "Prevertebral layer",
+      "Alar fascia",
+      "Pretracheal layer",
+      "Carotid sheath"
+     ],
+     "answer": 3,
+     "explanation": "The visceral part of the pretracheal layer splits around the thyroid and attaches to the trachea, so the gland moves with the airway. The investing layer encloses SCM and trapezius, not the thyroid."
+    },
+    {
+     "q": "A patient has numbness over the angle of the jaw, the parotid region and the lower ear after a superficial neck operation. Which nerve was most likely cut?",
+     "options": [
+      "Lesser occipital nerve",
+      "Transverse cervical nerve",
+      "Supraclavicular nerve",
+      "Great auricular nerve"
+     ],
+     "answer": 3,
+     "explanation": "The great auricular nerve (C2-C3) climbs across SCM to supply skin over the parotid, ear and mastoid. The lesser occipital supplies scalp behind the ear, not the parotid region."
+    }
+   ]
+  },
+  {
+   "id": "hn-neck-anterior-triangle",
+   "block": "Head and neck",
+   "title": "Anterior triangle of the neck",
+   "source": "Anterior triangle of the neck",
+   "points": [
+    "The anterior triangle lies between the anterior border of SCM, the lower border of the mandible and the midline, and splits into submental, digastric, carotid and muscular triangles.",
+    "The digastric (submandibular) triangle is mostly filled by the submandibular gland and also carries CN XII, the mylohyoid nerve and vessels, and parts of the facial artery and vein.",
+    "In the carotid triangle the carotid sheath holds the carotid arteries medially, the IJV laterally and the vagus behind, with the ansa cervicalis on the front of the sheath.",
+    "Suprahyoid muscles raise the hyoid in swallowing; their nerves come from three sources: CN V3 (mylohyoid, anterior digastric), CN VII (posterior digastric, stylohyoid) and C1 via CN XII (geniohyoid).",
+    "Infrahyoid strap muscles depress the hyoid and larynx and are supplied by the ansa cervicalis, except thyrohyoid, which gets C1 fibers riding with CN XII.",
+    "The thyroid isthmus lies on tracheal rings 2-4 and the gland is wrapped in pretracheal fascia; a goiter cannot grow upward because sternothyroid attaches to the oblique line of the thyroid cartilage.",
+    "The external laryngeal nerve runs with the superior thyroid artery and the recurrent laryngeal nerve runs with the inferior thyroid artery, so both are at risk in thyroid surgery.",
+    "Unilateral recurrent laryngeal nerve injury causes hoarseness; removing all parathyroids causes hypocalcemic tetany, so the back of each thyroid lobe is usually left in place.",
+    "The inferior parathyroids are variable in position and can sit inside the thyroid, elsewhere in the neck, or in the superior mediastinum; parathyroid blood comes mainly from the inferior thyroid artery.",
+    "The trachea starts at C6 below the cricoid; tracheostomy usually divides the thyroid isthmus and opens rings 2-3, while cricothyrotomy is the emergency airway."
+   ],
+   "notes": [
+    {
+     "heading": "Subdivisions of the anterior triangle",
+     "text": "- Submental: between the two anterior bellies of digastric with the hyoid body as base; floor is the two mylohyoids and their midline raphe. Holds a few lymph nodes and the submental veins, which form the anterior jugular veins.\n- Digastric (submandibular): bounded by both bellies of digastric and the mandible (plus a line from the mandibular angle to the mastoid). Roof carries platysma and the cervical branch of CN VII. Floor is mylohyoid in front and hyoglossus behind. Contents: submandibular gland and nodes, CN XII, mylohyoid nerve and vessels, facial artery and vein, submental vessels; posteriorly the lower parotid, external carotid artery and retromandibular vein.\n- Carotid: bounded by the posterior belly of digastric, the superior belly of omohyoid and SCM. Contains the carotid sheath (carotids medial, IJV lateral, vagus posterior), ansa cervicalis on the sheath, and deep cervical nodes along the IJV.\n- Muscular: bounded by the superior belly of omohyoid, SCM and the midline. Holds the infrahyoid muscles and the neck viscera."
+    },
+    {
+     "heading": "Hyoid bone and suprahyoid muscles",
+     "text": "The U-shaped hyoid (body, greater and lesser horns) articulates with no bone. It hangs from the styloid by the stylohyoid ligament and is tied to the thyroid cartilage by the thyrohyoid membrane. It anchors neck muscles and helps hold the airway open. Fracture suggests manual strangulation; failure to lift it in swallowing risks aspiration.\n\n- Digastric: posterior belly from the mastoid notch (CN VII), anterior belly from the digastric fossa of the mandible (nerve to mylohyoid). Intermediate tendon held to the hyoid by a sling. Opens the mouth and lifts the hyoid.\n- Stylohyoid: from the styloid, splits around the digastric tendon to reach the hyoid; CN VII; pulls the hyoid up and back.\n- Mylohyoid: from the mylohyoid line of the mandible to a midline raphe and the hyoid body, forming the floor of the mouth; nerve to mylohyoid (inferior alveolar branch of V3); lifts tongue and hyoid.\n- Geniohyoid: from the inferior mental spine to the hyoid body; C1 fibers carried by CN XII; pulls the hyoid forward and up, or depresses the mandible when the hyoid is fixed."
+    },
+    {
+     "heading": "Infrahyoid (strap) muscles",
+     "text": "- Sternohyoid: back of the manubrium and medial clavicle to the hyoid body; ansa cervicalis.\n- Sternothyroid: deep to sternohyoid, manubrium to the oblique line of the thyroid cartilage; ansa cervicalis. Its upper attachment blocks upward growth of a goiter.\n- Thyrohyoid: between the oblique line of the thyroid cartilage and the greater horn of the hyoid; C1 fibers via CN XII.\n- Omohyoid: superior belly from the hyoid crosses the carotid sheath; intermediate tendon held near the clavicle by a sling of investing fascia; inferior belly to the upper border of the scapula. Ansa cervicalis (superior belly from the superior root).\n- Actions: all lower the hyoid and larynx (sternothyroid acts on the thyroid cartilage directly). Lowering the larynx changes voice resonance and is needed at the end of swallowing."
+    },
+    {
+     "heading": "Thyroid and parathyroid glands",
+     "text": "- Thyroid: two lobes from the oblique line of the thyroid cartilage to about the 6th tracheal ring, joined by an isthmus stuck to rings 2-4, inside pretracheal fascia. Strap muscles in front; larynx, trachea, pharynx and esophagus medially; carotid sheath behind. A pyramidal lobe often rises from the isthmus, usually left of midline.\n- Superior thyroid artery: first branch of the external carotid; the external laryngeal nerve (to cricothyroid) runs right behind it.\n- Inferior thyroid artery: from the thyrocervical trunk, arches behind the carotid sheath to the lower pole; the recurrent laryngeal nerve is tangled with its branches, deep to the pretracheal fascia.\n- Thyroid ima artery: about 3%, from the brachiocephalic trunk, aortic arch or right common carotid, entering the isthmus from below.\n- Veins: superior to IJV or facial vein, middle to IJV, inferior mainly to the left brachiocephalic vein. Lymph mostly to deep cervical nodes.\n- Recurrent laryngeal nerves: left loops under the aortic arch and climbs in the tracheoesophageal groove; right loops under the subclavian artery and climbs beside the trachea, in front of, behind or between branches of the inferior thyroid artery.\n- Parathyroids: usually two per side behind the thyroid. Superior ones are constant; inferior ones vary widely. Supplied mainly by the inferior thyroid artery."
+    },
+    {
+     "heading": "Clinical correlates, trachea and esophagus",
+     "text": "- Goiter: non-cancerous, non-inflammatory enlargement (iodine deficiency); may press on trachea, esophagus and recurrent nerves; can grow down behind the sternum but not upward.\n- Near-total thyroidectomy leaves the back of each lobe to protect the parathyroids. Losing all parathyroids gives hypocalcemic tetany with cramps and laryngeal spasm, which can be fatal.\n- Bleeding after thyroid surgery collects inside the capsule and can compress the trachea.\n- Hoarseness signals one recurrent laryngeal nerve injured; bruising or fluid pressure can cause temporary loss of voice or laryngeal spasm.\n- Trachea: starts at C6 at the lower border of the cricoid, midline in front of the esophagus, runs to the jugular notch. Tracheostomy usually divides the isthmus and opens rings 2-3; cricothyrotomy is the emergency airway.\n- Esophagus: begins at the lower cricoid border, lies behind the trachea on the prevertebral fascia, with the recurrent laryngeal nerves in the grooves beside it and the thoracic duct behind its lower left border."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Four subdivisions of the anterior triangle",
+     "back": "Submental, digastric (submandibular), carotid, muscular"
+    },
+    {
+     "front": "Floor of the submental triangle",
+     "back": "The two mylohyoid muscles and their midline raphe"
+    },
+    {
+     "front": "Structure that nearly fills the digastric triangle",
+     "back": "Submandibular gland"
+    },
+    {
+     "front": "Boundaries of the carotid triangle",
+     "back": "Posterior belly of digastric, superior belly of omohyoid, anterior border of SCM"
+    },
+    {
+     "front": "Arrangement inside the carotid sheath",
+     "back": "Carotid arteries medial, IJV lateral, vagus nerve posterior"
+    },
+    {
+     "front": "Where does the ansa cervicalis lie in the carotid triangle?",
+     "back": "On the anterolateral surface of the carotid sheath"
+    },
+    {
+     "front": "Nerve to the posterior belly of digastric",
+     "back": "Facial nerve (CN VII)"
+    },
+    {
+     "front": "Nerve to the anterior belly of digastric",
+     "back": "Nerve to mylohyoid (from inferior alveolar, V3)"
+    },
+    {
+     "front": "Nerve to stylohyoid",
+     "back": "Facial nerve (CN VII)"
+    },
+    {
+     "front": "Nerve to geniohyoid and thyrohyoid",
+     "back": "C1 fibers carried by the hypoglossal nerve"
+    },
+    {
+     "front": "Nerve to sternohyoid, sternothyroid and omohyoid",
+     "back": "Ansa cervicalis"
+    },
+    {
+     "front": "Which muscle forms the floor of the mouth?",
+     "back": "Mylohyoid (the oral diaphragm)"
+    },
+    {
+     "front": "Hyoid fracture suggests what?",
+     "back": "Manual strangulation"
+    },
+    {
+     "front": "Why can't a goiter grow upward?",
+     "back": "Sternothyroid attaches to the oblique line of the thyroid cartilage and holds it down"
+    },
+    {
+     "front": "Thyroid isthmus lies over which tracheal rings?",
+     "back": "Rings 2, 3 and 4"
+    },
+    {
+     "front": "First branch of the external carotid artery",
+     "back": "Superior thyroid artery"
+    },
+    {
+     "front": "Nerve closely related to the superior thyroid artery",
+     "back": "External laryngeal nerve (motor to cricothyroid)"
+    },
+    {
+     "front": "Nerve closely related to the inferior thyroid artery",
+     "back": "Recurrent laryngeal nerve"
+    },
+    {
+     "front": "Source of the inferior thyroid artery",
+     "back": "Thyrocervical trunk of the subclavian artery"
+    },
+    {
+     "front": "Possible origins of the thyroid ima artery",
+     "back": "Brachiocephalic trunk, aortic arch or right common carotid (about 3% of people)"
+    },
+    {
+     "front": "Drainage of the inferior thyroid veins",
+     "back": "Mainly the left brachiocephalic vein"
+    },
+    {
+     "front": "Course of the left recurrent laryngeal nerve",
+     "back": "Loops under the aortic arch, then ascends in the tracheoesophageal groove"
+    },
+    {
+     "front": "Usual sign of unilateral recurrent laryngeal nerve injury",
+     "back": "Hoarseness"
+    },
+    {
+     "front": "Main arterial supply of the parathyroids",
+     "back": "Inferior thyroid artery (via its anastomosis with the superior)"
+    },
+    {
+     "front": "Tracheal rings opened in a standard tracheostomy",
+     "back": "Rings 2 and 3, after dividing the thyroid isthmus"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Two days after a total thyroidectomy, a 45-year-old woman has tingling around her mouth and carpal spasm when a blood pressure cuff is inflated. What is the most likely cause?",
+     "options": [
+      "Injury to the external laryngeal nerve",
+      "Bleeding within the thyroid capsule",
+      "Removal of the parathyroid glands",
+      "Injury to the ansa cervicalis",
+      "Ligation of the thyroid ima artery"
+     ],
+     "answer": 2,
+     "explanation": "Removing or devascularizing all parathyroids drops serum calcium and causes tetany; surgeons leave the posterior lobes to avoid this. Capsular bleeding causes airway compression, not hypocalcemic signs."
+    },
+    {
+     "q": "After a thyroid lobectomy, a patient has a persistently hoarse voice. Laryngoscopy shows one vocal cord not moving. During surgery, which vessel was the injured nerve most closely related to?",
+     "options": [
+      "Superior thyroid artery",
+      "Inferior thyroid artery",
+      "Middle thyroid vein",
+      "Thyroid ima artery"
+     ],
+     "answer": 1,
+     "explanation": "The recurrent laryngeal nerve runs among the branches of the inferior thyroid artery and supplies nearly all intrinsic laryngeal muscles, so injury paralyzes one cord. The superior thyroid artery accompanies the external laryngeal nerve."
+    },
+    {
+     "q": "A singer notices she can no longer reach high notes after thyroid surgery, though her speaking voice is otherwise normal. The surgeon ligated a vessel at the upper pole high and en masse. Which muscle has most likely lost its nerve supply?",
+     "options": [
+      "Posterior cricoarytenoid",
+      "Thyrohyoid",
+      "Sternothyroid",
+      "Cricothyroid",
+      "Omohyoid"
+     ],
+     "answer": 3,
+     "explanation": "The external laryngeal nerve hugs the superior thyroid artery and supplies cricothyroid, which tenses the vocal cords for high pitch. Posterior cricoarytenoid is supplied by the recurrent nerve, which is not at the upper pole."
+    },
+    {
+     "q": "A woman from an iodine-deficient region has a large goiter. CT shows it extends behind the sternum and compresses the trachea but does not extend above the thyroid cartilage. Which muscle attachment limits upward growth?",
+     "options": [
+      "Sternohyoid to the hyoid body",
+      "Omohyoid to the hyoid",
+      "Thyrohyoid to the greater horn",
+      "Sternothyroid to the oblique line of the thyroid cartilage"
+     ],
+     "answer": 3,
+     "explanation": "Sternothyroid covers the gland and anchors to the oblique line, capping it from above. Sternohyoid attaches higher, to the hyoid, so it does not form this barrier."
+    },
+    {
+     "q": "During tracheostomy, the surgeon has to divide a band of tissue lying directly on the second to fourth tracheal rings before opening the trachea. What is this structure?",
+     "options": [
+      "Cricothyroid membrane",
+      "Jugular venous arch",
+      "Sternothyroid muscle",
+      "Pyramidal lobe",
+      "Isthmus of the thyroid gland"
+     ],
+     "answer": 4,
+     "explanation": "The thyroid isthmus is adherent to rings 2-4 and is usually divided to reach rings 2-3. The cricothyroid membrane lies above the cricoid and is used for emergency cricothyrotomy."
+    },
+    {
+     "q": "During a low tracheostomy in a child, there is brisk bleeding from an unexpected artery entering the lower border of the thyroid isthmus from below. Which artery was most likely cut?",
+     "options": [
+      "Superior thyroid artery",
+      "Thyroid ima artery",
+      "Inferior thyroid artery",
+      "Lingual artery"
+     ],
+     "answer": 1,
+     "explanation": "The thyroid ima, present in a small percentage of people, rises from the brachiocephalic trunk or aortic arch to the isthmus. The inferior thyroid artery reaches the gland from the side, behind the carotid sheath."
+    },
+    {
+     "q": "After excision of a submandibular gland, a patient's tongue deviates to the operated side when protruded. Which nerve in the digastric triangle was injured?",
+     "options": [
+      "Hypoglossal nerve",
+      "Cervical branch of the facial nerve",
+      "Lingual nerve",
+      "Nerve to mylohyoid",
+      "Ansa cervicalis"
+     ],
+     "answer": 0,
+     "explanation": "CN XII crosses the digastric triangle near the gland and supplies tongue muscles; a weak genioglossus lets the tongue deviate toward the injured side. The nerve to mylohyoid is motor to mylohyoid and anterior digastric, not the tongue."
+    },
+    {
+     "q": "A stroke patient with weak swallowing cannot elevate the hyoid and develops aspiration pneumonia. Which muscle normally both raises the hyoid and forms the floor of the mouth?",
+     "options": [
+      "Omohyoid",
+      "Sternohyoid",
+      "Thyrohyoid",
+      "Mylohyoid"
+     ],
+     "answer": 3,
+     "explanation": "The two mylohyoids form the oral floor and lift the tongue and hyoid in swallowing. Sternohyoid and omohyoid pull the hyoid down."
+    },
+    {
+     "q": "A lesion of the facial nerve just after it exits the stylomastoid foramen would weaken which pair of hyoid muscles?",
+     "options": [
+      "Anterior belly of digastric and mylohyoid",
+      "Posterior belly of digastric and stylohyoid",
+      "Geniohyoid and thyrohyoid",
+      "Sternohyoid and sternothyroid",
+      "Mylohyoid and geniohyoid"
+     ],
+     "answer": 1,
+     "explanation": "CN VII supplies the posterior belly of digastric and stylohyoid. The anterior belly and mylohyoid get V3 through the nerve to mylohyoid."
+    },
+    {
+     "q": "During a neck dissection, a thin nerve loop is seen on the front of the carotid sheath, with one root traveling down from the hypoglossal nerve. Cutting it would most likely weaken which muscle?",
+     "options": [
+      "Geniohyoid",
+      "Mylohyoid",
+      "Stylohyoid",
+      "Thyrohyoid",
+      "Sternohyoid"
+     ],
+     "answer": 4,
+     "explanation": "The ansa cervicalis supplies sternohyoid, sternothyroid and omohyoid. Geniohyoid and thyrohyoid get C1 fibers that leave CN XII separately, not through the loop."
+    },
+    {
+     "q": "A neck CT is reviewed for an enlarged parathyroid adenoma that was not found behind the thyroid at surgery. Which statement best explains where to search?",
+     "options": [
+      "The inferior parathyroids are variable and may lie in the superior mediastinum",
+      "The superior parathyroids are the most variable and may lie in the mediastinum",
+      "Parathyroids always lie within the pretracheal fascia",
+      "Parathyroids are supplied by the thyroid ima and follow it to the arch"
+     ],
+     "answer": 0,
+     "explanation": "The inferior glands vary in position and can sit inside the thyroid, elsewhere in the neck or in the superior mediastinum. The superior glands are the more constant pair."
+    }
+   ]
+  },
+  {
+   "id": "hn-neck-great-vessels-prevertebral",
+   "block": "Head and neck",
+   "title": "Great vessels of the neck and prevertebral muscles",
+   "source": "Great vessels of the neck and prevertebral muscles",
+   "points": [
+    "The common carotid (left from the aortic arch, right from the brachiocephalic trunk) gives no branches until it splits at the upper border of the thyroid cartilage, about C4.",
+    "The carotid sinus is a baroreceptor and the carotid body is a chemoreceptor; both are supplied mainly by the carotid sinus branch of CN IX with help from CN X.",
+    "The external carotid gives three branches from the front (superior thyroid, lingual, facial), two from the back (occipital, posterior auricular) and one medial (ascending pharyngeal), and ends in the parotid as maxillary and superficial temporal arteries.",
+    "The internal carotid has no branches in the neck and enters the skull through the carotid canal.",
+    "The IJV starts as the continuation of the sigmoid sinus at the jugular foramen with CN IX, X and XI, and joins the subclavian vein behind the sternal end of the clavicle to form the brachiocephalic vein.",
+    "Scalenus anterior is the key landmark of the root of the neck: it splits the subclavian artery into three parts, the subclavian vein passes in front of it, and the phrenic nerve runs down its front.",
+    "Subclavian branches: first part gives vertebral, thyrocervical trunk and internal thoracic; second part gives the costocervical trunk; third part gives the dorsal scapular artery.",
+    "Subclavian steal: a stenosis before the vertebral origin lets blood run backward down the same-side vertebral artery, causing brainstem symptoms when the arm is exercised.",
+    "The cervical sympathetic trunk lies behind the carotid sheath in the prevertebral fascia, has superior, middle and inferior (often stellate) ganglia, receives no white rami, and its injury causes Horner syndrome.",
+    "Subclavian central lines risk pneumothorax and arterial puncture; the right IJV gives a straight path through the brachiocephalic vein to the SVC and right heart."
+   ],
+   "notes": [
+    {
+     "heading": "Common and internal carotid arteries",
+     "text": "- Common carotid: left from the aortic arch, right from the brachiocephalic trunk. No branches before it divides at the upper border of the thyroid cartilage (C4).\n- In the carotid sheath: artery medial, IJV lateral, vagus deep between them. Sympathetic trunk lies behind the artery, outside the sheath. SCM and infrahyoid muscles overlap the sheath; trachea, esophagus, larynx and pharynx are medial; thyroid is anteromedial and the inferior thyroid artery passes behind the sheath.\n- Carotid sinus: dilation at the end of the common carotid and start of the internal carotid; baroreceptor for blood pressure; CN IX (carotid sinus nerve) and CN X.\n- Carotid body: small mass on the deep side of the bifurcation; chemoreceptor for blood oxygen; same nerves.\n- Carotid pulse: press back between larynx and SCM against the anterior tubercle of C6 (carotid tubercle).\n- Internal carotid: starts lateral to the external carotid then moves behind and medial; no neck branches; enters the skull via the carotid canal."
+    },
+    {
+     "heading": "External carotid artery",
+     "text": "Supplies most structures outside the skull. Runs up in front of the internal carotid, deep to the posterior belly of digastric and stylohyoid, then enters the parotid and ends behind the neck of the mandible as the maxillary and superficial temporal arteries.\n\n- Front: superior thyroid (first branch, to the upper thyroid pole, gives the superior laryngeal artery with the internal laryngeal nerve); lingual (near the tip of the greater horn of the hyoid, passes deep to hyoglossus, crossed by CN XII); facial (deep to digastric and the submandibular gland, then over the mandible at the front edge of masseter). Lingual and facial may share a trunk.\n- Back: occipital (deep to the posterior belly of digastric toward the back of the scalp); posterior auricular (inside the parotid, over the styloid to the mastoid area).\n- Medial: ascending pharyngeal (near the start of the vessel, rises between the internal carotid and the pharynx)."
+    },
+    {
+     "heading": "Veins and central venous access",
+     "text": "- IJV: continuation of the sigmoid sinus through the jugular foramen with CN IX, X, XI; superior bulb receives the inferior petrosal sinus first. Then pharyngeal, facial, lingual, superior and middle thyroid veins. Joins the subclavian vein behind the sternal end of the clavicle to form the brachiocephalic vein; has an inferior bulb near its end.\n- Subclavian vein: continues the axillary vein at the outer border of the first rib, runs in front of scalenus anterior, joins the IJV. Its only named tributary is the EJV. The thoracic duct (left) and right lymphatic duct (right) enter at the junction of the two veins.\n- Central lines: used for fluids, nutrition, drugs and CVP. The subclavian route is most common; complications include infection, pneumothorax and arterial puncture. Alternatives are the IJV (right side leads straight to the SVC and right heart; recall the lesser supraclavicular fossa) and the femoral vein."
+    },
+    {
+     "heading": "Prevertebral and scalene muscles; root of the neck",
+     "text": "- Rectus capitis anterior and lateralis: occiput to the atlas; C1.\n- Longus capitis: basiocciput to the anterior tubercles of C3-C6; upper four cervical ventral rami.\n- Longus colli: atlas down to T3 along the vertebral bodies; anterior rami.\n- Scalenus anterior: anterior tubercles of C3-C6 to the scalene tubercle of the first rib; C4-C6. Flexes and rotates the neck and steadies the first rib.\n- Scalenus medius: cervical transverse processes to the first rib behind the subclavian groove; C3-C8; mainly lateral flexion. Scalenus posterior: to the second rib.\n- Subclavian artery: right from the brachiocephalic trunk, left from the arch; arches behind scalenus anterior and becomes the axillary artery at the outer border of the first rib. Part 1 (medial): vertebral (into the C6 transverse foramen), thyrocervical trunk (inferior thyroid, transverse cervical, suprascapular), internal thoracic (down over the lung apex). Part 2 (behind): costocervical trunk (superior intercostal, deep cervical). Part 3 (lateral): dorsal scapular (through the brachial plexus, deep to levator scapulae).\n- Subclavian steal: usually left; proximal stenosis lowers pressure beyond it so blood flows backward down the vertebral artery; vertigo, double vision, slurred speech, visual loss or fainting with arm exercise.\n- Phrenic nerve (C3-C5): curves around the lateral edge of scalenus anterior, descends on its front and enters the thorax between the subclavian vein and artery.\n- Vagus: leaves the jugular foramen with superior and inferior ganglia, runs in the carotid sheath and enters the thorax in front of the subclavian artery. Branches include pharyngeal, superior laryngeal, cardiac, carotid body and the recurrent laryngeal nerve."
+    },
+    {
+     "heading": "Cervical sympathetic trunk and Horner syndrome",
+     "text": "- Lies behind the carotid sheath, embedded in the prevertebral fascia, medial to the vertebral artery. Gets no white rami in the neck; fibers come up from the thorax.\n- Superior ganglion (C2-C3, largest): gray rami to C1-C4, superior cardiac nerve, internal carotid nerve forming the plexus on the internal carotid in the skull, and a plexus along the external carotid branches.\n- Middle ganglion (C6, smallest): gray rami to C5-C6, middle cardiac nerve.\n- Inferior ganglion: often fused with T1 as the stellate ganglion in front of the neck of the first rib; gray rami to C7-C8, inferior cardiac nerve.\n- Horner syndrome from trunk injury: miosis (dilator pupillae loss), ptosis (tarsal smooth muscle loss), apparent enophthalmos, anhidrosis and facial vasodilation on that side."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Origin of the left vs right common carotid",
+     "back": "Left from the aortic arch; right from the brachiocephalic trunk"
+    },
+    {
+     "front": "Level of the common carotid bifurcation",
+     "back": "Upper border of the thyroid cartilage (about C4)"
+    },
+    {
+     "front": "Function and nerve of the carotid sinus",
+     "back": "Baroreceptor; CN IX (carotid sinus nerve) with CN X"
+    },
+    {
+     "front": "Function of the carotid body",
+     "back": "Chemoreceptor sensing blood oxygen"
+    },
+    {
+     "front": "Bony landmark for compressing the carotid",
+     "back": "Anterior tubercle of C6 (carotid tubercle)"
+    },
+    {
+     "front": "Branches of the internal carotid in the neck",
+     "back": "None"
+    },
+    {
+     "front": "Three anterior branches of the external carotid",
+     "back": "Superior thyroid, lingual, facial"
+    },
+    {
+     "front": "Two posterior branches of the external carotid",
+     "back": "Occipital and posterior auricular"
+    },
+    {
+     "front": "Medial branch of the external carotid",
+     "back": "Ascending pharyngeal artery"
+    },
+    {
+     "front": "Terminal branches of the external carotid",
+     "back": "Maxillary and superficial temporal, inside the parotid behind the mandibular neck"
+    },
+    {
+     "front": "Nerve that crosses the loop of the lingual artery",
+     "back": "Hypoglossal nerve"
+    },
+    {
+     "front": "Cranial nerves passing through the jugular foramen with the IJV",
+     "back": "CN IX, X and XI"
+    },
+    {
+     "front": "First tributary of the IJV",
+     "back": "Inferior petrosal sinus, at the superior bulb"
+    },
+    {
+     "front": "Only tributary of the subclavian vein",
+     "back": "External jugular vein"
+    },
+    {
+     "front": "Attachments and nerve of scalenus anterior",
+     "back": "C3-C6 anterior tubercles to the scalene tubercle of rib 1; C4-C6"
+    },
+    {
+     "front": "Branches of the first part of the subclavian artery",
+     "back": "Vertebral, thyrocervical trunk, internal thoracic"
+    },
+    {
+     "front": "Branch of the second part of the subclavian artery",
+     "back": "Costocervical trunk"
+    },
+    {
+     "front": "Branch of the third part of the subclavian artery",
+     "back": "Dorsal scapular artery"
+    },
+    {
+     "front": "Branches of the thyrocervical trunk",
+     "back": "Inferior thyroid, transverse cervical, suprascapular"
+    },
+    {
+     "front": "Transverse foramen the vertebral artery usually enters",
+     "back": "C6"
+    },
+    {
+     "front": "Course of the phrenic nerve at the root of the neck",
+     "back": "Down the front of scalenus anterior, then between subclavian vein and artery into the thorax"
+    },
+    {
+     "front": "Location of the stellate ganglion",
+     "back": "In front of the neck of the first rib (inferior cervical fused with T1)"
+    },
+    {
+     "front": "Smallest cervical sympathetic ganglion and its level",
+     "back": "Middle cervical ganglion, at C6"
+    },
+    {
+     "front": "Signs of Horner syndrome",
+     "back": "Miosis, ptosis, enophthalmos, anhidrosis, facial vasodilation"
+    },
+    {
+     "front": "Where do the thoracic and right lymphatic ducts empty?",
+     "back": "Junction of the IJV and subclavian vein on their side"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 68-year-old man gets dizzy, sees double and nearly faints whenever he chops wood with his left arm. Blood pressure is 30 mmHg lower in the left arm. Doppler shows reversed flow in the left vertebral artery. Where is the lesion?",
+     "options": [
+      "Left internal carotid artery",
+      "Left common carotid artery",
+      "Left subclavian artery distal to the thyrocervical trunk",
+      "Left subclavian artery proximal to the vertebral origin",
+      "Basilar artery"
+     ],
+     "answer": 3,
+     "explanation": "A stenosis before the vertebral origin lowers pressure beyond it, so the arm steals blood backward down the vertebral artery (subclavian steal). A stenosis after the vertebral origin would not reverse vertebral flow."
+    },
+    {
+     "q": "An elderly man faints when a tight shirt collar presses on his neck. Pressure over which structure most likely triggered reflex slowing of the heart?",
+     "options": [
+      "Carotid body",
+      "Superior cervical ganglion",
+      "Carotid sinus",
+      "Stellate ganglion"
+     ],
+     "answer": 2,
+     "explanation": "The carotid sinus is a baroreceptor; pressure on it is read as high blood pressure and triggers bradycardia and hypotension. The carotid body senses oxygen, not pressure."
+    },
+    {
+     "q": "A smoker with an apical lung tumor has a small right pupil, a drooping right upper eyelid and a dry right side of the face. The tumor has most likely invaded which structure?",
+     "options": [
+      "Phrenic nerve",
+      "Right recurrent laryngeal nerve",
+      "Brachial plexus lower trunk only",
+      "Vagus nerve",
+      "Cervicothoracic (stellate) ganglion"
+     ],
+     "answer": 4,
+     "explanation": "The stellate ganglion lies in front of the neck of the first rib, right next to the lung apex; damage cuts sympathetic supply to the face, giving Horner syndrome. The vagus carries no sympathetic fibers to the eye."
+    },
+    {
+     "q": "During a subclavian central line placement, the patient suddenly becomes short of breath with absent breath sounds on that side. What is the most likely complication?",
+     "options": [
+      "Puncture of the thoracic duct",
+      "Phrenic nerve block",
+      "Pneumothorax",
+      "Air in the vertebral artery",
+      "Puncture of the carotid sinus"
+     ],
+     "answer": 2,
+     "explanation": "The lung apex and pleura lie just under the subclavian vein, so needle puncture can collapse the lung. Arterial puncture is the other main risk but causes bleeding, not absent breath sounds."
+    },
+    {
+     "q": "A surgeon needs to control bleeding from the facial artery near its origin during a neck dissection. Which artery is it a branch of, and from which surface does it arise?",
+     "options": [
+      "External carotid, anterior surface",
+      "External carotid, posterior surface",
+      "Internal carotid, anterior surface",
+      "Common carotid, medial surface",
+      "Subclavian, first part"
+     ],
+     "answer": 0,
+     "explanation": "The facial artery is one of three branches from the front of the external carotid, along with superior thyroid and lingual. The occipital and posterior auricular arise from its back."
+    },
+    {
+     "q": "A tumor at the jugular foramen compresses the internal jugular vein. Which group of nerves is most likely also affected?",
+     "options": [
+      "CN VII and VIII",
+      "CN XII and C1",
+      "CN V3 and VII",
+      "CN IX, X and XI",
+      "Phrenic and vagus"
+     ],
+     "answer": 3,
+     "explanation": "CN IX, X and XI leave the skull with the IJV through the jugular foramen. CN XII leaves through the hypoglossal canal, not the jugular foramen."
+    },
+    {
+     "q": "A patient with a stab wound at the root of the neck has paradoxical movement of the left hemidiaphragm. The nerve injured runs on the front of which muscle?",
+     "options": [
+      "Longus colli",
+      "Scalenus anterior",
+      "Scalenus medius",
+      "Levator scapulae",
+      "Longus capitis"
+     ],
+     "answer": 1,
+     "explanation": "The phrenic nerve (C3-C5) descends on the anterior surface of scalenus anterior before entering the thorax. The brachial plexus trunks, not the phrenic, pass between scalenus anterior and medius."
+    },
+    {
+     "q": "A cardiac surgeon plans to use an artery that arises from the lower surface of the first part of the subclavian and descends over the lung apex. Which artery is this?",
+     "options": [
+      "Internal thoracic artery",
+      "Costocervical trunk",
+      "Vertebral artery",
+      "Dorsal scapular artery"
+     ],
+     "answer": 0,
+     "explanation": "The internal thoracic artery comes off the underside of the first part and runs down behind the anterior chest wall. The costocervical trunk comes from the second part, behind scalenus anterior."
+    },
+    {
+     "q": "On ultrasound of the carotid sheath at the level of the thyroid gland, which arrangement is expected?",
+     "options": [
+      "IJV medial, carotid lateral, vagus anterior",
+      "Vagus medial, carotid lateral, IJV posterior",
+      "Carotid medial, IJV lateral, vagus posterior between them",
+      "Carotid lateral, IJV medial, sympathetic trunk inside the sheath",
+      "IJV posterior, carotid anterior, vagus lateral"
+     ],
+     "answer": 2,
+     "explanation": "The artery is medial, the IJV lateral and the vagus sits deep between them; the sympathetic trunk is behind and outside the sheath."
+    },
+    {
+     "q": "An anesthesiologist injects near the anterior tubercle of C6 to block the stellate ganglion. Which finding would confirm a successful block?",
+     "options": [
+      "Drooping eyelid and small pupil on the same side",
+      "Increased sweating of the face",
+      "Dilated pupil on the same side",
+      "Hoarse voice",
+      "Numb skin over the shoulder"
+     ],
+     "answer": 0,
+     "explanation": "Blocking the sympathetic chain produces Horner signs, including ptosis and miosis. A hoarse voice would mean spread to the recurrent laryngeal nerve, a side effect, not the goal."
+    },
+    {
+     "q": "A neurosurgical resident asks which artery passes upward through the foramina transversaria starting at C6. Which artery and which subclavian part is it from?",
+     "options": [
+      "Deep cervical artery, second part",
+      "Vertebral artery, first part",
+      "Ascending cervical artery, third part",
+      "Vertebral artery, second part"
+     ],
+     "answer": 1,
+     "explanation": "The vertebral artery arises from the first part of the subclavian, medial to scalenus anterior, and usually enters the C6 transverse foramen. The deep cervical artery comes from the costocervical trunk on the second part."
+    }
+   ]
+  },
+  {
+   "id": "hn-scalp-face-parotid",
+   "block": "Head and neck",
+   "title": "Scalp, face and parotid region",
+   "source": "Scalp, face and parotid region",
+   "points": [
+    "The scalp has five layers (skin, dense connective tissue, galea aponeurotica, loose areolar tissue, pericranium); the dense layer holds vessels open so scalp wounds bleed heavily but heal fast.",
+    "The loose areolar (subaponeurotic) layer is the scalp's danger space: infection can pass through valveless emissary veins to the dural venous sinuses, and blood here can track into the upper eyelids.",
+    "A subgaleal hemorrhage lies above the pericranium and can spread widely, while a cephalhematoma lies under the pericranium, usually after instrument-assisted delivery.",
+    "Scalp in front of the ears and vertex is supplied by CN V branches; behind them by C2-C3 nerves (great auricular, lesser occipital, greater occipital, third occipital).",
+    "All muscles of facial expression insert into skin, come from CN VII, and are grouped as sphincters (orbicularis oculi, orbicularis oris, compressor naris) and dilators around each opening.",
+    "CN VII leaves the stylomastoid foramen, gives the posterior auricular branch, then splits in the parotid into temporal, zygomatic, buccal, mandibular and cervical branches; a lesion causes one-sided facial paralysis (Bell's palsy).",
+    "Facial skin sensation comes from V1, V2 and V3 except over the angle of the mandible (great auricular, C2-C3); trigeminal neuralgia most often hits V2 and shingles most often hits V1.",
+    "The facial vein links to the cavernous sinus through the angular and ophthalmic veins and to the pterygoid plexus through the deep facial vein, so infections in the danger triangle can spread into the skull.",
+    "Within the parotid, from superficial to deep, lie the facial nerve, the retromandibular vein and the external carotid artery.",
+    "The parotid gets secretomotor fibers from CN IX via the lesser petrosal nerve, otic ganglion and auriculotemporal nerve; its capsule is sensed by the great auricular nerve, and miswired regrowth after parotidectomy gives Frey syndrome."
+   ],
+   "notes": [
+    {
+     "heading": "Scalp layers, nerves and vessels",
+     "text": "The scalp covers the calvaria from the superciliary arches to the superior nuchal line, down to the zygomatic arches. The face runs from below the brows to the lower border of the mandible, out to the ears.\n\n- Skin: thick, many hair follicles and sebaceous glands, so sebaceous cysts are common.\n- Dense connective tissue: binds skin to the galea; full of vessels and nerves. It holds cut arteries open so they cannot retract, so wounds bleed a lot but heal quickly.\n- Galea aponeurotica: tendon sheet joining frontal and occipital bellies of occipitofrontalis; slides freely on the pericranium; continues laterally as temporal fascia.\n- Loose areolar tissue: separates galea from pericranium; contains emissary veins linking scalp veins to diploic veins and dural sinuses.\n- Pericranium: periosteum of the skull, fused at the sutures.\n- Sensory: in front of ears and vertex, supratrochlear and supraorbital (V1), zygomaticotemporal (V2), auriculotemporal (V3). Behind them, great auricular, lesser occipital, greater occipital (C2) and third occipital (C3). Rich innervation makes scalp wounds very painful.\n- Arteries: superficial temporal, posterior auricular and occipital (external carotid); supraorbital and supratrochlear (ophthalmic, from internal carotid). Internal and external carotid systems anastomose at the temple and vertex.\n- Veins follow the arteries; the deep temporal region drains to the pterygoid plexus."
+    },
+    {
+     "heading": "Scalp clinical correlates",
+     "text": "- Danger space: the loose areolar layer. Infection can spread along it and through emissary veins into the dural venous sinuses; fluid can lift the upper four layers off the pericranium.\n- Scalp wounds gape only if the galea is cut across. Unrepaired transverse galeal tears let frontalis pull unevenly and deform the forehead.\n- Subgaleal hemorrhage: blood above the pericranium in the loose layer, free to spread across the skull.\n- Cephalhematoma: blood under the pericranium, limited by the sutures; usually from forceps or vacuum delivery.\n- Black eye after scalp injury: the loose layer continues under orbicularis oculi into the upper eyelid, so scalp blood can pool around the eyes."
+    },
+    {
+     "heading": "Muscles of facial expression and the facial nerve",
+     "text": "Flat muscles from bone to skin; all supplied by CN VII; arranged around openings as sphincters (circular fibers) and dilators (radial or oblique fibers).\n\n- Orbit: orbicularis oculi (palpebral part closes gently, orbital part squeezes tight). Dilators: frontal belly of occipitofrontalis (raises the brow), corrugator supercilii (pulls brows together, vertical frown lines).\n- Nose: nasalis, with a compressor part that narrows the nostril and a dilator (alar) part that flares it.\n- Mouth: orbicularis oris closes and purses the lips. Dilators fan out like spokes: upper group (risorius, zygomaticus major and minor, levator labii superioris, levator labii superioris alaeque nasi, levator anguli oris) and lower group (depressor anguli oris, depressor labii inferioris, mentalis).\n- Buccinator: from maxillary and mandibular alveolar processes into orbicularis oris and the modiolus. Holds the cheek against the teeth in chewing; counted as facial expression because of its CN VII supply.\n- Platysma: from the lower mandible to the pectoral fascia in the neck; tightens neck skin; cervical branch of CN VII. Platysmaplasty is a neck lift.\n- CN VII leaves the stylomastoid foramen, gives the posterior auricular branch (occipital belly), enters the parotid and splits into temporal (frontalis), zygomatic and buccal (orbit, nose, upper lip, buccinator), mandibular (lower lip, chin) and cervical (platysma).\n- Bell's palsy (extracranial CN VII lesion): one-sided; cannot smile, whistle, raise the brow or wrinkle the forehead; mouth corner droops; eye will not close and blink is lost; slurred speech; mask-like face; taste may be altered."
+    },
+    {
+     "heading": "Sensation, blood supply and lymph of the face",
+     "text": "- Sensation: V1, V2 and V3; the skin over the angle of the mandible is the great auricular nerve (C2-C3).\n- Trigeminal neuralgia: sudden stabbing pain bursts, most often in V2; linked to demyelination of the sensory root or a nearby artery pressing on it.\n- Herpes zoster: vesicles along one division, most often V1 (herpes zoster ophthalmicus).\n- Arteries: mainly facial and superficial temporal (external carotid), plus infraorbital (maxillary) to the mid cheek and supraorbital and supratrochlear (ophthalmic) to the forehead.\n- Facial artery: from the external carotid in the carotid triangle, loops by the submandibular gland, crosses the mandible at the front edge of masseter, winds past the mouth and nose and ends as the angular artery at the medial eye corner. Branches: submental, inferior and superior labial, angular. The angular artery joins the infraorbital, linking superficial and deep supply. Tortuous to allow jaw movement.\n- Superficial temporal: pulse in front of the tragus at the root of the zygomatic arch; gives the transverse facial artery to the lateral lower eyelid, zygomatic area, parotid and its duct.\n- Veins: supraorbital and supratrochlear form the angular vein, which becomes the facial vein; it joins the anterior division of the retromandibular vein to form the common facial vein into the IJV. Superficial temporal and maxillary veins form the retromandibular vein inside the parotid.\n- Danger triangle: the facial vein links to the cavernous sinus via the angular and ophthalmic veins and to the pterygoid plexus via the deep facial vein, and these veins lack valves. Squeezing a boil by the nose or upper lip can seed cavernous sinus thrombosis.\n- Lymph: lateral face and scalp to parotid nodes; upper lip and lateral lower lip to submandibular nodes; chin and central lower lip to submental nodes; all then to deep cervical nodes. Lower lip cancer spreads by this pattern."
+    },
+    {
+     "heading": "Preauricular region and parotid gland",
+     "text": "- Preauricular region (over the ramus and angle in front of the ear): masseter, transverse facial vessels, auriculotemporal nerve, great auricular nerve, preauricular nodes, the parotid with its fascia and duct, and the terminal facial nerve.\n- Parotid: the largest salivary gland, wedge-shaped between the ramus and SCM, below the ear, touching the external acoustic meatus above.\n- Capsule: investing fascia splits around it. The tough superficial layer joins masseter fascia (parotidomasseteric fascia) up to the zygomatic arch; the thin deep layer reaches the styloid and tympanic plate and thickens as the stylomandibular ligament, separating it from the submandibular gland.\n- Relations: superficial surface has skin, platysma, great auricular branches and parotid nodes. Anteromedial surface lies on masseter, the ramus and medial pterygoid. Posteromedial surface lies on mastoid, SCM, posterior digastric, the styloid and its muscles, and deeper the carotid sheath contents and CN IX-XII.\n- Emerging at the anterior border: zygomatic, buccal and mandibular branches of CN VII, transverse facial artery, parotid duct. At the upper end: temporal branch, superficial temporal vessels, auriculotemporal nerve. At the lower end: cervical branch and the retromandibular vein divisions.\n- Inside the gland, superficial to deep: facial nerve, retromandibular vein, external carotid (ending as maxillary and superficial temporal arteries).\n- Nerves: capsule pain via great auricular, so mumps or parotitis hurts with chewing. Secretomotor path: inferior salivatory nucleus, CN IX, tympanic nerve, lesser petrosal nerve, otic ganglion, auriculotemporal nerve. Sympathetic fibers come along the external carotid.\n- Frey syndrome: after parotidectomy, cut parasympathetic fibers regrow into sweat gland nerves, so the cheek sweats and flushes when eating. A tumor or surgery in the gland can also damage CN VII."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Five layers of the scalp",
+     "back": "Skin, dense connective tissue, galea aponeurotica, loose areolar tissue, pericranium"
+    },
+    {
+     "front": "Why do scalp wounds bleed so much?",
+     "back": "The dense connective tissue layer holds cut arteries open so they cannot contract"
+    },
+    {
+     "front": "Danger layer of the scalp and why",
+     "back": "Loose areolar layer; emissary veins carry infection to the dural venous sinuses"
+    },
+    {
+     "front": "When does a scalp wound gape?",
+     "back": "When the galea aponeurotica is cut transversely"
+    },
+    {
+     "front": "Subgaleal hemorrhage vs cephalhematoma",
+     "back": "Subgaleal: above the pericranium, spreads freely. Cephalhematoma: under the pericranium, limited by sutures, usually instrument delivery"
+    },
+    {
+     "front": "Why can scalp bleeding cause a black eye?",
+     "back": "The loose layer continues under orbicularis oculi into the upper eyelid"
+    },
+    {
+     "front": "CN V branches supplying the scalp",
+     "back": "Supratrochlear and supraorbital (V1), zygomaticotemporal (V2), auriculotemporal (V3)"
+    },
+    {
+     "front": "Nerve supplying most of the posterior scalp to the vertex",
+     "back": "Greater occipital nerve (C2)"
+    },
+    {
+     "front": "Arteries of the scalp from the internal carotid system",
+     "back": "Supraorbital and supratrochlear, via the ophthalmic artery"
+    },
+    {
+     "front": "Sphincters of the facial openings",
+     "back": "Orbicularis oculi, orbicularis oris, compressor naris"
+    },
+    {
+     "front": "Action of corrugator supercilii",
+     "back": "Pulls the brows together, making vertical lines above the nose"
+    },
+    {
+     "front": "Buccinator: action and nerve",
+     "back": "Holds the cheek against the teeth during chewing; CN VII"
+    },
+    {
+     "front": "Five terminal branches of CN VII in the parotid",
+     "back": "Temporal, zygomatic, buccal, mandibular, cervical"
+    },
+    {
+     "front": "Branch of CN VII to the occipital belly of occipitofrontalis",
+     "back": "Posterior auricular branch"
+    },
+    {
+     "front": "Skin over the angle of the mandible is supplied by",
+     "back": "Great auricular nerve (C2-C3), not CN V"
+    },
+    {
+     "front": "Division most often affected in trigeminal neuralgia vs herpes zoster",
+     "back": "Neuralgia: V2. Zoster: V1"
+    },
+    {
+     "front": "Terminal branch of the facial artery",
+     "back": "Angular artery at the medial corner of the eye"
+    },
+    {
+     "front": "Where to feel the superficial temporal pulse",
+     "back": "In front of the tragus at the root of the zygomatic arch"
+    },
+    {
+     "front": "Formation of the retromandibular vein",
+     "back": "Superficial temporal and maxillary veins, inside the parotid"
+    },
+    {
+     "front": "Two routes from the facial vein to deep veins",
+     "back": "Angular to ophthalmic veins to the cavernous sinus; deep facial vein to the pterygoid plexus"
+    },
+    {
+     "front": "Lymph drainage of the central lower lip and chin",
+     "back": "Submental nodes"
+    },
+    {
+     "front": "Structures inside the parotid, superficial to deep",
+     "back": "Facial nerve, retromandibular vein, external carotid artery"
+    },
+    {
+     "front": "Ligament separating parotid from submandibular gland",
+     "back": "Stylomandibular ligament"
+    },
+    {
+     "front": "Parasympathetic pathway to the parotid",
+     "back": "Inferior salivatory nucleus, CN IX, tympanic nerve, lesser petrosal nerve, otic ganglion, auriculotemporal nerve"
+    },
+    {
+     "front": "Why does mumps hurt with chewing?",
+     "back": "The tight capsule is stretched and it is supplied by the great auricular nerve"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 19-year-old squeezes a painful boil beside his nose. Three days later he has fever, a swollen eyelid, bulging of the eye and double vision. Through which route did the infection most likely reach the skull?",
+     "options": [
+      "Emissary veins of the scalp",
+      "Common facial vein to the IJV",
+      "Retromandibular vein to the external jugular vein",
+      "Superficial temporal vein",
+      "Facial vein to the angular and ophthalmic veins"
+     ],
+     "answer": 4,
+     "explanation": "The facial vein connects through the angular and ophthalmic veins to the cavernous sinus without valves, so infection from the danger triangle can cause cavernous sinus thrombosis. The common facial vein drains away from the skull into the IJV."
+    },
+    {
+     "q": "A newborn delivered by vacuum extraction has a firm swelling over the right parietal bone that stops sharply at the sagittal and lambdoid sutures. Where is the blood collected?",
+     "options": [
+      "Between skin and dense connective tissue",
+      "In the loose areolar layer",
+      "Between the pericranium and the bone",
+      "In the epidural space",
+      "Within the galea aponeurotica"
+     ],
+     "answer": 2,
+     "explanation": "A cephalhematoma lies under the pericranium, which is fused at the sutures, so it cannot cross them. A subgaleal bleed in the loose layer spreads freely across sutures."
+    },
+    {
+     "q": "A man has a scalp laceration that gapes widely. The laceration runs across the forehead. Which layer has most likely been cut across?",
+     "options": [
+      "Galea aponeurotica",
+      "Dense connective tissue",
+      "Pericranium",
+      "Skin",
+      "Loose areolar tissue"
+     ],
+     "answer": 0,
+     "explanation": "Scalp wounds only gape when the galea is cut transversely, because the frontal and occipital bellies then pull the edges apart. Skin-only cuts stay closed because the dense layer anchors them."
+    },
+    {
+     "q": "A 40-year-old wakes with the right side of her face drooping. She cannot close her right eye, raise her right eyebrow or whistle, and saliva drips from the right corner of her mouth. Sensation on the face is normal. Which nerve is affected?",
+     "options": [
+      "Trigeminal nerve",
+      "Facial nerve",
+      "Great auricular nerve",
+      "Hypoglossal nerve"
+     ],
+     "answer": 1,
+     "explanation": "CN VII supplies all facial expression muscles, so a lesion gives one-sided paralysis with normal skin sensation (Bell's palsy). The trigeminal nerve is sensory to facial skin and motor to chewing muscles."
+    },
+    {
+     "q": "A 60-year-old woman has brief, electric-shock attacks of pain over her cheek and upper lip, set off by brushing her teeth. Exam is otherwise normal. Which nerve division is most likely involved?",
+     "options": [
+      "Ophthalmic (V1)",
+      "Maxillary (V2)",
+      "Mandibular (V3)",
+      "Great auricular (C2-C3)",
+      "Facial (VII)"
+     ],
+     "answer": 1,
+     "explanation": "Trigeminal neuralgia most often involves V2, which supplies the cheek and upper lip. V1 is the division most often hit by herpes zoster, not neuralgia."
+    },
+    {
+     "q": "A year after a parotidectomy for a benign tumor, a patient notices his cheek in front of the ear turns red and sweaty whenever he eats. Which fibers have regrown abnormally?",
+     "options": [
+      "Sympathetic fibers from the superior cervical ganglion into the parotid",
+      "Chorda tympani fibers into the skin",
+      "Sensory fibers of the great auricular nerve into blood vessels",
+      "Motor fibers of CN VII into sweat glands",
+      "Parasympathetic fibers in the auriculotemporal nerve into sweat glands"
+     ],
+     "answer": 4,
+     "explanation": "In Frey syndrome, cut secretomotor parasympathetic fibers carried by the auriculotemporal nerve reconnect to sympathetic sweat gland pathways, so eating triggers sweating and flushing. CN VII motor fibers supply muscles, not glands, in this region."
+    },
+    {
+     "q": "A child with mumps complains of sharp pain in front of the ear that worsens when chewing. Which nerve carries this pain from the parotid capsule?",
+     "options": [
+      "Auriculotemporal nerve",
+      "Facial nerve",
+      "Great auricular nerve",
+      "Lesser occipital nerve"
+     ],
+     "answer": 2,
+     "explanation": "The great auricular nerve supplies the tough parotid capsule, which is stretched by the swollen gland during chewing. The auriculotemporal nerve carries the secretomotor fibers to the gland substance."
+    },
+    {
+     "q": "A surgeon removing a deep parotid tumor must avoid structures inside the gland. Moving from the lateral surface inward, which structure is met first?",
+     "options": [
+      "Facial nerve branches",
+      "Retromandibular vein",
+      "External carotid artery",
+      "Maxillary artery",
+      "Internal jugular vein"
+     ],
+     "answer": 0,
+     "explanation": "The facial nerve lies most superficial, then the retromandibular vein, with the external carotid deepest. The IJV lies outside the gland, deep to its posteromedial surface."
+    },
+    {
+     "q": "After a scalp injury, a patient develops a boggy swelling over the whole skull and, the next day, bruising of both upper eyelids. In which layer did the bleeding occur?",
+     "options": [
+      "Loose areolar (subaponeurotic) tissue",
+      "Dense connective tissue",
+      "Beneath the pericranium",
+      "Galea aponeurotica"
+     ],
+     "answer": 0,
+     "explanation": "Blood in the loose areolar layer spreads freely and tracks forward under orbicularis oculi into the eyelids. Blood under the pericranium is held by the sutures and does not reach the eyelids."
+    },
+    {
+     "q": "A 70-year-old pipe smoker has an ulcer on the middle of his lower lip that is a squamous cell carcinoma. Which nodes should be examined first?",
+     "options": [
+      "Submandibular nodes",
+      "Submental nodes",
+      "Parotid nodes",
+      "Occipital nodes",
+      "Mastoid nodes"
+     ],
+     "answer": 1,
+     "explanation": "The central lower lip and chin drain to the submental nodes. Lateral parts of the lower lip and the upper lip drain to the submandibular nodes instead."
+    },
+    {
+     "q": "During a facelift, a surgeon cuts a nerve branch emerging from the anterior border of the parotid near the zygomatic arch. Afterward the patient cannot tightly close the eye on that side. Which branch was cut?",
+     "options": [
+      "Cervical branch",
+      "Mandibular branch",
+      "Zygomatic branch",
+      "Posterior auricular branch"
+     ],
+     "answer": 2,
+     "explanation": "The zygomatic branch, with the buccal branch, supplies orbicularis oculi. The cervical branch supplies platysma and the mandibular branch the lower lip and chin."
+    },
+    {
+     "q": "A scalp infection spreads into the dural venous sinuses. Which veins allowed this spread?",
+     "options": [
+      "Diploic veins via the pterygoid plexus",
+      "Superficial temporal veins via the retromandibular vein",
+      "Valveless emissary veins in the loose areolar layer",
+      "Deep facial vein",
+      "Anterior jugular veins"
+     ],
+     "answer": 2,
+     "explanation": "Emissary veins in the subaponeurotic layer connect scalp veins to diploic veins and the dural sinuses, which makes that layer the danger zone. The deep facial vein is the facial, not scalp, route to the pterygoid plexus."
+    }
+   ]
+  },
+  {
+   "id": "hn-temporal-infratemporal-pterygopalatine",
+   "block": "Head and neck",
+   "title": "Temporal, infratemporal and pterygopalatine fossae",
+   "source": "Temporal, infratemporal and pterygopalatine fossae",
+   "points": [
+    "The temporal fossa lies above the zygomatic arch and holds temporalis; the pterion in its floor is where frontal, parietal, temporal and sphenoid bones meet, over the middle meningeal artery.",
+    "The temporal fascia covers temporalis and splits below into two layers on the zygomatic arch, enclosing a fat pad whose loss hollows the temples.",
+    "All four muscles of mastication are supplied by V3: temporalis and masseter mainly close the jaw, lateral pterygoid opens and protrudes it, and medial pterygoid closes and protrudes it.",
+    "The TMJ is a modified hinge synovial joint lined by fibrocartilage, split by a disc into an upper gliding compartment and a lower hinge compartment; it dislocates forward past the articular tubercle.",
+    "The infratemporal fossa lies deep to the ramus below the middle cranial fossa and contains the pterygoid muscles, maxillary artery, pterygoid venous plexus, V3, chorda tympani and the otic ganglion.",
+    "The maxillary artery is divided by lateral pterygoid into three parts of five branches each; the first part gives the middle meningeal artery through foramen spinosum and the inferior alveolar artery.",
+    "The pterygoid venous plexus pumps blood when the mouth opens and connects with the cavernous sinus and the facial vein, so it can carry facial infection into the skull.",
+    "V3 leaves through foramen ovale: the anterior division is mostly motor (plus the buccal nerve) and the posterior division is mostly sensory (auriculotemporal, lingual, inferior alveolar).",
+    "The lingual nerve carries general sensation from the anterior two-thirds of the tongue and the chorda tympani's taste fibers, and is at risk during third molar removal.",
+    "The pterygopalatine fossa links the middle cranial fossa, orbit, nose, palate and infratemporal fossa; its ganglion relays CN VII parasympathetic fibers from the greater petrosal nerve to the lacrimal, nasal and palatal glands."
+   ],
+   "notes": [
+    {
+     "heading": "Temporal fossa and temporal fascia",
+     "text": "- Boundaries: superior temporal line above, zygomatic arch below, zygomatic and frontal bones in front, the temporal line and supramastoid crest behind. Floor is frontal, parietal, temporal and greater wing of sphenoid, which meet at the H-shaped pterion.\n- Zygomatic arch: temporal process of the zygomatic bone in front, zygomatic process of the temporal bone behind.\n- Contents: temporalis; superficial temporal artery (pulse at the temple) and its middle temporal branch; deep temporal arteries (maxillary) and deep temporal nerves (V3); auriculotemporal nerve (V3) to temple and ear skin; zygomaticotemporal nerve (V2) to temple skin, which also carries lacrimal secretomotor fibers.\n- Temporal fascia: dense sheet over temporalis that also gives it attachment. Continuous above with the galea and attached to the superior temporal line. Below, it splits into superficial and deep layers to the outer and inner edges of the zygomatic arch, with a fat pad, the zygomaticotemporal nerve and deep temporal artery branches between them. Superficial temporal vessels and the auriculotemporal nerve cross its surface.\n- Hollowing of the temples: loss of that fat pad from poor blood flow or denervation; a cosmetic concern in young patients."
+    },
+    {
+     "heading": "Muscles of mastication and the TMJ",
+     "text": "All four are supplied by V3.\n- Temporalis: from the temporal fossa and fascia to the coronoid process; elevates and retracts the mandible (posterior fibers retract). Deep temporal nerves.\n- Masseter: from the zygomatic arch to the lateral ramus; elevates and protrudes. Masseteric nerve. Spasm causes lockjaw.\n- Lateral pterygoid: upper head from the infratemporal crest of the greater wing to the TMJ capsule and disc; lower head from the lateral surface of the lateral pterygoid plate to the pterygoid fovea of the condylar neck. Protrudes, depresses and moves the jaw side to side.\n- Medial pterygoid: superficial head from the maxillary tuberosity, deep head from the medial surface of the lateral pterygoid plate, to the medial ramus. Elevates, protrudes and moves side to side. With masseter it forms a sling around the ramus. Supplied from the main trunk of V3.\n- Lateral pterygoid as a landmark: deep temporal and masseteric nerves leave its upper border; lingual and inferior alveolar nerves its lower border; the buccal nerve and maxillary artery pass between its heads.\n- TMJ: synovial modified hinge between the condyle and the mandibular fossa and articular tubercle. Surfaces are fibrocartilage, not hyaline. A disc (thick rim, thin center) attached to the capsule and to lateral pterygoid splits it into an upper compartment (gliding: protrusion, retraction, side to side) and a lower compartment (hinge: opening and closing).\n- Supports: articular eminence limits forward glide; lax but strong capsule; lateral ligament (prevents posterior dislocation), sphenomandibular ligament, stylomandibular ligament.\n- Dislocation: yawning or a big bite with strong lateral pterygoid pull can push the condyle in front of the articular tubercle, leaving the mouth stuck open. A side blow to the open jaw dislocates the struck side. Surgery here must protect CN VII branches and the auriculotemporal articular branches; injury to the latter with capsule and lateral ligament tears leaves the joint lax."
+    },
+    {
+     "heading": "Infratemporal fossa, maxillary artery and pterygoid plexus",
+     "text": "- Boundaries: ramus laterally; lateral pterygoid plate and pharynx medially; back of the maxilla in front; tympanic plate, mastoid and styloid behind; roof is the greater wing of the sphenoid with foramen ovale and spinosum; no floor, continuous with neck spaces.\n- Connections: middle cranial fossa (foramen ovale), temporal fossa (under the arch), pterygopalatine fossa (pterygomaxillary fissure), orbit (inferior orbital fissure), neck.\n- Contents: temporalis tendon, both pterygoids, sphenomandibular ligament, maxillary artery, pterygoid plexus, V3, chorda tympani, lesser petrosal nerve and otic ganglion.\n- Maxillary artery: larger terminal branch of the external carotid, begins in the parotid, passes forward between the mandibular neck and sphenomandibular ligament, crosses lateral pterygoid and enters the pterygopalatine fossa via the pterygomaxillary fissure. Parts 1 and 3 send branches through bony openings; part 2 does not.\n- Part 1: middle meningeal (foramen spinosum, divides behind the pterion), accessory meningeal (foramen ovale, main supply of the trigeminal ganglion), inferior alveolar (mandibular canal to lower teeth, exits as mental), deep auricular and anterior tympanic (squamotympanic fissure; ear canal, eardrum, TMJ).\n- Part 2: deep temporal, masseteric, two pterygoid, buccal arteries to the chewing muscles and cheek.\n- Part 3: posterior superior alveolar, infraorbital, descending palatine (greater and lesser palatine), pharyngeal, artery of the pterygoid canal, sphenopalatine.\n- Pterygoid plexus: small veins around lateral pterygoid matching the arterial branches; drains to the short maxillary vein, which joins the superficial temporal vein to form the retromandibular vein. Links to the cavernous sinus (inferior ophthalmic vein, emissary vein through foramen ovale) and to the facial vein (deep facial vein). Acts as a pump driven by lateral pterygoid during mouth opening."
+    },
+    {
+     "heading": "Mandibular nerve, otic ganglion and chorda tympani",
+     "text": "- V3 is the largest trigeminal division; leaves via foramen ovale; short trunk between lateral pterygoid and tensor veli palatini.\n- Trunk branches: nerve to medial pterygoid (also tensor veli palatini and tensor tympani); nervus spinosus (sensory to middle cranial fossa dura).\n- Anterior division (mostly motor): masseteric, nerve to lateral pterygoid, deep temporal, and the sensory buccal nerve to cheek skin and mucosa.\n- Posterior division (mostly sensory): auriculotemporal (two roots around the middle meningeal artery; temple and ear skin; carries otic ganglion fibers to the parotid); lingual (general sensation to anterior two-thirds of the tongue; carries chorda tympani taste fibers); inferior alveolar (gives the nerve to mylohyoid before the mandibular foramen, then supplies lower teeth and exits as the mental nerve).\n- Mandibular nerve block near foramen ovale numbs auriculotemporal, inferior alveolar, lingual and buccal territories. Inferior alveolar block at the mandibular foramen numbs lower teeth to the midline plus lower lip, gingiva and chin skin via the mental nerve.\n- Lingual nerve injury, most often in third molar extraction, causes numbness or tingling and sometimes taste change on the front of the tongue, with tongue biting.\n- Otic ganglion: just below foramen ovale, lateral to the auditory tube, medial to the V3 trunk, in front of the middle meningeal artery. Preganglionic fibers from CN IX via the lesser petrosal nerve synapse here; postganglionic fibers ride the auriculotemporal nerve to the parotid.\n- Chorda tympani: CN VII taste fibers for the anterior two-thirds of the tongue, joining the lingual nerve in the infratemporal fossa."
+    },
+    {
+     "heading": "Pterygopalatine fossa and ganglion",
+     "text": "- Teardrop-shaped space behind the orbital apex, tip pointing to the palate; a crossroads between orbit, nose, nasopharynx, mouth and infratemporal fossa.\n- Walls: back of the maxilla in front; pterygoid process behind; perpendicular plate of palatine bone medially; open laterally (pterygomaxillary fissure); greater wing of sphenoid above.\n- Openings: foramen rotundum (V2, from middle cranial fossa); pterygoid canal (nerve and vessels of the pterygoid canal, from foramen lacerum region); inferior orbital fissure (infraorbital vessels, zygomatic and orbital branches of V2); pharyngeal canal (pharyngeal branches); greater and lesser palatine canals (descending palatine vessels, palatine nerves); sphenopalatine foramen (sphenopalatine vessels, nasopalatine nerve); pterygomaxillary fissure (maxillary artery, posterior superior alveolar nerve).\n- Contents: third part of the maxillary artery and veins, V2 and the pterygopalatine ganglion.\n- V2: purely sensory; enters by foramen rotundum, crosses the fossa, enters the orbit floor through the inferior orbital fissure and exits the infraorbital foramen as the infraorbital nerve. Branches in the fossa: zygomatic (zygomaticofacial, zygomaticotemporal), posterior superior alveolar, two ganglionic branches. Outside: infraorbital, middle and anterior superior alveolar.\n- Pterygopalatine (sphenopalatine, Meckel) ganglion: largest head parasympathetic ganglion, hanging from V2. Preganglionic parasympathetic fibers arrive from CN VII via the greater petrosal nerve and synapse here. Sympathetic postganglionic fibers (deep petrosal, from the superior cervical ganglion) and V2 sensory fibers pass through without synapsing. Branches: greater and lesser palatine, nasal branches, nasopalatine, pharyngeal and orbital.\n- Hay fever (allergic rhinitis): congestion, runny nose, sneezing, itchy watery eyes; these gland responses are driven through this ganglion's targets."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Bones meeting at the pterion",
+     "back": "Frontal, parietal, squamous temporal and greater wing of sphenoid"
+    },
+    {
+     "front": "Inferior attachment of the temporal fascia",
+     "back": "Splits into two layers to the outer and inner margins of the zygomatic arch, enclosing a fat pad"
+    },
+    {
+     "front": "Cause of hollow temples",
+     "back": "Atrophy of the fat pad between the layers of temporal fascia"
+    },
+    {
+     "front": "Nerve supply of all muscles of mastication",
+     "back": "Mandibular division of CN V (V3)"
+    },
+    {
+     "front": "Insertion and actions of temporalis",
+     "back": "Coronoid process; elevates and retracts the mandible"
+    },
+    {
+     "front": "Main muscle that opens and protrudes the jaw",
+     "back": "Lateral pterygoid"
+    },
+    {
+     "front": "Insertions of the two heads of lateral pterygoid",
+     "back": "Upper head into the TMJ capsule and disc; lower head into the pterygoid fovea of the condylar neck"
+    },
+    {
+     "front": "Origins of medial pterygoid",
+     "back": "Superficial head from the maxillary tuberosity; deep head from the medial surface of the lateral pterygoid plate"
+    },
+    {
+     "front": "Type of cartilage on TMJ articular surfaces",
+     "back": "Fibrocartilage (no hyaline cartilage)"
+    },
+    {
+     "front": "Movements in the upper vs lower TMJ compartment",
+     "back": "Upper: gliding (protrusion, retraction, side to side). Lower: hinge (opening and closing)"
+    },
+    {
+     "front": "Ligament that prevents posterior TMJ dislocation",
+     "back": "Lateral (temporomandibular) ligament"
+    },
+    {
+     "front": "Direction of usual TMJ dislocation",
+     "back": "Anterior, with the condyle in front of the articular tubercle"
+    },
+    {
+     "front": "Roof of the infratemporal fossa and its foramina",
+     "back": "Greater wing of sphenoid with foramen ovale and foramen spinosum"
+    },
+    {
+     "front": "Middle meningeal artery: origin and foramen",
+     "back": "First part of the maxillary artery; foramen spinosum"
+    },
+    {
+     "front": "Main arterial supply of the trigeminal ganglion",
+     "back": "Accessory meningeal artery (through foramen ovale)"
+    },
+    {
+     "front": "Which maxillary artery part has branches that enter no bony foramina?",
+     "back": "Second (pterygoid) part, supplying chewing muscles and buccal area"
+    },
+    {
+     "front": "Drainage of the pterygoid venous plexus",
+     "back": "Maxillary vein, which joins the superficial temporal vein to form the retromandibular vein"
+    },
+    {
+     "front": "Connections of the pterygoid plexus to the cavernous sinus",
+     "back": "Inferior ophthalmic vein and an emissary vein through foramen ovale"
+    },
+    {
+     "front": "Only sensory branch of the anterior division of V3",
+     "back": "Buccal nerve"
+    },
+    {
+     "front": "Nerve that branches off the inferior alveolar before the mandibular foramen",
+     "back": "Nerve to mylohyoid (motor to mylohyoid and anterior digastric)"
+    },
+    {
+     "front": "Nerve that hitchhikes on the lingual nerve",
+     "back": "Chorda tympani (taste, anterior two-thirds of tongue)"
+    },
+    {
+     "front": "Preganglionic input to the otic ganglion",
+     "back": "Lesser petrosal nerve from CN IX"
+    },
+    {
+     "front": "Foramen linking the pterygopalatine fossa to the nasal cavity",
+     "back": "Sphenopalatine foramen"
+    },
+    {
+     "front": "Opening transmitting V2 into the pterygopalatine fossa",
+     "back": "Foramen rotundum"
+    },
+    {
+     "front": "Preganglionic input to the pterygopalatine ganglion",
+     "back": "Greater petrosal nerve (CN VII); deep petrosal sympathetic fibers pass through without synapsing"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 25-year-old woman yawns widely and cannot close her mouth. Her jaw is fixed open and there is a hollow in front of each ear. Which muscle's excessive contraction most likely caused this?",
+     "options": [
+      "Lateral pterygoid",
+      "Masseter",
+      "Temporalis",
+      "Medial pterygoid",
+      "Anterior belly of digastric"
+     ],
+     "answer": 0,
+     "explanation": "Lateral pterygoid pulls the condyle and disc forward; overaction during a wide yawn can carry the condyle in front of the articular tubercle. Temporalis retracts the jaw and would resist this."
+    },
+    {
+     "q": "After removal of an impacted lower third molar, a patient reports numbness and loss of taste over the front of the tongue on that side, but the lower teeth and lip feel normal. Which nerve was injured?",
+     "options": [
+      "Lingual nerve",
+      "Inferior alveolar nerve",
+      "Buccal nerve",
+      "Hypoglossal nerve"
+     ],
+     "answer": 0,
+     "explanation": "The lingual nerve lies close to the third molar and carries both general sensation and chorda tympani taste fibers for the anterior tongue. Inferior alveolar injury would numb the lower teeth, lip and chin."
+    },
+    {
+     "q": "A dentist gives an inferior alveolar nerve block at the mandibular foramen. Besides the lower teeth to the midline, which area should also become numb?",
+     "options": [
+      "Skin of the temple",
+      "Skin of the lower lip and chin",
+      "Mucosa of the hard palate",
+      "Anterior two-thirds of the tongue only",
+      "Skin over the angle of the mandible"
+     ],
+     "answer": 1,
+     "explanation": "The mental branch of the inferior alveolar nerve supplies the lower lip and chin. The angle of the mandible is supplied by the great auricular nerve, not V3."
+    },
+    {
+     "q": "A man is struck on the side of the head in a bar fight. He has a lucid interval, then becomes drowsy. CT shows a lens-shaped extradural bleed under the pterion. The torn artery entered the skull through which opening and is a branch of which vessel?",
+     "options": [
+      "Foramen ovale; accessory meningeal from the maxillary artery",
+      "Carotid canal; internal carotid artery",
+      "Foramen rotundum; artery of the pterygoid canal",
+      "Foramen spinosum; superficial temporal artery",
+      "Foramen spinosum; middle meningeal from the maxillary artery"
+     ],
+     "answer": 4,
+     "explanation": "The middle meningeal artery leaves the first part of the maxillary artery, passes through foramen spinosum and runs deep to the pterion. The accessory meningeal uses foramen ovale and mainly feeds the trigeminal ganglion."
+    },
+    {
+     "q": "A patient with a lesion of the greater petrosal nerve would most likely show which finding on the same side?",
+     "options": [
+      "Dry mouth from loss of parotid secretion",
+      "Loss of taste on the anterior tongue",
+      "Dry eye from loss of lacrimal secretion",
+      "Paralysis of the muscles of mastication",
+      "Numbness of the cheek"
+     ],
+     "answer": 2,
+     "explanation": "The greater petrosal nerve carries CN VII parasympathetic fibers to the pterygopalatine ganglion, which supplies the lacrimal gland via V2 branches. Parotid secretion comes from CN IX through the otic ganglion."
+    },
+    {
+     "q": "A tumor at foramen ovale compresses the mandibular nerve just below the skull. Which deficit is expected on the same side?",
+     "options": [
+      "Weak jaw closing with the jaw deviating toward the lesion on opening",
+      "Inability to close the eye",
+      "Loss of cheek sensation over the maxilla",
+      "Loss of taste on the posterior tongue",
+      "Dry eye"
+     ],
+     "answer": 0,
+     "explanation": "V3 supplies all chewing muscles; when one lateral pterygoid is weak, the jaw swings toward the weak side on opening. Cheek sensation over the maxilla is V2, which exits through foramen rotundum."
+    },
+    {
+     "q": "A patient has an infected tooth socket in the upper jaw. Days later he develops signs of cavernous sinus thrombosis. Which venous pathway most likely carried the infection?",
+     "options": [
+      "Superficial temporal vein to the diploic veins",
+      "External jugular vein to the subclavian vein",
+      "Retromandibular vein to the IJV",
+      "Pterygoid plexus to the inferior ophthalmic vein or an emissary vein through foramen ovale",
+      "Anterior jugular vein to the jugular arch"
+     ],
+     "answer": 3,
+     "explanation": "The pterygoid plexus drains deep facial structures and connects to the cavernous sinus through the inferior ophthalmic vein and emissary veins in foramen ovale. The retromandibular and IJV route drains away from the skull."
+    },
+    {
+     "q": "During surgery on the infratemporal fossa, the surgeon finds a nerve emerging between the two heads of lateral pterygoid. Cutting it would cause which deficit?",
+     "options": [
+      "Weak masseter",
+      "Numbness of the skin and mucosa of the cheek",
+      "Loss of taste on the anterior tongue",
+      "Numbness of the lower teeth",
+      "Weak temporalis"
+     ],
+     "answer": 1,
+     "explanation": "The buccal nerve passes between the heads of lateral pterygoid and is sensory to the cheek. The masseteric and deep temporal nerves emerge above the muscle, not between its heads."
+    },
+    {
+     "q": "After TMJ surgery through a preauricular incision, a patient's joint feels loose and unstable, and the capsule and lateral ligament had been torn. Which nerve's articular branches are most likely damaged as well?",
+     "options": [
+      "Facial nerve",
+      "Auriculotemporal nerve",
+      "Great auricular nerve",
+      "Buccal nerve"
+     ],
+     "answer": 1,
+     "explanation": "The auriculotemporal nerve sends articular branches into the back of the TMJ; their injury with capsule damage leaves the joint lax. Facial nerve branches cross superficially and cause weakness, not joint instability."
+    },
+    {
+     "q": "Severe allergic rhinitis is treated by blocking the ganglion that sends secretomotor fibers to nasal, palatal and lacrimal glands. Which fossa contains this ganglion?",
+     "options": [
+      "Infratemporal fossa",
+      "Temporal fossa",
+      "Pterygopalatine fossa",
+      "Middle cranial fossa",
+      "Submandibular fossa"
+     ],
+     "answer": 2,
+     "explanation": "The pterygopalatine ganglion lies in the pterygopalatine fossa near the sphenopalatine foramen. The otic ganglion, in the infratemporal fossa, serves the parotid instead."
+    },
+    {
+     "q": "A young patient has noticeable hollowing of both temples after a vascular procedure. Which structure has most likely atrophied?",
+     "options": [
+      "Temporalis muscle fibers",
+      "Galea aponeurotica",
+      "Superficial temporal artery",
+      "Fat pad between the layers of temporal fascia"
+     ],
+     "answer": 3,
+     "explanation": "Loss of the fat pad between the superficial and deep laminae of temporal fascia, from ischemia or denervation, hollows the temple. The galea is a flat tendon sheet and does not create temple contour."
+    },
+    {
+     "q": "A man with a long-standing habit of clenching develops jaw spasm and cannot open his mouth (lockjaw). Which muscle is most associated with this and what is its nerve?",
+     "options": [
+      "Medial pterygoid; nerve to mylohyoid",
+      "Lateral pterygoid; branch from the posterior division of V3",
+      "Buccinator; buccal branch of CN VII",
+      "Masseter; masseteric nerve from the anterior division of V3",
+      "Temporalis; zygomaticotemporal nerve"
+     ],
+     "answer": 3,
+     "explanation": "Masseter spasm holds the jaw shut and is supplied by the masseteric nerve from the anterior division of V3. Buccinator is a CN VII muscle and does not close the jaw."
+    }
+   ]
+  },
+  {
+   "id": "hn-skull-cervical-cranial-nerves",
+   "block": "Head and neck",
+   "title": "Skull, cervical vertebrae and cranial nerves",
+   "source": "Skull, cervical vertebrae and cranial nerves",
+   "points": [
+    "The skull splits into a neurocranium of 8 bones that houses the brain and a viscerocranium of 14 irregular bones that forms the face and jaws.",
+    "Cranial sutures are fibrous joints unique to the skull; they let the fetal skull mold during birth, hold bones together, serve as growth sites and absorb stress.",
+    "The skull base has cartilaginous joints (spheno-ethmoidal and spheno-occipital) that ossify in young adulthood, and the TMJ is the skull's only synovial, freely movable joint.",
+    "The anterior fontanelle (bregma in the infant) sits where the coronal and sagittal sutures meet and is the last to close, at about 18 months; fontanelles reflect growth, hydration and intracranial pressure.",
+    "The pterion, where frontal, parietal, sphenoid and temporal bones meet, is the thinnest part of the skull and overlies the anterior branch of the middle meningeal artery.",
+    "In anatomical position the skull sits in the Frankfort plane: the lower orbital rim level with the top of the external acoustic meatus.",
+    "Middle cranial fossa openings: optic canal (CN II, ophthalmic artery), superior orbital fissure (III, IV, V1, VI), foramen rotundum (V2), foramen ovale (V3), foramen spinosum (middle meningeal artery).",
+    "Posterior fossa openings: foramen magnum (medulla/spinal cord, vertebral arteries, spinal root of XI), jugular foramen (IX, X, XI, internal jugular vein), hypoglossal canal (XII); CN VII leaves the skull at the stylomastoid foramen.",
+    "Typical cervical vertebrae have transverse foramina and small bifid spines; the atlas lacks a body and spine, the axis carries the dens, and C7 has a long non-bifid spine.",
+    "Cranial nerves group into somatic motor to myotome muscles (III, IV, VI, XII), pharyngeal arch nerves (V, VII, IX, X, XI) and special sense nerves (I, II, VIII)."
+   ],
+   "notes": [
+    {
+     "heading": "Skull divisions and joints",
+     "text": "Neurocranium (8 bones): frontal, occipital, sphenoid, ethmoid (unpaired); parietal and temporal (paired). It has a roof (calvaria) and a floor (cranial base). It protects the brain and meninges, gives passage to nerves and vessels, and can deform and recover at birth.\n\nViscerocranium (14 bones): mandible and vomer (unpaired); maxilla, zygomatic, nasal, lacrimal, palatine and inferior concha (paired). It protects special sense organs, anchors facial and chewing muscles, carries the TMJ and protects facial neurovasculature.\n\nJoint types:\n- Sutures (fibrous): serrate (sagittal), denticulate (lambdoid), plane (between palatine bones)\n- Synchondroses (primary cartilaginous) of the base: spheno-ethmoidal and spheno-occipital, ossify about age 16 to 30\n- Synovial: the TMJ, between the mandibular head and the mandibular fossa of the temporal squama"
+    },
+    {
+     "heading": "Calvaria, fontanelles and bone structure",
+     "text": "Calvaria = frontal, two parietals, occipital. Coronal suture runs across, sagittal runs in the midline, lambdoid is an inverted Y at the back.\n\nSix fontanelles at birth: anterior, posterior, paired sphenoidal and paired mastoid. The anterior (diamond shaped, coronal-sagittal junction) closes last at about 18 months; the posterior (triangular, sagittal-lambdoid junction) closes much earlier.\n\nSkull bones are diploic: outer and inner tables of compact bone with spongy bone between. Pneumatic bones (frontal, ethmoid, sphenoid, maxilla, temporal mastoid) hold air spaces that lighten the skull and add vocal resonance.\n\nThe metopic (frontal) suture usually fuses in early childhood but can persist and be mistaken for a fracture."
+    },
+    {
+     "heading": "The normas",
+     "text": "- Verticalis (from above): calvarial bones, coronal, sagittal and lambdoid sutures; vertex at the middle of the sagittal suture\n- Occipitalis (from behind): external occipital protuberance (nuchal ligament), superior nuchal line (trapezius, SCM), inferior nuchal line, mastoid foramen for an emissary vein\n- Lateralis (side): pterion, zygomatic arch (temporal process of zygomatic + zygomatic process of temporal), temporal fossa above and infratemporal fossa below the arch, mandibular ramus with condylar and coronoid processes\n- Frontalis (front): orbits and pear-shaped nasal aperture; supraorbital (V1), infraorbital (V2) and mental (V3) foramina\n- Basalis (from below): hard palate (maxilla palatine processes in front 2/3, palatine bones behind), incisive and palatine foramina, foramen ovale, spinosum, lacerum, carotid canal, jugular foramen, stylomastoid foramen, occipital condyles, foramen magnum, mastoid notch (posterior digastric)"
+    },
+    {
+     "heading": "Cranial fossae",
+     "text": "Anterior fossa: frontal lobes. Orbital plates of frontal bone, cribriform plate of ethmoid, lesser wings of sphenoid. Crista galli anchors the falx cerebri; cribriform plate transmits olfactory nerves.\n\nMiddle fossa: butterfly shaped, holds the temporal lobes. Lesser wings in front, petrous ridge behind, sella turcica (pituitary) in the center. Openings: optic canal, superior orbital fissure, foramen rotundum, ovale, spinosum.\n\nPosterior fossa: largest; holds cerebellum and brainstem, which rests on the clivus. Grooves for transverse sinuses and the confluence. Openings: foramen magnum, jugular foramen, hypoglossal canal, internal acoustic meatus."
+    },
+    {
+     "heading": "Cervical vertebrae and cranial nerves",
+     "text": "Atlas (C1): no body, no spine, anterior and posterior arches, lateral masses. Upper facets form the atlanto-occipital joint (nodding, flexion and extension). Axis (C2): dens projects up from the body; the atlanto-axial joints (three synovial joints) allow head rotation, held by the cruciate, alar and apical ligaments. C7 (vertebra prominens): long non-bifid spine.\n\nCranial nerve origins: I and II forebrain; III and IV midbrain; V to VIII pons; IX to XII medulla.\n\nModality highlights:\n- Pure sensory: I, II, VIII\n- Pure motor: IV (superior oblique), VI (lateral rectus), XII (tongue), XI (SCM and trapezius)\n- Mixed with autonomic: III, VII, IX, X\n- V is sensory to the face and scalp and motor to chewing muscles; X is the longest and reaches thorax and abdomen"
+    }
+   ],
+   "cards": [
+    {
+     "front": "How many bones form the neurocranium and the viscerocranium?",
+     "back": "Neurocranium 8, viscerocranium 14."
+    },
+    {
+     "front": "Unpaired bones of the neurocranium",
+     "back": "Frontal, occipital, sphenoid and ethmoid."
+    },
+    {
+     "front": "Only synovial joint of the skull",
+     "back": "Temporomandibular joint (mandibular head with the mandibular fossa of the temporal bone)."
+    },
+    {
+     "front": "Two synchondroses of the skull base",
+     "back": "Spheno-ethmoidal and spheno-occipital; they ossify roughly between ages 16 and 30."
+    },
+    {
+     "front": "Four functions of cranial sutures",
+     "back": "Allow molding at birth, unite bones, act as growth sites and absorb mechanical stress."
+    },
+    {
+     "front": "Location and closure of the anterior fontanelle",
+     "back": "Junction of coronal and sagittal sutures; last to close, at about 18 months."
+    },
+    {
+     "front": "Three things fontanelles tell a clinician",
+     "back": "Calvarial growth, hydration state and intracranial pressure."
+    },
+    {
+     "front": "What is diploe?",
+     "back": "Spongy bone sandwiched between outer and inner tables of compact skull bone."
+    },
+    {
+     "front": "Define the Frankfort plane",
+     "back": "Horizontal plane through the inferior orbital margin and the superior margin of the external acoustic meatus."
+    },
+    {
+     "front": "Bones meeting at the pterion and its clinical risk",
+     "back": "Frontal, parietal, sphenoid, temporal; thin spot over the anterior middle meningeal artery (epidural bleed)."
+    },
+    {
+     "front": "Superior nuchal line attachments",
+     "back": "Trapezius and sternocleidomastoid."
+    },
+    {
+     "front": "Parts of the zygomatic arch",
+     "back": "Zygomatic process of the temporal bone plus temporal process of the zygomatic bone."
+    },
+    {
+     "front": "Foramina on the front of the face and their nerves",
+     "back": "Supraorbital (V1), infraorbital (V2), mental (V3)."
+    },
+    {
+     "front": "Structures through the superior orbital fissure",
+     "back": "CN III, IV, VI and the ophthalmic division V1."
+    },
+    {
+     "front": "Foramen rotundum vs foramen ovale",
+     "back": "Rotundum: maxillary nerve V2. Ovale: mandibular nerve V3."
+    },
+    {
+     "front": "Foramen spinosum transmits",
+     "back": "Middle meningeal artery."
+    },
+    {
+     "front": "Contents of the jugular foramen",
+     "back": "CN IX, X, XI and the internal jugular vein."
+    },
+    {
+     "front": "Exit of the facial nerve from the skull base",
+     "back": "Stylomastoid foramen."
+    },
+    {
+     "front": "Contents of the foramen magnum",
+     "back": "Medulla/spinal cord and meninges, vertebral arteries, spinal root of CN XI."
+    },
+    {
+     "front": "Crista galli function",
+     "back": "Anchors the falx cerebri in the anterior cranial fossa."
+    },
+    {
+     "front": "Sella turcica holds",
+     "back": "The pituitary (hypophysis); it sits in the middle cranial fossa on the sphenoid body."
+    },
+    {
+     "front": "Distinguishing features of typical cervical vertebrae",
+     "back": "Transverse foramina, small bifid spines, wide small bodies, large triangular vertebral foramen."
+    },
+    {
+     "front": "Atlanto-occipital vs atlanto-axial joint movement",
+     "back": "Atlanto-occipital: nodding (yes). Atlanto-axial: rotation (no)."
+    },
+    {
+     "front": "Cranial nerves supplying myotome-derived muscles",
+     "back": "III, IV, VI and XII."
+    },
+    {
+     "front": "Brainstem level of origin for CN V to VIII",
+     "back": "Pons."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 24-year-old man is struck on the side of the head with a baseball bat just above the zygomatic arch. He is lucid briefly, then becomes drowsy with a dilating pupil. CT shows a lens-shaped hyperdense collection. Which vessel is most likely torn?",
+     "options": [
+      "Superior sagittal sinus",
+      "Anterior branch of the middle meningeal artery",
+      "Bridging cerebral veins",
+      "Internal carotid artery",
+      "Superficial temporal artery"
+     ],
+     "answer": 1,
+     "explanation": "The pterion is thin bone overlying the anterior branch of the middle meningeal artery, and its tear gives an epidural hematoma. Bridging veins cause a crescent-shaped subdural bleed instead."
+    },
+    {
+     "q": "A 9-month-old is brought in after several days of vomiting and diarrhea. On exam the soft spot at the junction of the coronal and sagittal sutures is depressed. Which finding does this best indicate?",
+     "options": [
+      "Raised intracranial pressure",
+      "Premature sagittal suture fusion",
+      "Hydrocephalus",
+      "Normal closure of the posterior fontanelle",
+      "Dehydration"
+     ],
+     "answer": 4,
+     "explanation": "A sunken anterior fontanelle points to fluid loss. A bulging fontanelle, not a sunken one, would suggest raised pressure or hydrocephalus."
+    },
+    {
+     "q": "After a basal skull fracture, a patient cannot shrug the right shoulder, has a weak voice and lacks a gag reflex on the right. The tongue protrudes in the midline. Which opening is most likely involved?",
+     "options": [
+      "Hypoglossal canal",
+      "Foramen ovale",
+      "Jugular foramen",
+      "Stylomastoid foramen",
+      "Foramen magnum"
+     ],
+     "answer": 2,
+     "explanation": "IX, X and XI exit together through the jugular foramen, explaining gag, voice and trapezius weakness. A normal tongue shows the hypoglossal canal (XII) is spared."
+    },
+    {
+     "q": "A pituitary tumor erodes laterally into a skull opening between the lesser and greater wings of the sphenoid. Which nerve group is at greatest risk?",
+     "options": [
+      "CN III, IV, V1 and VI",
+      "CN II and the ophthalmic artery",
+      "CN V2 only",
+      "CN V3 and the lesser petrosal nerve",
+      "CN VII and VIII"
+     ],
+     "answer": 0,
+     "explanation": "The superior orbital fissure lies between the sphenoid wings and carries III, IV, V1 and VI. The optic canal, carrying CN II, passes through the lesser wing instead."
+    },
+    {
+     "q": "A patient has numbness of the lower lip and chin after a dental procedure near the premolars. Which foramen transmits the affected nerve onto the face?",
+     "options": [
+      "Infraorbital foramen",
+      "Supraorbital foramen",
+      "Zygomaticofacial foramen",
+      "Mental foramen",
+      "Incisive foramen"
+     ],
+     "answer": 3,
+     "explanation": "The mental nerve, a terminal branch of V3, exits the mandible at the mental foramen. The infraorbital foramen carries V2 fibers to the upper lip and cheek."
+    },
+    {
+     "q": "A child falls and fractures the cribriform plate. Which deficit is most expected?",
+     "options": [
+      "Loss of vision",
+      "Loss of smell",
+      "Loss of facial sensation",
+      "Loss of taste on the anterior tongue",
+      "Hearing loss"
+     ],
+     "answer": 1,
+     "explanation": "Olfactory nerve fibers pass through the cribriform plate of the ethmoid. Vision depends on CN II through the optic canal, which is not in the cribriform plate."
+    },
+    {
+     "q": "A whiplash injury damages the ligaments that hold the dens against the atlas. Which head movement is most affected?",
+     "options": [
+      "Nodding the head yes",
+      "Lateral flexion of the neck",
+      "Protruding the jaw",
+      "Extension of the lower neck",
+      "Rotating the head side to side"
+     ],
+     "answer": 4,
+     "explanation": "The atlanto-axial joints, stabilized by the cruciate and alar ligaments around the dens, allow rotation. Nodding mainly happens at the atlanto-occipital joint."
+    },
+    {
+     "q": "A student palpates the most prominent spinous process at the base of the posterior neck. Which feature distinguishes this vertebra from the typical cervical vertebrae above it?",
+     "options": [
+      "It has no body",
+      "It has a dens",
+      "Its spinous process is long and not bifid",
+      "It lacks transverse processes",
+      "It articulates with the occipital condyles"
+     ],
+     "answer": 2,
+     "explanation": "C7, the vertebra prominens, has a long non-bifid spine. Absence of a body describes the atlas, and the dens belongs to the axis."
+    },
+    {
+     "q": "During a craniotomy the surgeon notes the structure that anchors the anterior end of the falx cerebri. To which bone does it belong?",
+     "options": [
+      "Ethmoid",
+      "Sphenoid",
+      "Frontal",
+      "Occipital",
+      "Temporal"
+     ],
+     "answer": 0,
+     "explanation": "The crista galli projects up from the ethmoid's cribriform plate and anchors the falx cerebri. The sphenoid forms the sella and wings, not the crista."
+    },
+    {
+     "q": "A tumor at the skull base causes weakness of chewing on one side and numbness of the lower jaw. Which nerve and opening are most likely involved?",
+     "options": [
+      "CN V2 through foramen rotundum",
+      "CN IX through the jugular foramen",
+      "CN VII through the stylomastoid foramen",
+      "CN V3 through foramen ovale",
+      "CN XII through the hypoglossal canal"
+     ],
+     "answer": 3,
+     "explanation": "V3 leaves through the foramen ovale and is motor to the chewing muscles. V2 through foramen rotundum is purely sensory."
+    },
+    {
+     "q": "Which group lists only cranial nerves classed as nerves of the pharyngeal arches?",
+     "options": [
+      "III, IV, VI, XII",
+      "V, VII, IX, X, XI",
+      "I, II, VIII",
+      "II, III, V, VII",
+      "IV, VI, IX, XII"
+     ],
+     "answer": 1,
+     "explanation": "Arch-derived muscles of chewing, facial expression, pharynx and larynx are supplied by V, VII, IX, X and XI. III, IV, VI and XII supply myotome-derived eye and tongue muscles."
+    }
+   ]
+  },
+  {
+   "id": "hn-head-and-neck",
+   "block": "Head and neck",
+   "title": "Head and neck clinical review",
+   "source": "Head and neck clinical review",
+   "points": [
+    "CN III injury leaves the eye down and out with complete ptosis and a dilated pupil; CN IV injury causes trouble looking down and in (worse going downstairs); CN VI injury blocks abduction and is the first nerve hit by an internal carotid aneurysm in the cavernous sinus.",
+    "Horner syndrome (loss of cervical sympathetics, e.g. superior cervical ganglion or a Pancoast tumor) gives partial ptosis from a paralyzed superior tarsal muscle, miosis and facial anhidrosis.",
+    "The recurrent laryngeal nerve, close to the inferior thyroid artery, is the nerve most at risk in thyroidectomy and its injury causes hoarseness; the external laryngeal nerve travels with the superior thyroid artery and supplies cricothyroid.",
+    "The internal laryngeal nerve carries sensation above the vocal folds (cough reflex afferent); the posterior cricoarytenoid is the only muscle that abducts the vocal folds.",
+    "Gag reflex: afferent CN IX, efferent CN X; a vagus lesion makes the uvula deviate away from the injured side, while a hypoglossal lesion makes the protruded tongue deviate toward it.",
+    "Facial nerve palsy paralyzes facial expression muscles; buccinator paralysis lets food collect in the vestibule, and stapedius loss causes hyperacusis.",
+    "Parasympathetic pathways: superior salivatory nucleus (VII) to pterygopalatine ganglion for lacrimal glands and submandibular ganglion for submandibular and sublingual glands; inferior salivatory nucleus (IX) via the lesser petrosal nerve to the otic ganglion for the parotid.",
+    "The loose areolar layer of the scalp is the danger zone because emissary veins can carry infection into the skull; the facial danger triangle drains via the angular and ophthalmic veins to the cavernous sinus.",
+    "Epidural hematoma comes from the middle meningeal artery near the pterion; subdural hematoma from torn bridging veins; a ruptured berry aneurysm bleeds into the subarachnoid space and puts blood in the CSF.",
+    "Orbital floor blowout fractures herniate tissue into the maxillary sinus, can trap the inferior rectus and inferior oblique, and may injure the infraorbital nerve."
+   ],
+   "notes": [
+    {
+     "heading": "Eye movements and the orbit",
+     "text": "- CN III: superior, inferior and medial recti, inferior oblique, levator palpebrae, pupil constriction. Lesion = down and out, full ptosis, dilated pupil\n- CN IV: superior oblique, depresses the adducted eye. Lesion = vertical diplopia going downstairs\n- CN VI: lateral rectus. Lies right beside the internal carotid in the cavernous sinus, so it is affected first by an aneurysm there\n- Sympathetics (superior cervical ganglion) supply the superior tarsal muscle and dilator pupillae: loss = partial ptosis and miosis\n\nFractures: medial wall (lamina papyracea) can trap the medial rectus; floor fractures drop orbital contents into the maxillary sinus and threaten the infraorbital nerve.\n\nPupillary light reflex: afferent CN II, efferent CN III. Corneal reflex: afferent nasociliary branch of V1, efferent CN VII."
+    },
+    {
+     "heading": "Larynx, pharynx and thyroid surgery",
+     "text": "- Recurrent laryngeal nerve: all intrinsic laryngeal muscles except cricothyroid, sensation below the folds. Runs near the inferior thyroid artery; injury = hoarseness\n- External laryngeal nerve: cricothyroid (tenses folds); runs with the superior thyroid artery\n- Internal laryngeal nerve: sensation above the folds; injury removes the protective cough when food enters the vestibule\n- Posterior cricoarytenoid: the only abductor of the vocal folds\n- Thyroidea ima artery (in a minority of people) and inferior thyroid veins lie in front of the trachea below the isthmus, a risk in emergency tracheostomy\n\nPalatine tonsil lies between the palatoglossal and palatopharyngeal arches; its main arterial supply is the tonsillar branch of the facial artery. The auditory tube links the nasopharynx to the middle ear and lets infections spread there."
+    },
+    {
+     "heading": "Cranial nerve and autonomic lesions",
+     "text": "- Jugular foramen lesion: IX, X, XI out; lost gag, uvula pulled to the normal side, weak SCM and trapezius\n- Hypoglossal lesion: tongue deviates to the injured side on protrusion\n- Spinal accessory injury in the posterior triangle: shoulder droop from trapezius paralysis\n- Lingual nerve cut before the chorda tympani joins: general sensation lost but taste kept; cut after: both lost\n- Chorda tympani: taste to the anterior two thirds and secretomotor to submandibular and sublingual glands\n- Greater petrosal nerve: lacrimal and nasal glands via the pterygopalatine ganglion\n- Otic ganglion on V3: parotid secretion. Frey syndrome after parotid surgery = regrowing auriculotemporal parasympathetic fibers reach sweat glands, so the cheek sweats when eating\n- Trigeminal neuralgia: cell bodies in the trigeminal ganglion. Herpes rash on the nose tip (Hutchinson sign) = nasociliary V1 involvement"
+    },
+    {
+     "heading": "Scalp, venous spread and intracranial bleeds",
+     "text": "Scalp layers: skin, dense connective tissue, aponeurosis, loose areolar tissue, periosteum. The loose layer is the danger zone; emissary and diploic veins connect scalp veins to dural sinuses.\n\nFacial danger triangle (nose and upper lip) drains via the facial and angular veins into the superior ophthalmic vein and cavernous sinus, so infection can cause cavernous sinus thrombosis.\n\n- Epidural: middle meningeal artery, often after a blow at the pterion\n- Subdural: torn bridging veins, slower venous bleed\n- Subarachnoid: ruptured berry aneurysm, blood in CSF\n- Communicating hydrocephalus: all ventricles enlarged, poor absorption through arachnoid granulations into the superior sagittal sinus"
+    },
+    {
+     "heading": "Neck, sinuses and other high-yield facts",
+     "text": "- Ansa cervicalis (C1 to C3) supplies the infrahyoid strap muscles such as sternohyoid\n- Great auricular nerve supplies skin over the angle of the jaw\n- Carotid sinus is a baroreceptor; massage slows the heart and lowers pressure\n- Maxillary sinus drains into the semilunar hiatus of the middle meatus; sphenoid sinus gives surgical access to the pituitary\n- Kiesselbach area on the anterior septum is the common site of nosebleeds\n- Retropharyngeal space runs from skull base into the posterior mediastinum, a path for spreading infection\n- Lateral pterygoid inserts partly on the TMJ disc and protrudes and opens the jaw"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Eye position after CN III palsy",
+     "back": "Down and out, with complete ptosis and a dilated pupil."
+    },
+    {
+     "front": "Classic complaint with CN IV palsy",
+     "back": "Double vision on looking down, such as walking downstairs."
+    },
+    {
+     "front": "Nerve first compressed by an internal carotid aneurysm in the cavernous sinus",
+     "back": "Abducens nerve (CN VI)."
+    },
+    {
+     "front": "Triad of Horner syndrome",
+     "back": "Partial ptosis, miosis and anhidrosis on the affected side."
+    },
+    {
+     "front": "Why ptosis in Horner syndrome is only partial",
+     "back": "Only the sympathetic superior tarsal muscle is lost; levator palpebrae (CN III) still works."
+    },
+    {
+     "front": "Nerve most at risk in thyroidectomy and its sign",
+     "back": "Recurrent laryngeal nerve; hoarseness."
+    },
+    {
+     "front": "Artery that runs with the external laryngeal nerve",
+     "back": "Superior thyroid artery."
+    },
+    {
+     "front": "Only abductor of the vocal folds",
+     "back": "Posterior cricoarytenoid."
+    },
+    {
+     "front": "Sensation above the vocal folds comes from",
+     "back": "Internal laryngeal nerve (branch of the superior laryngeal nerve, CN X)."
+    },
+    {
+     "front": "Afferent and efferent limbs of the gag reflex",
+     "back": "Afferent CN IX, efferent CN X."
+    },
+    {
+     "front": "Uvula deviation after a left vagus lesion",
+     "back": "To the right, away from the injured side."
+    },
+    {
+     "front": "Tongue deviation after a right hypoglossal lesion",
+     "back": "To the right, toward the injured side."
+    },
+    {
+     "front": "Why food pools in the cheek after facial palsy",
+     "back": "Paralysis of buccinator, supplied by CN VII."
+    },
+    {
+     "front": "Hyperacusis after facial nerve injury is due to",
+     "back": "Loss of stapedius."
+    },
+    {
+     "front": "Otic ganglion: input and target",
+     "back": "Lesser petrosal nerve (CN IX, inferior salivatory nucleus); parotid gland."
+    },
+    {
+     "front": "Pterygopalatine ganglion: input and target",
+     "back": "Greater petrosal nerve (CN VII); lacrimal gland and nasal and palatal glands."
+    },
+    {
+     "front": "Frey syndrome",
+     "back": "Gustatory sweating of the cheek after parotid surgery from misdirected auriculotemporal parasympathetic fibers."
+    },
+    {
+     "front": "Danger zone of the scalp",
+     "back": "Loose areolar connective tissue layer; emissary veins carry infection inward."
+    },
+    {
+     "front": "Venous path from the facial danger triangle to the brain",
+     "back": "Facial/angular vein to superior ophthalmic vein to cavernous sinus."
+    },
+    {
+     "front": "Source of an epidural vs subdural hematoma",
+     "back": "Epidural: middle meningeal artery. Subdural: bridging veins."
+    },
+    {
+     "front": "Main arterial supply of the palatine tonsil",
+     "back": "Tonsillar branch of the facial artery."
+    },
+    {
+     "front": "Where the maxillary sinus drains",
+     "back": "Semilunar hiatus in the middle meatus."
+    },
+    {
+     "front": "Muscles trapped in an orbital floor blowout fracture",
+     "back": "Inferior rectus and inferior oblique (limits upward gaze)."
+    },
+    {
+     "front": "Nerves of the pupillary light reflex",
+     "back": "Afferent CN II, efferent CN III."
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 46-year-old woman has a total thyroidectomy. The next day her voice is hoarse and weak. Laryngoscopy shows the left vocal fold fixed near the midline. Which nerve was most likely injured?",
+     "options": [
+      "External laryngeal nerve",
+      "Recurrent laryngeal nerve",
+      "Internal laryngeal nerve",
+      "Glossopharyngeal nerve",
+      "Ansa cervicalis"
+     ],
+     "answer": 1,
+     "explanation": "The recurrent laryngeal nerve runs near the inferior thyroid artery and supplies all intrinsic laryngeal muscles except cricothyroid, so its injury gives hoarseness. The external laryngeal nerve only supplies cricothyroid and causes a subtler loss of pitch."
+    },
+    {
+     "q": "A 58-year-old smoker has a drooping right eyelid, a small right pupil and a dry right side of the face. Chest imaging shows a mass at the right lung apex. Which structure is most likely compressed?",
+     "options": [
+      "Oculomotor nerve",
+      "Trochlear nerve",
+      "Ciliary ganglion",
+      "Facial nerve",
+      "Cervical sympathetic chain"
+     ],
+     "answer": 4,
+     "explanation": "An apical tumor can invade the cervical sympathetic chain, producing ptosis, miosis and anhidrosis. An oculomotor lesion would cause complete ptosis with a dilated pupil."
+    },
+    {
+     "q": "A 67-year-old man has horizontal double vision. His right eye cannot move laterally past the midline. Imaging shows an aneurysm of the internal carotid artery within the cavernous sinus. Which nerve is affected?",
+     "options": [
+      "Oculomotor",
+      "Trochlear",
+      "Abducens",
+      "Ophthalmic division of trigeminal",
+      "Optic"
+     ],
+     "answer": 2,
+     "explanation": "CN VI lies free inside the cavernous sinus right next to the internal carotid, so it is hit first, losing lateral rectus action. III and IV run in the lateral wall and are less exposed."
+    },
+    {
+     "q": "An elderly man reports that he sees double mainly when walking downstairs and tilts his head to compensate. Testing shows weak depression of the adducted left eye. Which muscle is weak?",
+     "options": [
+      "Left superior oblique",
+      "Left inferior rectus",
+      "Left medial rectus",
+      "Left inferior oblique",
+      "Left lateral rectus"
+     ],
+     "answer": 0,
+     "explanation": "The superior oblique (CN IV) is the main depressor of the adducted eye, needed to look down while reading or walking downstairs. The inferior rectus depresses best when the eye is abducted."
+    },
+    {
+     "q": "After resection of a tumor at the left skull base, a patient's uvula deviates to the right when he says ah, and his left gag reflex is absent. Which nerve pair explains both findings?",
+     "options": [
+      "Left VII and IX",
+      "Right IX and X",
+      "Left XII and X",
+      "Left IX and X",
+      "Right XI and XII"
+     ],
+     "answer": 3,
+     "explanation": "The gag afferent is IX and the efferent is X; with the left vagus out, intact right palatal muscles pull the uvula toward the right. A right-sided lesion would pull the uvula to the left."
+    },
+    {
+     "q": "Several months after removal of a parotid tumor, a man notices his cheek sweats and flushes whenever he eats. The responsible regrowing fibers originally came from which ganglion?",
+     "options": [
+      "Pterygopalatine",
+      "Otic",
+      "Submandibular",
+      "Ciliary",
+      "Superior cervical"
+     ],
+     "answer": 1,
+     "explanation": "Postganglionic parasympathetic fibers from the otic ganglion ride the auriculotemporal nerve to the parotid; after surgery they can reinnervate sweat glands (Frey syndrome). The submandibular ganglion serves the submandibular and sublingual glands."
+    },
+    {
+     "q": "A 30-year-old woman has a scalp laceration that becomes infected and spreads widely under the scalp, then leads to meningitis. Infection in which layer most easily reaches the cranial cavity?",
+     "options": [
+      "Skin",
+      "Dense connective tissue",
+      "Epicranial aponeurosis",
+      "Pericranium",
+      "Loose areolar connective tissue"
+     ],
+     "answer": 4,
+     "explanation": "The loose areolar layer is the danger zone because emissary veins there connect to diploic veins and dural sinuses. The pericranium is tightly fused to bone, so infection rarely spreads beneath it."
+    },
+    {
+     "q": "A teenager squeezes an infected pimple beside the nose. Days later he has fever, proptosis and painful eye movements on that side. Which route did the infection most likely take?",
+     "options": [
+      "Facial vein to external jugular vein",
+      "Pterygoid plexus to sigmoid sinus",
+      "Angular vein to superior ophthalmic vein to cavernous sinus",
+      "Emissary vein to superior sagittal sinus",
+      "Retromandibular vein to internal jugular vein"
+     ],
+     "answer": 2,
+     "explanation": "The facial danger triangle drains through the angular and superior ophthalmic veins into the cavernous sinus, causing cavernous sinus thrombosis. The superior sagittal sinus route belongs to scalp infections."
+    },
+    {
+     "q": "A man loses general sensation over the anterior two thirds of the tongue after a third molar extraction, yet taste and salivation are normal. Where is the lesion?",
+     "options": [
+      "Lingual nerve proximal to where the chorda tympani joins it",
+      "Chorda tympani in the middle ear",
+      "Lingual nerve in the floor of the mouth",
+      "Glossopharyngeal nerve",
+      "Hypoglossal nerve"
+     ],
+     "answer": 0,
+     "explanation": "Cutting the lingual nerve before the chorda tympani joins it removes only general sensation. A lesion further along would also remove taste and submandibular secretion."
+    },
+    {
+     "q": "After a fall onto the face, a patient cannot look upward with the right eye and has numbness of the right cheek and upper lip. Imaging shows a teardrop of soft tissue in the right maxillary sinus. Which pair of structures is most likely involved?",
+     "options": [
+      "Medial rectus and infratrochlear nerve",
+      "Superior rectus and supraorbital nerve",
+      "Lateral rectus and zygomatic nerve",
+      "Inferior rectus and infraorbital nerve",
+      "Superior oblique and frontal nerve"
+     ],
+     "answer": 3,
+     "explanation": "An orbital floor blowout traps the inferior rectus (with inferior oblique), blocking upward gaze, and the infraorbital nerve runs in that floor. Medial rectus entrapment follows medial wall fractures."
+    },
+    {
+     "q": "After a neck dissection in the posterior triangle, a patient cannot fully abduct the arm above the head and the shoulder droops. Which nerve was damaged?",
+     "options": [
+      "Long thoracic nerve",
+      "Spinal accessory nerve",
+      "Suprascapular nerve",
+      "Great auricular nerve",
+      "Phrenic nerve"
+     ],
+     "answer": 1,
+     "explanation": "The spinal accessory nerve crosses the posterior triangle superficially to reach trapezius, whose loss gives shoulder droop. The long thoracic nerve causes scapular winging instead."
+    },
+    {
+     "q": "An elderly man on anticoagulants becomes gradually confused over two weeks after a minor fall. CT shows a crescent-shaped collection over one hemisphere. What is the most likely source of bleeding?",
+     "options": [
+      "Middle meningeal artery",
+      "Ruptured berry aneurysm",
+      "Sigmoid sinus",
+      "Vertebral artery",
+      "Bridging cerebral veins"
+     ],
+     "answer": 4,
+     "explanation": "A slow crescent-shaped subdural bleed comes from torn bridging veins. An arterial middle meningeal bleed would be rapid and lens shaped (epidural)."
     }
    ]
   }

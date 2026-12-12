@@ -5,7 +5,18 @@
    "block": "GI",
    "title": "GI tract overview (PHY 40)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "The gut switches between quiet periods between meals and intense activity after eating, so it must sense meal content and coordinate far-apart segments and accessory organs.",
+    "GI control is endocrine (gastrin), neurocrine (the enteric nervous system) and paracrine (histamine, somatostatin).",
+    "From cephalic toward intestinal phases, neural control gives way to hormones and paracrines: the cephalic phase is all vagal, the gastric phase about half neural and half hormonal/paracrine.",
+    "The myenteric (Auerbach) plexus between the circular and longitudinal muscle mainly controls motility; the submucosal (Meissner) plexus mainly controls secretion.",
+    "The enteric nervous system can run most gut functions without outside nerves; parasympathetic input stimulates and sympathetic input inhibits, mostly by modulating the ENS.",
+    "Vagal gastrin release is mediated by gastrin-releasing peptide, not ACh, so atropine does not block it.",
+    "GIP is the only GI hormone released by fat, protein and carbohydrate, and it is why oral glucose triggers more insulin than the same IV dose.",
+    "Somatostatin from antral D cells gives paracrine negative feedback by inhibiting gastrin release.",
+    "PGE2, made by COX, protects the gastric mucosa; NSAIDs block COX and can lead to peptic ulcers.",
+    "Enterocytes are replaced every 3 to 4 days, which makes the gut lining very sensitive to radiation."
+   ],
    "cards": [
     {
      "front": "Enterocytes (intestinal epithelial cells) are found in what histological layer of the small intestinal wall?",
@@ -30,6 +41,66 @@
     {
      "front": "Which of the following is (are) effect(s) of cholecystokinin?",
      "back": "All of the above\n\nCCK does all three: contracts the gallbladder, relaxes the sphincter of Oddi so bile can flow, and stimulates pancreatic enzyme secretion. It also slows gastric emptying."
+    },
+    {
+     "front": "Location and main job of the myenteric (Auerbach) plexus",
+     "back": "Between circular and longitudinal muscle of the muscularis externa; mainly controls motility."
+    },
+    {
+     "front": "Main job of the submucosal (Meissner) plexus",
+     "back": "Mainly controls secretion from submucosal glands and the mucosa."
+    },
+    {
+     "front": "Mediator of vagally stimulated gastrin release",
+     "back": "Gastrin-releasing peptide (GRP); that is why atropine does not block it."
+    },
+    {
+     "front": "Strongest luminal stimuli for gastrin release",
+     "back": "The amino acids phenylalanine and tryptophan."
+    },
+    {
+     "front": "Two inhibitors of gastrin release",
+     "back": "H+ in the stomach lumen (negative feedback) and somatostatin from D cells."
+    },
+    {
+     "front": "Trophic effect of gastrin and its clinical sign",
+     "back": "Stimulates gastric mucosal growth; gastrinoma causes mucosal hypertrophy and hyperplasia."
+    },
+    {
+     "front": "Cells that secrete CCK",
+     "back": "I cells of the duodenal and jejunal mucosa."
+    },
+    {
+     "front": "Why intact triglycerides do not stimulate CCK release",
+     "back": "They cannot cross cell membranes; they must first be broken down to fatty acids and monoglycerides."
+    },
+    {
+     "front": "Secretin structure",
+     "back": "27 amino acids, 14 shared with glucagon; all 27 are needed for activity."
+    },
+    {
+     "front": "Source and actions of GIP",
+     "back": "K cells of duodenum and jejunum; stimulates insulin release and inhibits gastric acid."
+    },
+    {
+     "front": "VIP in the gut",
+     "back": "Inhibitory neurotransmitter that relaxes smooth muscle and stimulates secretion; VIPoma causes secretory diarrhea."
+    },
+    {
+     "front": "Motilin",
+     "back": "Increases GI motility; drives the fasting migrating motor complexes."
+    },
+    {
+     "front": "Ghrelin vs leptin",
+     "back": "Ghrelin raises appetite; leptin lowers it."
+    },
+    {
+     "front": "How do NSAIDs promote peptic ulcers?",
+     "back": "They block COX, lowering protective PGE2 in the gastric mucosa."
+    },
+    {
+     "front": "Short vs long GI reflexes",
+     "back": "Short reflexes stay within the gut wall plexuses; long reflexes loop through the CNS."
     }
    ],
    "questions": [
@@ -100,6 +171,112 @@
      ],
      "answer": 3,
      "explanation": "CCK does all three: contracts the gallbladder, relaxes the sphincter of Oddi so bile can flow, and stimulates pancreatic enzyme secretion. It also slows gastric emptying."
+    },
+    {
+     "q": "A 45-year-old man receives atropine before surgery. In a study the same day, sham feeding still raises his plasma gastrin. Which explains why the vagal gastrin response persists?",
+     "options": [
+      "Gastrin release is triggered only by luminal amino acids",
+      "Atropine stimulates G cells directly",
+      "Histamine from ECL cells releases gastrin",
+      "Vagal fibers release GRP onto G cells",
+      "Somatostatin is blocked by atropine"
+     ],
+     "answer": 3,
+     "explanation": "Vagal stimulation of G cells uses gastrin-releasing peptide rather than ACh, so a muscarinic blocker does not stop it. Sham feeding has no food in the stomach, so luminal amino acids are not the trigger."
+    },
+    {
+     "q": "A healthy volunteer receives 75 g of glucose by mouth on one day and an IV glucose infusion matched to the same blood glucose curve on another. Insulin release is much greater after the oral dose. Which hormone mainly explains the difference?",
+     "options": [
+      "Glucose-dependent insulinotropic peptide (GIP)",
+      "Secretin",
+      "Gastrin",
+      "Motilin",
+      "Somatostatin"
+     ],
+     "answer": 0,
+     "explanation": "GIP from duodenal and jejunal K cells is released by oral glucose and amplifies insulin secretion, which IV glucose bypasses. Secretin is driven mainly by duodenal acid and does not account for this."
+    },
+    {
+     "q": "A 52-year-old woman has several liters a day of watery diarrhea that continues during fasting, plus low serum K+. Imaging shows a pancreatic tumor. Which hormone is the tumor most likely secreting?",
+     "options": [
+      "Gastrin",
+      "CCK",
+      "Ghrelin",
+      "Somatostatin",
+      "Vasoactive intestinal polypeptide"
+     ],
+     "answer": 4,
+     "explanation": "VIP strongly stimulates intestinal secretion, so a VIP-secreting tumor produces large-volume secretory diarrhea. Gastrinoma causes ulcers and fatty diarrhea from acid, not pure secretory diarrhea."
+    },
+    {
+     "q": "A 63-year-old man with arthritis has taken high-dose ibuprofen daily for a year. He now has epigastric pain, and endoscopy shows a gastric ulcer. Which change most directly caused the ulcer?",
+     "options": [
+      "Increased gastrin release from G cells",
+      "Increased histamine from ECL cells",
+      "Reduced mucosal PGE2 from COX inhibition",
+      "Loss of somatostatin from D cells",
+      "Reduced secretin release"
+     ],
+     "answer": 2,
+     "explanation": "PGE2 made by COX protects the gastric mucosa, and NSAIDs block COX. The other options would increase acid somewhat but are not how NSAIDs cause injury."
+    },
+    {
+     "q": "A 41-year-old man with recurrent duodenal ulcers has a fasting gastrin many times normal. Endoscopy shows thickened gastric folds. Which action of gastrin explains the thick folds?",
+     "options": [
+      "Stimulation of pancreatic enzyme secretion",
+      "Trophic stimulation of gastric mucosal growth",
+      "Inhibition of somatostatin",
+      "Relaxation of the lower esophageal sphincter",
+      "Stimulation of bicarbonate secretion"
+     ],
+     "answer": 1,
+     "explanation": "Besides driving acid, gastrin promotes RNA and protein synthesis in the gastric mucosa, so chronic excess causes hypertrophy and hyperplasia. Pancreatic enzyme secretion is a CCK action."
+    },
+    {
+     "q": "A segment of small intestine is studied after all of its extrinsic autonomic nerves have been cut. Coordinated peristaltic waves still occur when the lumen is stretched. Which structure is most responsible?",
+     "options": [
+      "Vagal efferent fibers",
+      "Sympathetic postganglionic fibers",
+      "Celiac ganglion",
+      "Myenteric plexus",
+      "Submucosal glands"
+     ],
+     "answer": 3,
+     "explanation": "The ENS can run gut motility without outside nerves, and the myenteric plexus between the muscle layers is its motility controller. Vagal and sympathetic fibers were cut, so they cannot explain it."
+    },
+    {
+     "q": "A patient takes a drug that blocks pancreatic lipase and then eats a meal of pure triglyceride. Compared with an untreated meal, CCK release is much lower. Why?",
+     "options": [
+      "Lipase normally secretes CCK",
+      "Triglycerides inhibit I cells",
+      "The drug blocks CCK receptors",
+      "Secretin suppresses CCK release",
+      "Undigested triglycerides cannot enter I cells; fatty acids and monoglycerides are the real stimulus"
+     ],
+     "answer": 4,
+     "explanation": "CCK release is driven by fatty acids and monoglycerides, not intact triglyceride, which cannot cross cell membranes. Without lipase those products are not made, so CCK stays low."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Functions and layers",
+     "text": "Functions: digest food into absorbable molecules and absorb them, move water and electrolytes into the body, eliminate undigested food, excrete fat-soluble wastes in bile (cholesterol, steroids, bile pigments, drug metabolites), host commensal bacteria, and defend against pathogens through a large amount of lymphoid tissue.\n\n- Mucosa: epithelium (enterocytes with microvilli on villi), lamina propria with blood and lymph vessels, and the muscularis mucosae. Lymphoid nodules and Peyer's patches form part of gut-associated lymphoid tissue (GALT).\n- Submucosa: glands, vessels and the submucosal plexus.\n- Muscularis externa: inner circular and outer longitudinal smooth muscle (three layers in the stomach) with the myenteric plexus between them.\n- Venous blood from the stomach, spleen, pancreas and intestines drains to the portal vein and the liver."
+    },
+    {
+     "heading": "Phases of the response to a meal",
+     "text": "- Cephalic: before food reaches the gut; entirely CNS through the vagus.\n- Oral: same as cephalic, triggered by chemo- and mechanoreceptors in the mouth. Chewing muscles by CN V; tongue and pharynx by CN IX, X and XII.\n- Esophageal: still mostly neural, with the ENS gradually taking over.\n- Gastric: about half neural (vagus and ENS) and half endocrine and paracrine (gastrin, histamine).\n- Intestinal: mostly endocrine and paracrine; duodenal signals control gastric emptying.\n- Colonic: starts when chyme reaches the large intestine."
+    },
+    {
+     "heading": "Neural control",
+     "text": "- Extrinsic nerves (cell bodies outside the gut wall) are the autonomic system; intrinsic nerves are the ENS (cell bodies in the wall).\n- Short reflexes stay inside the gut wall through the plexuses; long reflexes run through the CNS.\n- Sensors: chemoreceptors, osmoreceptors and mechanoreceptors (stretch).\n- Autonomic ganglia always use ACh on nicotinic receptors. Parasympathetic preganglionic fibers are long and synapse on ENS neurons; sympathetic fibers reaching the gut are mainly postganglionic.\n- Parasympathetic stimulates and sympathetic inhibits digestion. The ENS alone is the final motor output.\n- Myenteric plexus runs from the esophagus to the anal sphincter (motility); submucosal plexus from the stomach to the rectum (secretion)."
+    },
+    {
+     "heading": "Gastrin and CCK",
+     "text": "- Related peptides that share an amidated C-terminal pentapeptide; amidation protects them from carboxypeptidase. Both act on Gq receptors (CCK1/A and CCK2/B).\n- Gastrin from antral G cells. Stimuli: small peptides and amino acids (phenylalanine and tryptophan strongest), stretch, and vagal GRP. Inhibited by luminal H+ and somatostatin. Raises acid directly on parietal cells and indirectly through ECL histamine, and is trophic to gastric mucosa (thick mucosa in gastrinoma).\n- CCK from I cells of the duodenum and jejunum. Stimuli: small peptides and amino acids, fatty acids and monoglycerides, monitor peptide from the pancreas and CCK-releasing peptide from the gut. Intact triglycerides do not work because they cannot enter cells.\n- CCK also boosts secretin's bicarbonate effect, grows the exocrine pancreas and slows gastric emptying. Short CCK forms are largely cleared by the liver on first pass."
+    },
+    {
+     "heading": "Secretin family and other regulators",
+     "text": "- Secretin: 27 amino acids from duodenal S cells, 14 shared with glucagon, all needed for activity. Released by duodenal acid and fatty acids. Raises pancreatic and biliary bicarbonate and water, grows the exocrine pancreas, and inhibits parietal acid.\n- GIP: 42 amino acids from K cells of the duodenum and jejunum; released by fatty acids, amino acids and oral glucose; boosts insulin release and inhibits acid.\n- VIP: inhibitory neurotransmitter that relaxes gut smooth muscle (needed for peristalsis) and stimulates intestinal secretion; a VIP-secreting tumor causes secretory diarrhea.\n- Candidate hormones: motilin (fasting migrating motor complexes), pancreatic polypeptide (inhibits pancreatic secretion), GLP-1 (stimulates insulin; analogs treat type 2 diabetes), leptin (lowers appetite), ghrelin (raises appetite).\n- Paracrines: somatostatin (D cells) inhibits gastrin; histamine (ECL cells) stimulates acid; PGE2 protects the mucosa."
     }
    ]
   },
@@ -108,7 +285,18 @@
    "block": "GI",
    "title": "GI motility (PHY 41)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "GI smooth muscle comes in two kinds: sphincters that stay closed until a signal opens them, and phasic muscle that stays relaxed until a signal makes it contract to mix or propel.",
+    "Resting membrane potential in GI smooth muscle is about -60 mV and oscillates as slow waves; slow waves set the rhythm, and contraction happens when spike bursts ride on top of them (in the stomach the slow wave alone can change force).",
+    "ACh (parasympathetic) increases the amplitude and frequency of slow waves and contraction; norepinephrine and epinephrine (sympathetic) decrease them.",
+    "The myenteric (Auerbach) plexus mainly controls motility and the submucosal (Meissner) plexus mainly controls secretion.",
+    "In peristalsis, ACh and substance P contract the gut above the bolus, while VIP and nitric oxide relax the gut below it.",
+    "The migrating myoelectric complex (MMC) runs during fasting every 90 to 120 minutes, is linked to motilin and vagal input, sweeps the small bowel clean, and stops when you eat.",
+    "The upper third of the esophagus is striated muscle under direct somatic control, the lower third is smooth muscle run by the myenteric plexus, and the middle third is mixed.",
+    "The stomach stores (proximal part), mixes and grinds (distal part), and empties slowly; only particles under about 2 mm pass the pylorus during the fed state.",
+    "Gastric signals (stretch, gastrin) speed emptying, but duodenal signals (acid, fat, protein products, distension, non-isotonic chyme) are stronger and slow it down.",
+    "The colon mixes with haustral contractions and moves feces with mass movements 1 to 3 times a day; defecation relies on the rectosphincteric reflex plus voluntary control of the external anal sphincter."
+   ],
    "cards": [
     {
      "front": "What is the origin of the gastrointestinal smooth muscle slow waves?",
@@ -125,6 +313,66 @@
     {
      "front": "Fatty meals slow gastric emptying primarily by the release of what gastrointestinal hormone?",
      "back": "Cholecystokinin\n\nFat in the duodenum and jejunum triggers CCK release, and CCK is the most potent hormone for slowing gastric emptying. That gives the small intestine time to digest fat."
+    },
+    {
+     "front": "Resting membrane potential of GI smooth muscle",
+     "back": "About -60 mV, and it oscillates as slow waves rather than staying flat."
+    },
+    {
+     "front": "Which channel carries the inward current of the GI smooth muscle spike?",
+     "back": "Voltage-gated L-type Ca2+ channels."
+    },
+    {
+     "front": "Which channels repolarize GI smooth muscle after a spike?",
+     "back": "Ca2+-dependent K+ channels."
+    },
+    {
+     "front": "Effect of ACh versus norepinephrine on GI slow waves",
+     "back": "ACh raises slow wave amplitude and frequency; NE and epinephrine lower them."
+    },
+    {
+     "front": "Which plexus mainly controls motility, and which mainly controls secretion?",
+     "back": "Myenteric (Auerbach) controls motility; submucosal (Meissner) controls secretion."
+    },
+    {
+     "front": "Transmitters that relax the gut just below a bolus during peristalsis",
+     "back": "VIP and nitric oxide (descending inhibitory pathway)."
+    },
+    {
+     "front": "Transmitters that contract the gut just above a bolus during peristalsis",
+     "back": "ACh and substance P (ascending excitatory pathway)."
+    },
+    {
+     "front": "How often does the MMC occur, and what hormone is linked to it?",
+     "back": "Every 90 to 120 minutes during fasting; motilin (plus vagal input)."
+    },
+    {
+     "front": "Primary versus secondary esophageal peristalsis",
+     "back": "Primary is started by a swallow; secondary is started by esophageal distension."
+    },
+    {
+     "front": "Muscle type in the upper, middle and lower esophagus",
+     "back": "Upper third striated, middle third mixed, lower third smooth (myenteric plexus control)."
+    },
+    {
+     "front": "Frequency of gastric mixing waves",
+     "back": "About every 15 to 20 seconds, so 3 to 4 per minute."
+    },
+    {
+     "front": "Maximum particle size that passes the pylorus during the fed state",
+     "back": "About 2 mm; larger particles leave later with the MMC."
+    },
+    {
+     "front": "Order of gastric emptying speed: fat, isotonic saline, acidic or caloric fluid",
+     "back": "Isotonic saline fastest, then acidic or caloric fluids, fat slowest."
+    },
+    {
+     "front": "Which structures in the colon form haustra?",
+     "back": "The three taeniae coli (bands of longitudinal muscle)."
+    },
+    {
+     "front": "Internal versus external anal sphincter control",
+     "back": "Internal: involuntary, enteric and autonomic reflexes. External: voluntary, spinal control."
     }
    ],
    "questions": [
@@ -174,6 +422,112 @@
      ],
      "answer": 2,
      "explanation": "Fat in the duodenum and jejunum triggers CCK release, and CCK is the most potent hormone for slowing gastric emptying. That gives the small intestine time to digest fat."
+    },
+    {
+     "q": "A 50-year-old man has had nausea, early fullness and undigested food in vomitus since a vagotomy. A gastric emptying study shows retained solids. Loss of which reflex most directly explains his early fullness after small meals?",
+     "options": [
+      "Receptive relaxation of the fundus",
+      "Rectosphincteric reflex",
+      "Secondary esophageal peristalsis",
+      "Gastrocolic mass movement",
+      "Enterogastric inhibition by CCK"
+     ],
+     "answer": 0,
+     "explanation": "Receptive relaxation and accommodation are vagovagal reflexes that let the stomach take in a meal at low pressure. Cutting the vagus removes them, so he fills up quickly. CCK-driven enterogastric inhibition slows emptying but does not explain fullness after small volumes."
+    },
+    {
+     "q": "A patient with achalasia has impaired relaxation of the smooth muscle portion of the esophagus and LES. Which neural tissue normally controls this part of the esophagus most directly?",
+     "options": [
+      "Somatic motor fibers from the nucleus ambiguus",
+      "Pelvic splanchnic nerves",
+      "Myenteric plexus of the enteric nervous system",
+      "Sympathetic chain ganglia only",
+      "Phrenic nerve"
+     ],
+     "answer": 2,
+     "explanation": "The lower esophagus is smooth muscle controlled by the myenteric plexus, with autonomic input acting through it. Direct somatic fibers control only the striated upper portion."
+    },
+    {
+     "q": "During a test meal, a volunteer drinks four solutions of equal volume. Which one will leave the stomach most slowly?",
+     "options": [
+      "A high-fat emulsion",
+      "Plain water",
+      "A dilute acidic solution",
+      "Isotonic saline",
+      "A glucose solution"
+     ],
+     "answer": 0,
+     "explanation": "Fat in the duodenum releases CCK, the most potent inhibitor of gastric emptying, so fatty material empties slowest. Acidic and caloric fluids are slowed too but less; isotonic saline and water empty fastest."
+    },
+    {
+     "q": "A patient with long-term small-bowel bacterial overgrowth is found to lack the cyclic bursts of contraction that sweep the small intestine between meals. Which motility pattern is missing?",
+     "options": [
+      "Segmentation",
+      "Haustration",
+      "Migrating myoelectric complex",
+      "Mass movement",
+      "Retropulsion"
+     ],
+     "answer": 2,
+     "explanation": "The MMC is the fasting housekeeping wave that clears debris and keeps colonic bacteria from moving up into the small bowel. Segmentation is a fed-state mixing pattern."
+    },
+    {
+     "q": "A 3-year-old is toilet training. When stool enters the rectum, which response is involuntary and occurs first?",
+     "options": [
+      "Contraction of the external anal sphincter",
+      "Relaxation of the internal anal sphincter",
+      "Valsalva maneuver",
+      "Relaxation of the puborectalis by choice",
+      "Mass movement in the ascending colon"
+     ],
+     "answer": 1,
+     "explanation": "Rectal stretch triggers enteric reflexes that relax the internal anal sphincter automatically. The external sphincter is voluntary, which is what the child is learning to control."
+    },
+    {
+     "q": "A drug that blocks L-type Ca2+ channels is applied to a strip of small intestinal smooth muscle. What is the main effect?",
+     "options": [
+      "Stronger peristalsis",
+      "Faster slow waves",
+      "Loss of ICC pacemaker activity",
+      "Loss of action potential spikes and contraction",
+      "More ACh release"
+     ],
+     "answer": 3,
+     "explanation": "Spikes on top of slow waves are carried by Ca2+ through L-type channels, and that Ca2+ triggers contraction. The pacemaker slow waves come from the interstitial cells of Cajal, which are not the main drug target here."
+    },
+    {
+     "q": "A man with a duodenal ulcer has very acidic chyme entering the duodenum. Which hormone released in response to this acid helps slow gastric emptying?",
+     "options": [
+      "Gastrin",
+      "Motilin",
+      "Substance P",
+      "Oxytocin",
+      "Secretin"
+     ],
+     "answer": 4,
+     "explanation": "Acid in the duodenum releases secretin, which slows gastric emptying and drives bicarbonate secretion. Gastrin and motilin speed motility instead."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Electrical basis of slow waves",
+     "text": "Slow waves come from the interstitial cells of Cajal and spread to smooth muscle through gap junctions. One cycle:\n- Slow depolarization as Ca2+-dependent K+ channels close.\n- Spike: voltage-gated L-type Ca2+ channels open and Ca2+ enters.\n- Repolarization: Ca2+-dependent K+ channels open.\n- As the cell repolarizes, L-type channels close, Ca2+ falls, K+ channels close again, and the cycle repeats.\n\nEach region (stomach, small intestine, colon) has its own basic electrical rhythm, which nerves and hormones can speed up or slow down.\n\nHormones: gastrin and CCK stimulate motility during digestion, motilin drives the MMC during fasting, and GIP and somatostatin inhibit (indirectly, by cutting gastrin)."
+    },
+    {
+     "heading": "Swallowing and the esophagus",
+     "text": "Three stages:\n- Oral (voluntary): the tongue pushes the bolus back against the palate into the pharynx.\n- Pharyngeal (involuntary): touch receptors around the pharyngeal opening trigger an automatic reflex that cannot normally be stopped; the airway is protected for just a few seconds.\n- Esophageal (involuntary): carries the bolus to the stomach.\n\nUES: closed at rest, opens to let the bolus in, closes right after to prevent reflux into the pharynx.\nPrimary peristalsis is started by the swallow; secondary peristalsis is started by distension of the esophagus (for example, leftover food).\nLES: tonically closed between meals, helped by the diaphragm, to keep acid out; relaxes on swallowing and esophageal distension through vagal input plus intrinsic properties."
+    },
+    {
+     "heading": "Stomach: store, grind, empty",
+     "text": "- Storage: receptive relaxation of the fundus and accommodation of the body through vagovagal reflexes; the relaxed stomach holds about 0.8 to 1.5 L at low pressure.\n- Mixing waves: weak, about every 15 to 20 seconds (3 to 4 per minute), from mid stomach toward the antrum.\n- Grinding cycle: propulsion toward a closing pylorus, grinding in the antrum, then retropulsion of most contents back into the body. Small particles (under 2 mm) get through.\n- Larger particles are cleared later by the MMC, starting about 2 hours after eating.\n- Pyloric pump: about 20% of the time contractions become strong (50 to 70 cmH2O, roughly 6 times mixing strength) and push a few mL of chyme into the duodenum each time.\n\nEmptying speed by content: isotonic saline or water fastest, larger liquid volume faster; acidic and caloric fluids slower; fat slowest; solids must be ground down first."
+    },
+    {
+     "heading": "Controls on gastric emptying",
+     "text": "Speed it up (gastric side):\n- Stretch of the stomach wall: local myenteric reflexes boost the pyloric pump and relax the pyloric sphincter.\n- Gastrin from antral G cells (released by stretch and meat breakdown products): more acid and a stronger pyloric pump.\n\nSlow it down (duodenal side, stronger):\n- Enterogastric reflexes triggered by duodenal distension, mucosal irritation, acid, non-isotonic chyme, and protein (and some fat) breakdown products.\n- CCK (most potent, from fat), secretin (from acid), and GIP (weak general effect)."
+    },
+    {
+     "heading": "Small and large intestine, and defecation",
+     "text": "Small intestine (fed state): segmentation mixes chyme and spreads it over the villi; peristalsis propels it aborally. Reverse peristalsis happens with vomiting.\n\nColon:\n- Three taeniae coli form haustra; haustral (segmental) contractions are slow and hold chyme while water is pulled out.\n- Mass movements: long, strong peristaltic pushes into the rectum, 1 to 3 times a day.\n- Faster transit means less water absorbed (diarrhea); slower transit means too much absorbed (constipation).\n\nDefecation: rectal stretch relaxes the internal anal sphincter (involuntary, enteric and autonomic) and triggers peristalsis, reinforced by pelvic parasympathetic nerves. The urge reaches the brain, and the external anal sphincter (voluntary, spinal) can be kept closed. If you wait, the rectum relaxes and the internal sphincter tightens again. To defecate, relax the external sphincter and raise abdominal pressure (Valsalva). Control usually develops by age 2 to 4."
     }
    ]
   },
@@ -182,7 +536,18 @@
    "block": "GI",
    "title": "GI secretions (PHY 42)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "GI secretions are water, electrolytes, enzymes and other proteins, released when secretagogues (neural, endocrine or paracrine signals) act on secreting cells.",
+    "About 1.5 L of saliva is made per day, mostly by three paired glands, and its secretion is driven mainly by cranial parasympathetic nerves.",
+    "Acinar cells make an isotonic primary saliva; duct cells pull out Na+ and Cl- and add K+ and HCO3-, so final saliva is always hypotonic and K+ rich.",
+    "At higher flow rates ducts have less time to reabsorb, so saliva Na+, Cl- and osmolality rise toward plasma but never reach it.",
+    "The stomach body secretes acid, intrinsic factor, pepsinogen and gastric lipase; the antrum secretes gastrin and somatostatin.",
+    "Intrinsic factor from parietal cells is required for B12 absorption in the ileum, so losing parietal cells (gastrectomy or autoimmune gastritis) leads to pernicious anemia that needs B12 injections.",
+    "Inside the parietal cell, carbonic anhydrase makes H+ and HCO3-; H+ goes to the lumen by the H+/K+ ATPase and HCO3- goes to blood in exchange for Cl-, causing the alkaline tide.",
+    "ACh (M3) and gastrin (CCK-B) raise parietal cell Ca2+ through Gq, histamine (H2) raises cAMP through Gs, and prostaglandin E2 and somatostatin inhibit through Gi.",
+    "PPIs are the strongest acid blockers because they hit the final common step, the proton pump; H2 blockers remove only the histamine input.",
+    "In the cephalic phase the vagus drives acid directly (ACh) and through gastrin (GRP); the gastric phase adds stomach stretch reflexes and protein products that release gastrin, while acid in the antrum releases somatostatin to brake gastrin."
+   ],
    "cards": [
     {
      "front": "Identify the ions on the attached image. (parietal cell diagram; diagram pack p.15) (Diagram pack p.15: parietal cell; 1 = ion the pump brings in, 2 = ion going to the lumen with H+)",
@@ -203,6 +568,66 @@
     {
      "front": "The vagus nerve stimulates gastrin release by the neurotransmitter",
      "back": "gastrin-releasing peptide (GRP).\n\nVagal fibers to G cells release gastrin-releasing peptide (GRP), not ACh. ACh is what the vagus uses to stimulate parietal cells directly. This is why atropine does not block vagal gastrin release."
+    },
+    {
+     "front": "Daily volume of saliva",
+     "back": "About 1.5 L per day."
+    },
+    {
+     "front": "Parasympathetic pathway to the parotid gland",
+     "back": "CN IX to the otic ganglion, then the auriculotemporal nerve (branch of V3)."
+    },
+    {
+     "front": "Parasympathetic pathway to the submandibular and sublingual glands",
+     "back": "CN VII to the submandibular ganglion, then the lingual nerve (branch of V3)."
+    },
+    {
+     "front": "Which salivary protein binds B12 and protects it from stomach acid?",
+     "back": "Haptocorrin (R protein, transcobalamin 1)."
+    },
+    {
+     "front": "Which salivary protein limits microbes by binding iron?",
+     "back": "Lactoferrin."
+    },
+    {
+     "front": "Compared with plasma, which ions are higher and which are lower in saliva?",
+     "back": "Higher K+ and HCO3-; lower Na+ and Cl-."
+    },
+    {
+     "front": "Which gastric region mainly secretes gastrin and somatostatin?",
+     "back": "The antrum (G cells and D cells)."
+    },
+    {
+     "front": "Which cell secretes pepsinogen and gastric lipase?",
+     "back": "Chief cells."
+    },
+    {
+     "front": "pH optimum and special role of gastric lipase",
+     "back": "Acidic (about 3 to 6); digests short and medium-chain fats without bile salts, important for infants on breast milk."
+    },
+    {
+     "front": "What is the alkaline tide?",
+     "back": "Alkaline gastric venous blood from HCO3- leaving parietal cells via the basolateral HCO3-/Cl- exchanger during acid secretion."
+    },
+    {
+     "front": "Which enzyme makes H+ inside the parietal cell?",
+     "back": "Carbonic anhydrase II."
+    },
+    {
+     "front": "Receptor and G protein for gastrin on parietal cells",
+     "back": "CCK-B (CCK2) receptor, Gq, raises Ca2+."
+    },
+    {
+     "front": "Receptor and G protein for histamine on parietal cells",
+     "back": "H2 receptor, Gs, raises cAMP."
+    },
+    {
+     "front": "Which two agents inhibit parietal cells through Gi?",
+     "back": "Prostaglandin E2 and somatostatin."
+    },
+    {
+     "front": "ECL cells versus EC cells",
+     "back": "ECL: gastric glands, histamine, drives acid. EC: intestinal mucosa, serotonin, enteric sensing."
     }
    ],
    "questions": [
@@ -258,6 +683,100 @@
      ],
      "answer": 4,
      "explanation": "Vagal fibers to G cells release gastrin-releasing peptide (GRP), not ACh. ACh is what the vagus uses to stimulate parietal cells directly. This is why atropine does not block vagal gastrin release."
+    },
+    {
+     "q": "A 62-year-old woman who had a total gastrectomy 4 years ago now has fatigue, glossitis and a macrocytic anemia. Loss of which product explains her anemia?",
+     "options": [
+      "Pepsinogen from chief cells",
+      "Intrinsic factor from parietal cells",
+      "Gastrin from G cells",
+      "Haptocorrin from salivary glands",
+      "Histamine from ECL cells"
+     ],
+     "answer": 1,
+     "explanation": "Parietal cells make intrinsic factor, which is required for B12 absorption in the ileum. Without it she develops B12 deficiency (pernicious anemia) and needs B12 injections. Haptocorrin is still present from saliva but cannot replace intrinsic factor."
+    },
+    {
+     "q": "A patient with severe reflux is not controlled on famotidine. The physician switches to omeprazole, which works much better. Why?",
+     "options": [
+      "Omeprazole blocks M3 receptors",
+      "Omeprazole raises somatostatin",
+      "Omeprazole blocks gastrin release from G cells",
+      "Omeprazole blocks the final common step of acid secretion",
+      "Omeprazole neutralizes acid already in the lumen"
+     ],
+     "answer": 3,
+     "explanation": "PPIs inhibit the H+/K+ ATPase, the step all stimulants (ACh, gastrin, histamine) share. Famotidine blocks only H2 receptors, so ACh and gastrin can still drive acid."
+    },
+    {
+     "q": "A 35-year-old man has dry mouth and a swollen right parotid after surgery near the otic ganglion. Which cranial nerve's preganglionic fibers reach this ganglion?",
+     "options": [
+      "Glossopharyngeal nerve (CN IX)",
+      "Facial nerve (CN VII)",
+      "Vagus nerve (CN X)",
+      "Hypoglossal nerve (CN XII)",
+      "Trigeminal nerve, mandibular division, as preganglionic"
+     ],
+     "answer": 0,
+     "explanation": "The parotid gets parasympathetic fibers from CN IX through the otic ganglion, then the auriculotemporal nerve. CN VII supplies the submandibular and sublingual glands through the submandibular ganglion."
+    },
+    {
+     "q": "During vigorous stimulation of acid secretion after a large meal, a patient's venous blood draining the stomach becomes more alkaline. Which transporter is mainly responsible?",
+     "options": [
+      "Apical H+/K+ ATPase",
+      "Apical CFTR Cl- channel",
+      "Basolateral HCO3-/Cl- exchanger",
+      "Basolateral Na+/K+ ATPase",
+      "Apical K+ channel"
+     ],
+     "answer": 2,
+     "explanation": "For each H+ pumped into the lumen, a HCO3- leaves across the basolateral side in exchange for Cl-, producing the alkaline tide. The proton pump moves H+ into the lumen, not base into blood."
+    },
+    {
+     "q": "Researchers measure saliva at very high flow during a sour stimulus. Compared with saliva at low flow, which change is expected?",
+     "options": [
+      "Higher Na+ and osmolality, still below plasma",
+      "Lower Na+ and lower osmolality",
+      "Isotonic saliva identical to plasma",
+      "Hypertonic saliva",
+      "Lower K+ and higher Cl- than plasma"
+     ],
+     "answer": 0,
+     "explanation": "At high flow the ducts have less time to reabsorb Na+ and Cl-, so Na+ and osmolality rise, but saliva stays hypotonic at every flow rate."
+    },
+    {
+     "q": "Antral acid falls very low in a patient on long-term PPI therapy, and serum gastrin is high. Reduced release of which paracrine factor best explains the high gastrin?",
+     "options": [
+      "Histamine from ECL cells",
+      "GRP from enteric neurons",
+      "Somatostatin from D cells",
+      "ACh from vagal fibers",
+      "Prostaglandin E2 from mucosa"
+     ],
+     "answer": 2,
+     "explanation": "Acid in the antrum normally makes D cells release somatostatin, which holds gastrin down. With acid suppressed, somatostatin falls and gastrin rises. GRP stimulates gastrin but is not acid-dependent feedback."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Salivary glands: wiring and structure",
+     "text": "Parasympathetic supply:\n- Parotid: CN IX to the otic ganglion, then postganglionic fibers ride the auriculotemporal nerve (V3).\n- Submandibular and sublingual: CN VII to the submandibular ganglion, then the lingual nerve (V3).\nSympathetic postganglionic fibers come from the superior cervical ganglion.\n\nStructure: lobules of acini (main secretory site) with myoepithelial cells that help push secretion out; ducts run intercalated, striated, interlobular, then main salivary duct. Small glands in the tongue, lips and cheek add about 10% of saliva.\n\nBoth parasympathetic and sympathetic agonists stimulate acinar and duct cells: ACh on M3 and substance P give a watery flow; sympathetic input gives an amylase-rich flow."
+    },
+    {
+     "heading": "What saliva contains",
+     "text": "Proteins:\n- Lysozyme: damages bacterial cell walls.\n- Lactoferrin: binds iron and limits microbial growth.\n- IgA: active against bacteria and viruses.\n- Proline-rich proteins: help enamel and are antimicrobial.\n- Haptocorrin (R protein, transcobalamin 1): binds B12 and shields it from stomach acid.\n- Salivary amylase (ptyalin): starts starch digestion, is inactivated by stomach acid; the pancreas supplies amylase later.\n- Lingual lipase (von Ebner glands): stays active through the GI tract.\n\nIons: Na+, K+, HCO3-, Ca2+, Mg2+, Cl-, and fluoride (the basis for oral fluoride against caries). Compared with plasma, saliva has less Na+ and Cl- and more K+ and HCO3-."
+    },
+    {
+     "heading": "Gastric products and their cells",
+     "text": "- HCl (parietal or oxyntic cells): secreted near pH 1, gastric juice pH 2 to 3. Helps break down food, kills most swallowed microbes, activates pepsinogen.\n- Intrinsic factor (parietal cells): binds B12, protects it from pancreatic enzymes, required for ileal absorption.\n- Pepsinogen (chief cells): activated by acid to pepsin, an endopeptidase; less important than pancreatic proteases.\n- Gastric lipase (chief cells): acidic pH optimum (3 to 6), digests short and medium-chain fats without bile salts, important for infants digesting breast milk.\n- Mucus and HCO3- (mucous neck and surface cells): protect the lining.\n- Gastrin (antral G cells, endocrine via blood): stimulates acid and IF.\n- Histamine (ECL cells in oxyntic glands, paracrine): released by vagal ACh and gastrin; acts on H2 receptors.\n- Somatostatin (antral D cells, paracrine): released by acid; inhibits gastrin.\n\nEC versus ECL: EC cells are intestinal and release serotonin for enteric sensing; ECL cells are gastric and release histamine to drive acid."
+    },
+    {
+     "heading": "Parietal cell machinery and drugs",
+     "text": "- Carbonic anhydrase II makes H+ and HCO3- from CO2 and water.\n- Apical H+/K+ ATPase (primary active) pumps H+ out and K+ in; this is the PPI target.\n- Apical Cl- channel (CFTR) lets Cl- follow into the lumen.\n- Basolateral HCO3-/Cl- exchanger (secondary active) sends HCO3- into blood: the alkaline tide, which helps protect the mucosa.\n- K+ leaves through apical and basolateral K+ channels; basolateral Na+/K+ ATPase keeps gradients.\n- When stimulated, the apical membrane expands and pump density rises.\n\nReceptors: M3 (ACh) and CCK-B (gastrin) are Gq and raise Ca2+; H2 (histamine) is Gs and raises cAMP; PGE2 and somatostatin receptors are Gi and lower cAMP.\nDrugs: H2 blockers (cimetidine, famotidine) and PPIs (omeprazole, esomeprazole). PPIs work best because they block the shared final step."
+    },
+    {
+     "heading": "Phases of acid secretion",
+     "text": "Cephalic (sight, smell, taste, thought of food): vagal input through enteric neurons.\n- ACh acts directly on parietal cells.\n- ACh stimulates ECL cells to release histamine.\n- GRP releases gastrin from G cells.\n\nGastric (food in the stomach): vagal input continues, plus\n- stretch triggers short enteric reflexes that release ACh onto parietal cells,\n- stretch also releases gastrin through enteric reflexes,\n- peptides and amino acids release gastrin directly.\n\nBrake: acid in the antrum makes D cells release somatostatin, which inhibits gastrin release, a negative feedback loop."
     }
    ]
   },
@@ -266,7 +785,18 @@
    "block": "GI",
    "title": "Pancreatic and bile secretions (PHY 43)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "The exocrine pancreas puts out roughly 1 L of juice a day; vagal (parasympathetic) input increases it and sympathetic input from the celiac and superior mesenteric plexuses decreases it.",
+    "Pancreatic juice is two secretions mixed: acinar cells release enzymes in an isotonic NaCl fluid, and centroacinar and duct cells add an isotonic NaHCO3 fluid.",
+    "As pancreatic flow rises, HCO3- concentration in the juice rises and Cl- falls, because the duct (HCO3-) component makes up more of the total.",
+    "CCK comes from I cells of the duodenum and jejunum in response to fats, peptides and amino acids; besides pancreatic enzymes and gallbladder contraction, it slows gastric emptying and promotes satiety.",
+    "Secretin comes from duodenal S cells in response to acid; it drives HCO3- secretion from the pancreas, bile ducts and intestine, and it slows gastric acid output by lowering gastrin.",
+    "Acinar cell stimulants (CCK, ACh, gastrin-releasing peptide) work by raising intracellular Ca2+, which moves zymogen granules to the apical membrane for exocytosis.",
+    "Between meals, small intestinal NaCl absorption uses paired NHE3 (Na+/H+) and Cl-/HCO3- exchangers, so fluid can be absorbed even without nutrients.",
+    "The colon receives about 2 L/day and absorbs about 1.8 L, leaving about 200 mL in stool; it can absorb several times its usual load, so small bowel secretion causes diarrhea only after that reserve (about 4 to 6 L) is exceeded.",
+    "Colonic fluid absorption is driven by electroneutral NaCl uptake, Na+-coupled short-chain fatty acid uptake (SMCTs), and electrogenic Na+ uptake through aldosterone-regulated ENaC.",
+    "Colonic K+ secretion depends on flow, so high-volume diarrhea wastes K+ and causes hypokalemia."
+   ],
    "cards": [
     {
      "front": "What second messenger is most likely to stimulate secretions in small intestinal crypt cells?",
@@ -387,6 +917,66 @@
     {
      "front": "Apical membrane CFTR chloride channels are mostly closed, but open when intracellular levels of _____ increase.",
      "back": "cAMP\n\nCFTR is a cAMP-regulated channel: cAMP activates PKA, which phosphorylates CFTR and opens it. The other apical Cl- channel (TMEM16A) is the one that responds to Ca2+."
+    },
+    {
+     "front": "About how much pancreatic juice is secreted per day?",
+     "back": "Roughly 1 L/day, into the duodenum."
+    },
+    {
+     "front": "Pancreatic juice: what happens to [HCO3-] and [Cl-] as flow rate rises?",
+     "back": "HCO3- rises and Cl- falls (the duct HCO3- component dominates at high flow)."
+    },
+    {
+     "front": "Which cells secrete CCK, and where?",
+     "back": "I cells of the duodenum and jejunum."
+    },
+    {
+     "front": "Main luminal triggers for CCK release",
+     "back": "Fats (fatty acids, monoglycerides), small peptides and amino acids."
+    },
+    {
+     "front": "Two CCK actions on the stomach and brain",
+     "back": "Slows gastric emptying and increases satiety."
+    },
+    {
+     "front": "Second messenger used by CCK, ACh and GRP on acinar cells",
+     "back": "Increased intracellular Ca2+."
+    },
+    {
+     "front": "Which cells secrete secretin, and what is the trigger?",
+     "back": "S cells of the duodenum; acid (low pH) in the duodenum."
+    },
+    {
+     "front": "Secretin effect on gastric acid",
+     "back": "Decreases it, by inhibiting gastrin release."
+    },
+    {
+     "front": "Brunner glands: location, product, stimulus",
+     "back": "Duodenal submucosa; thick protective mucus; secretin and vagal activity."
+    },
+    {
+     "front": "Antimicrobial enzyme secreted by Paneth cells",
+     "back": "Lysozyme (innate immunity)."
+    },
+    {
+     "front": "Which apical Cl- channel in crypt cells opens with Ca2+, and which transmitters use it?",
+     "back": "TMEM16A; acetylcholine and serotonin."
+    },
+    {
+     "front": "Between meals, how does the small intestine absorb NaCl?",
+     "back": "Coupled NHE3 (Na+/H+) and Cl-/HCO3- exchange, electroneutral."
+    },
+    {
+     "front": "Colon fluid handling per day",
+     "back": "Receives about 2 L, absorbs about 1.8 L, about 200 mL leaves in stool."
+    },
+    {
+     "front": "Transporters that take up short-chain fatty acids with Na+ in the colon",
+     "back": "Sodium-monocarboxylate transporters (SMCTs), relatives of SGLT-1."
+    },
+    {
+     "front": "Colonic electrogenic Na+ channel and its main hormone",
+     "back": "ENaC, upregulated by aldosterone (also the route that drives K+ secretion)."
     }
    ],
    "questions": [
@@ -688,6 +1278,105 @@
      ],
      "answer": 1,
      "explanation": "CFTR is a cAMP-regulated channel: cAMP activates PKA, which phosphorylates CFTR and opens it. The other apical Cl- channel (TMEM16A) is the one that responds to Ca2+."
+    },
+    {
+     "q": "A 24-year-old man has had 2 days of rice-water stools after a trip abroad. Labs show low serum K+ and a normal anion gap acidosis. Which process best explains his low K+?",
+     "options": [
+      "Insulin-driven shift of K+ into cells",
+      "Increased K+ secretion by the colon because of high luminal flow",
+      "Loss of K+ through the Na+-K+-2Cl- cotransporter in crypt cells",
+      "Reduced K+ intake during illness",
+      "Aldosterone escape in the collecting duct"
+     ],
+     "answer": 1,
+     "explanation": "Colonic K+ secretion rises with flow rate, so massive diarrhea pulls K+ out in the stool. The crypt NKCC1 moves ions into the cell and is not the main loss route."
+    },
+    {
+     "q": "A researcher measures pancreatic juice in a volunteer at rest and then after an infusion that sharply raises the secretion rate. Compared with the resting sample, the high-flow sample will most likely show:",
+     "options": [
+      "Higher Cl- and lower HCO3-",
+      "Higher Na+ and lower K+",
+      "Lower HCO3- and lower Cl-",
+      "Higher HCO3- and lower Cl-"
+     ],
+     "answer": 3,
+     "explanation": "At high flow, the duct-derived NaHCO3 fluid dominates, so HCO3- climbs while Cl- drops by about the same amount. Na+ and K+ stay near plasma levels at all flow rates."
+    },
+    {
+     "q": "A patient with a bowel infection secretes about 3 L/day of extra fluid from the small intestine, yet stool volume stays nearly normal. What best explains this?",
+     "options": [
+      "Bile acids reabsorbed in the ileum pull water back",
+      "The gallbladder absorbs the extra fluid",
+      "The colon has a large reserve capacity for absorbing fluid",
+      "Brunner glands thicken the stool with mucus",
+      "Secretin shuts off intestinal secretion"
+     ],
+     "answer": 2,
+     "explanation": "The colon can absorb several times its normal 2 L/day load, so diarrhea appears only once the extra load passes about 4 to 6 L. The gallbladder concentrates bile, not intestinal fluid."
+    },
+    {
+     "q": "A meal rich in fat and protein enters the duodenum. Which hormone, released by I cells, will both increase pancreatic enzyme output and slow gastric emptying?",
+     "options": [
+      "Cholecystokinin",
+      "Secretin",
+      "Gastrin",
+      "Motilin"
+     ],
+     "answer": 0,
+     "explanation": "CCK from I cells responds to fat and protein products, stimulates acinar enzyme release and gallbladder contraction, and slows gastric emptying. Secretin responds to acid and mainly drives HCO3-."
+    },
+    {
+     "q": "A drug that blocks the ENaC channel is applied to the distal colon in an animal model. Which change in colonic transport is most expected?",
+     "options": [
+      "Increased short-chain fatty acid uptake",
+      "Increased K+ secretion",
+      "Increased electroneutral NaCl absorption in the proximal colon",
+      "Decreased aldosterone-dependent Na+ absorption and decreased K+ secretion",
+      "Increased Cl- secretion through CFTR"
+     ],
+     "answer": 3,
+     "explanation": "ENaC carries the aldosterone-regulated electrogenic Na+ uptake, and the voltage it creates drives K+ secretion, so both fall. SCFA uptake uses SMCTs and is not the target here."
+    },
+    {
+     "q": "A fasting patient still absorbs NaCl and water from the jejunum even though no glucose or amino acids are present in the lumen. Which transporter pair accounts for this?",
+     "options": [
+      "SGLT-1 and GLUT-2",
+      "NHE3 with a Cl-/HCO3- exchanger",
+      "ENaC with ROMK",
+      "NKCC1 with CFTR"
+     ],
+     "answer": 1,
+     "explanation": "Between meals, NHE3 and a Cl-/HCO3- exchanger work together to absorb NaCl electroneutrally. SGLT-1 needs glucose, and NKCC1 with CFTR is the secretory pathway."
+    },
+    {
+     "q": "A biopsy of the duodenum shows submucosal glands that secrete a thick alkaline mucus. Which stimuli most directly increase their output?",
+     "options": [
+      "Gastrin and histamine",
+      "CCK and somatostatin",
+      "Secretin and vagal activity",
+      "Aldosterone and angiotensin II",
+      "Motilin and serotonin"
+     ],
+     "answer": 2,
+     "explanation": "Brunner glands protect the proximal duodenum from acid and are driven by secretin and the vagus. Gastrin and histamine act on the stomach's parietal cells."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Building pancreatic juice",
+     "text": "- Acinar cells: make enzymes on rough ER, store them in zymogen granules, release them on Ca2+ signals (CCK, ACh, GRP).\n- Centroacinar and duct cells: make the watery part, then ducts swap Cl- for HCO3- (needs CFTR to recycle Cl-). Main driver is secretin via cAMP, helped by ACh.\n- Flow rate rule: low flow, juice is Cl- rich; high flow, juice is HCO3- rich.\n- Autonomic tone: vagus up, sympathetic (celiac and superior mesenteric plexus) down.\n\nCCK release from I cells is helped along by two releasing peptides: one made by intestinal epithelial cells (CCK-releasing peptide) and one carried in pancreatic juice itself (monitor peptide). Both can be released by nerves, which matters for the cephalic and gastric phases."
+    },
+    {
+     "heading": "Small intestine helpers besides crypt enterocytes",
+     "text": "- Brunner glands (duodenum): thick mucus that shields the first part of the duodenum from acid; turned on by secretin and the vagus.\n- Goblet cells: single-cell mucus glands all along the small bowel, also found in airways.\n- Paneth cells: deep in the crypts, release lysozyme as part of innate defense.\n- Duodenal surface: secretes HCO3- (carbonic anhydrase, CFTR, Cl-/HCO3- exchangers, NBC-1) right past the pylorus to protect against acid and pepsin.\n- Crypt Cl- channels: CFTR opens with cAMP (VIP); TMEM16A opens with Ca2+ (ACh, serotonin)."
+    },
+    {
+     "heading": "Colon: three ways to absorb fluid",
+     "text": "1. Electroneutral NaCl uptake in the proximal colon, using the same exchanger pair as the small bowel between meals.\n2. Short-chain fatty acids (made by bacteria) taken up with Na+ by sodium-monocarboxylate transporters, driven by the low cell Na+ from the basolateral Na+/K+ ATPase.\n3. Electrogenic Na+ entry through ENaC, mainly in the distal colon and boosted by aldosterone; Cl- and water follow between cells, and this same setup secretes K+.\n\nWater always moves passively here, following the solute."
+    },
+    {
+     "heading": "Diarrhea: definitions and consequences",
+     "text": "- Definition: more frequent, looser stools, usually more than about 300 g/day in Western diets.\n- Time frame: acute is under about 3 to 4 weeks, longer is chronic.\n- Volume loss: isosmotic fluid loss shrinks ECF and effective circulating volume, leading to hypotension and, if severe, acute kidney injury or hypovolemic shock.\n- Acid-base: gut secretions are alkaline, so losing them causes a hyperchloremic, normal anion gap metabolic acidosis.\n- Potassium: faster colonic flow pulls more K+ out, so hypokalemia follows."
     }
    ]
   },
@@ -696,7 +1385,18 @@
    "block": "GI",
    "title": "Digestion and absorption (PHY 44)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "Substances cross the intestinal lining either through cells (apical entry, basolateral exit) or between cells through tight junctions (paracellular route).",
+    "The small intestine is about 6 m long: duodenum about 0.3 m, jejunum about 2.3 m and ileum about 3.4 m.",
+    "Villi absorb, crypts secrete ions and water, and the muscularis mucosae moves the villi to improve contact with chyme; cellulose cannot be digested at all.",
+    "Glucose and galactose can be taken up against a gradient through Na+-coupled SGLT1, but fructose can only move down its gradient through GLUT5.",
+    "Endopeptidases (pepsin, trypsin, chymotrypsin, elastase) cut inside protein chains; exopeptidases (carboxypeptidase A and B) trim amino acids off the ends.",
+    "Each amino acid class (neutral, basic, acidic, imino) has its own carriers on both the apical and basolateral membranes.",
+    "Fat digestion starts in the stomach with lingual and gastric lipase but stays incomplete because gastric lipase cannot cut the middle ester bond of a triglyceride.",
+    "Colipase keeps pancreatic lipase attached to the bile-salt coated droplet; without it bile salts would knock lipase off.",
+    "B12 is released from food by pepsin, carried by haptocorrin, handed to intrinsic factor once pancreatic proteases digest haptocorrin, absorbed in the distal ileum and carried in blood by transcobalamin.",
+    "Body iron is controlled at absorption, not excretion: when liver ferritin stores are full the liver releases hepcidin, which blocks enterocyte iron uptake."
+   ],
    "cards": [
     {
      "front": "After amylase carbohydrates are digested by what enzyme(s)?",
@@ -817,6 +1517,66 @@
     {
      "front": "Fructose is absorbed by a _____ facilitated diffusion transporter.",
      "back": "GLUT-5\n\nFructose enters the enterocyte by GLUT-5, a facilitated diffusion carrier, not Na+-coupled. It leaves the cell through GLUT-2."
+    },
+    {
+     "front": "Role of colipase",
+     "back": "Anchors pancreatic lipase to the bile-salt coated fat droplet so bile salts do not displace it."
+    },
+    {
+     "front": "Why is lipid digestion in the stomach incomplete?",
+     "back": "Gastric lipase cannot cleave the middle (position 2) ester bond of triglyceride."
+    },
+    {
+     "front": "Apical transporter for long chain fatty acids",
+     "back": "Microvillus membrane fatty acid-binding protein (MVM-FABP)."
+    },
+    {
+     "front": "How does abetalipoproteinemia cause steatorrhea?",
+     "back": "No apoproteins are made, so chylomicrons cannot form and fat stays trapped in enterocytes."
+    },
+    {
+     "front": "How does small bowel bacterial overgrowth cause fat malabsorption?",
+     "back": "Bacteria deconjugate bile salts, which are then absorbed too early, before fat digestion is done."
+    },
+    {
+     "front": "Why does tropical sprue cause malabsorption?",
+     "back": "Loss of absorbing enterocytes reduces the absorptive surface."
+    },
+    {
+     "front": "Haptocorrin (R protein)",
+     "back": "B12-binding protein in saliva and gastric juice; pancreatic proteases digest it so B12 can move to intrinsic factor."
+    },
+    {
+     "front": "Plasma carrier of vitamin B12",
+     "back": "Transcobalamin; takes B12 to the liver for storage or to marrow."
+    },
+    {
+     "front": "Hepcidin",
+     "back": "Liver hormone released when iron stores are full; blocks intestinal iron uptake to prevent overload."
+    },
+    {
+     "front": "Basolateral iron exporter of the enterocyte",
+     "back": "Ferroportin."
+    },
+    {
+     "front": "How free dietary iron enters the enterocyte",
+     "back": "Brush border Fe3+ reductase makes Fe2+, which enters through DCT1."
+    },
+    {
+     "front": "Distribution of total body iron",
+     "back": "About 70% in hemoglobin, about 3% in myoglobin, most of the rest stored with ferritin."
+    },
+    {
+     "front": "Amino acid carriers in the enterocyte",
+     "back": "Separate carriers for neutral, basic, acidic and imino amino acids, on both apical and basolateral membranes."
+    },
+    {
+     "front": "Vitamin D deficiency in children vs adults",
+     "back": "Rickets in children, osteomalacia in adults."
+    },
+    {
+     "front": "Effect of folate or B12 deficiency on blood cells",
+     "back": "Impaired DNA synthesis gives megaloblastic anemia, and all formed elements fall."
     }
    ],
    "questions": [
@@ -1117,6 +1877,112 @@
      ],
      "answer": 1,
      "explanation": "Fructose enters the enterocyte by GLUT-5, a facilitated diffusion carrier, not Na+-coupled. It leaves the cell through GLUT-2."
+    },
+    {
+     "q": "A 4-year-old boy with cystic fibrosis has bulky, greasy, foul-smelling stools and trouble seeing in dim light. Which defect most directly explains both problems?",
+     "options": [
+      "Lack of brush border lactase",
+      "Loss of intrinsic factor",
+      "Too little pancreatic lipase reaching the duodenum",
+      "Blocked chylomicron assembly from absent apoproteins",
+      "Excess gastric acid"
+     ],
+     "answer": 2,
+     "explanation": "Thick secretions in cystic fibrosis block pancreatic enzyme delivery, so fat is not digested and fat-soluble vitamins such as A are lost with it. Apoprotein failure (abetalipoproteinemia) is a different, inherited disorder."
+    },
+    {
+     "q": "A 46-year-old man has recurrent duodenal ulcers, diarrhea with oily stools and a very high fasting gastrin. Which mechanism best explains his steatorrhea?",
+     "options": [
+      "Acid in the duodenum inactivates pancreatic lipase",
+      "Gastrin blocks bile salt secretion",
+      "Loss of absorbing cells from villus atrophy",
+      "Lack of NPC1L1 transporters",
+      "Bacterial deconjugation of bile salts"
+     ],
+     "answer": 0,
+     "explanation": "A gastrin-secreting tumor drives so much acid that duodenal contents are not neutralized and lipase is inactivated. Villus atrophy is the mechanism in sprue, not gastrinoma."
+    },
+    {
+     "q": "An infant has fat malabsorption, poor growth and almost no chylomicrons or VLDL in plasma. Intestinal biopsy shows enterocytes loaded with lipid droplets. Which step of fat assimilation is defective?",
+     "options": [
+      "Emulsification by bile salts",
+      "Lipase anchoring by colipase",
+      "Uptake of cholesterol through NPC1L1",
+      "Intraluminal hydrolysis of triglyceride",
+      "Synthesis of apoproteins needed to build chylomicrons"
+     ],
+     "answer": 4,
+     "explanation": "Fat gets into the enterocytes but cannot leave because chylomicrons need apoproteins, which is abetalipoproteinemia. A problem with digestion or micelles would leave fat in the lumen, not inside the cells."
+    },
+    {
+     "q": "A 58-year-old man with chronic pancreatitis has steatorrhea and a low serum vitamin B12, even though his stomach is normal. Why does pancreatic disease reduce B12 absorption?",
+     "options": [
+      "The pancreas secretes intrinsic factor",
+      "Bicarbonate is needed for ileal B12 receptors to form",
+      "Pancreatic lipase releases B12 from micelles",
+      "Pancreatic proteases are needed to free B12 from haptocorrin",
+      "Pancreatic enzymes carry B12 into lymph"
+     ],
+     "answer": 3,
+     "explanation": "B12 first binds haptocorrin in the stomach; pancreatic proteases must digest haptocorrin so B12 can bind intrinsic factor for ileal uptake. Intrinsic factor comes from gastric parietal cells, not the pancreas."
+    },
+    {
+     "q": "A 49-year-old man has bronze skin, diabetes and liver enlargement from iron overload. Testing shows inappropriately low hepcidin. Which process is most likely increased?",
+     "options": [
+      "Renal iron excretion",
+      "Intestinal iron absorption",
+      "Hemoglobin breakdown",
+      "Storage of iron as hemosiderin in red cells",
+      "Loss of iron in bile"
+     ],
+     "answer": 1,
+     "explanation": "Hepcidin normally limits intestinal iron uptake when stores are full; without enough of it, absorption keeps going and iron builds up. The body has no regulated pathway to excrete iron through the kidney."
+    },
+    {
+     "q": "After removal of most of her terminal ileum for Crohn disease, a 33-year-old woman has a shrunken bile acid pool and steatorrhea. Which dietary fat is best absorbed in her situation?",
+     "options": [
+      "Long chain triglycerides",
+      "Cholesterol esters",
+      "Medium chain triglycerides",
+      "Phospholipids",
+      "Fat-soluble vitamin supplements in oil"
+     ],
+     "answer": 2,
+     "explanation": "Medium chain fatty acids are relatively water soluble, need little micelle help and go straight to portal blood rather than chylomicrons. Long chain fats depend on bile salt micelles, which she lacks."
+    },
+    {
+     "q": "A 70-year-old man with a surgical blind loop of small bowel develops steatorrhea that improves with antibiotics. Which mechanism links the blind loop to his fat malabsorption?",
+     "options": [
+      "Bacteria secrete lipase inhibitors",
+      "Bacteria break down intrinsic factor",
+      "Bacteria deconjugate bile salts so they are absorbed before fat digestion finishes",
+      "Bacteria block apoprotein synthesis",
+      "Bacteria raise duodenal pH"
+     ],
+     "answer": 2,
+     "explanation": "Overgrowing bacteria deconjugate bile salts, which are then absorbed early and are unavailable for micelles. Antibiotics reduce the bacteria and restore micelle formation."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Absorptive structure and routes",
+     "text": "- Enterocytes on the villi absorb; their microvilli form the brush border.\n- Villus capillaries carry most nutrients to the liver through the portal vein; lacteals carry most fat into lymph.\n- Crypts secrete ions and water; enteroendocrine cells release hormones and paracrines.\n- The muscularis mucosae moves villi to keep them in contact with gut contents.\n- Two routes across the lining: through the cell (cellular) or between cells via tight junctions and lateral spaces (paracellular).\n- Small intestine about 6 m: duodenum about 0.3 m, jejunum about 2.3 m, ileum about 3.4 m."
+    },
+    {
+     "heading": "Protein digestion and absorption",
+     "text": "- Endopeptidases cut inside chains: pepsin in the stomach; trypsin, chymotrypsin and elastase in the small intestine.\n- Exopeptidases remove end residues: carboxypeptidase A and B.\n- Enterokinase turns on trypsin, which then activates itself and the other pancreatic zymogens.\n- Apical side: amino acids enter by Na+-coupled carriers, with separate carriers for neutral, basic, acidic and imino classes. Di- and tripeptides enter with H+, and the brush border Na+/H+ exchanger keeps that H+ gradient going.\n- Peptides are split to amino acids inside the cell, and amino acids leave the basolateral side by class-specific facilitated diffusion."
+    },
+    {
+     "heading": "Lipid digestion and causes of steatorrhea",
+     "text": "- Stomach: lingual and gastric lipase (from chief cells) begin breaking down triglyceride; churning emulsifies fat; CCK slows emptying to give more time. Gastric acid protonates freed fatty acids, and lipolysis stays incomplete because the position 2 ester is not cut.\n- Small intestine: pancreatic lipase with colipase, cholesterol esterase and phospholipase A2 finish the job. Bile salts form micelles needed for uptake.\n- Uptake: long chain fatty acids use MVM-FABP; cholesterol uses NPC1L1. Inside the cell lipids are re-esterified and packed into chylomicrons, which need apoproteins.\n\nAny broken step causes steatorrhea and loss of vitamins A, D, E and K:\n- Pancreatic insufficiency (chronic pancreatitis, cystic fibrosis): too little lipase.\n- Acid duodenum (gastrinoma, pancreatitis): lipase inactivated by unneutralized acid.\n- Bile salt loss (ileal resection): poor micelle formation.\n- Bacterial overgrowth: bile salts deconjugated and absorbed too early.\n- Tropical sprue: fewer absorbing cells.\n- Abetalipoproteinemia: no apoproteins, so no chylomicrons."
+    },
+    {
+     "heading": "Vitamin B12, folate and blood cell production",
+     "text": "- Steps: pepsin frees B12 from food protein; B12 binds haptocorrin (R protein) from saliva and gastric juice; pancreatic proteases digest haptocorrin; B12 then binds intrinsic factor; the complex is taken up by receptor-mediated endocytosis in the distal ileum; transcobalamin carries B12 in blood to the liver for storage or to marrow.\n- Intrinsic factor from parietal cells protects B12 from pancreatic enzymes. Gastrectomy or gastric mucosal damage removes it, and these patients need B12 injections.\n- Most other water-soluble vitamins use Na+-dependent cotransport.\n- Folate and B12 are both needed for DNA synthesis. Fast-dividing marrow cells cannot divide properly without them, giving megaloblastic anemia with all formed elements reduced."
+    },
+    {
+     "heading": "Iron and calcium",
+     "text": "- About 70% of body iron is in hemoglobin, about 3% in myoglobin, and most of the rest is stored bound to ferritin. Transferrin carries iron in plasma.\n- Heme iron is taken up by a carrier and freed inside the cell by heme oxygenase (main route on a mixed diet).\n- Free Fe3+ is reduced to Fe2+ by a brush border Fe3+ reductase and enters through DCT1; some enters bound to transferrin that enterocytes secrete into the lumen.\n- Ferroportin moves iron out of the enterocyte into the blood.\n- Gastric acid helps make dietary iron available, which is why iron deficiency is common after gastrectomy.\n- Hepcidin from the liver blocks enterocyte iron uptake when stores are full.\n- Calcitriol raises intestinal Ca2+ absorption by inducing calbindin and a Ca2+-ATPase. Lack of vitamin D, or poor kidney activation, causes rickets in children and osteomalacia in adults."
     }
    ]
   },
@@ -1125,7 +1991,18 @@
    "block": "GI",
    "title": "Liver functions (PHY 45)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "The liver is the largest internal organ (about 3 to 5% of body weight) and gets portal blood from the stomach, intestines, pancreas and spleen plus oxygenated blood from the hepatic artery.",
+    "Its major jobs are bile formation, bilirubin handling, nutrient metabolism, hormonal roles (such as making IGF-1 under growth hormone) and detoxification.",
+    "The liver makes nearly all plasma proteins, including albumin (the main source of plasma oncotic pressure) and clotting factors, and it turns ammonia into urea.",
+    "Liver failure lowers albumin (edema, low effective volume) and clotting factors (bleeding risk).",
+    "First-pass detoxification uses Kupffer cells as a first barrier, then phase I (cytochrome P450) and phase II (conjugation) reactions in hepatocytes.",
+    "Bile excretes large or protein-bound substances the kidney cannot filter, such as steroid hormones, lipophilic drugs and heavy metals.",
+    "Zone 1 (periportal) hepatocytes get the most oxygen and nutrients; zone 3 (pericentral) cells are the most sensitive to ischemia and make the most bile acids.",
+    "The liver secretes about 30 g of bile acids a day but synthesizes only about 0.5 g, because most of the pool is recycled; losing the ileum can raise synthesis more than 10-fold.",
+    "Cholangiocytes reclaim useful solutes, swap Cl- for HCO3-, break down glutathione with GGT, and add water under secretin via aquaporins.",
+    "Bile pigments (bilirubin from heme) are waste products that color bile and stool; bile salts are the detergents needed for fat digestion. They are different things."
+   ],
    "cards": [
     {
      "front": "Bile secretion is driven by the secretion of",
@@ -1142,6 +2019,66 @@
     {
      "front": "Bilirubin in the circulation is",
      "back": "All of the above\n\nBilirubin from heme breakdown is lipid-soluble and unconjugated. To travel in blood it binds albumin, and the lab calls this unconjugated form indirect bilirubin. The liver conjugates it with glucuronic acid to make it water soluble."
+    },
+    {
+     "front": "Which organs drain into the hepatic portal vein?",
+     "back": "Stomach, small and large intestines, pancreas and spleen."
+    },
+    {
+     "front": "Most abundant plasma protein, made by the liver",
+     "back": "Albumin, the main determinant of plasma oncotic pressure."
+    },
+    {
+     "front": "Albumin level below which edema is expected in liver disease",
+     "back": "Below about 2.5 g/dL."
+    },
+    {
+     "front": "How does the liver mediate growth hormone's indirect effects?",
+     "back": "GH stimulates hepatic release of IGF-1, which acts on target tissues."
+    },
+    {
+     "front": "Metabolic (diabetogenic) effects of GH",
+     "back": "Insulin resistance, less glucose uptake and use, higher blood glucose and insulin."
+    },
+    {
+     "front": "First line of hepatic defense against gut-derived toxins",
+     "back": "Kupffer cells (phagocytes in the sinusoids)."
+    },
+    {
+     "front": "Phase I vs phase II hepatic reactions",
+     "back": "Phase I: cytochrome P450 oxidation, hydroxylation. Phase II: conjugation to increase water solubility."
+    },
+    {
+     "front": "Why are steroid hormones and heavy metals excreted in bile rather than urine?",
+     "back": "They are large or protein-bound and cannot be filtered by the glomerulus."
+    },
+    {
+     "front": "Which liver zone is most sensitive to ischemia?",
+     "back": "Zone 3 (pericentral, near the central vein)."
+    },
+    {
+     "front": "Cells in the space of Disse that store vitamin A",
+     "back": "Stellate (Ito) cells."
+    },
+    {
+     "front": "Daily bile acid secretion vs synthesis",
+     "back": "About 30 g/day secreted vs about 0.5 g/day synthesized."
+    },
+    {
+     "front": "Secondary bile acid that is relatively cytotoxic",
+     "back": "Lithocholic acid (from chenodeoxycholic acid)."
+    },
+    {
+     "front": "Enzyme on cholangiocytes that breaks down glutathione in bile",
+     "back": "Gamma-glutamyl transpeptidase (GGT)."
+    },
+    {
+     "front": "Why do cholangiocytes swap biliary Cl- for HCO3-?",
+     "back": "Makes bile slightly alkaline and lowers the risk of Ca2+ precipitation."
+    },
+    {
+     "front": "How does secretin increase bile flow?",
+     "back": "Raises cholangiocyte HCO3- secretion and inserts aquaporins in the apical membrane."
     }
    ],
    "questions": [
@@ -1188,6 +2125,116 @@
      ],
      "answer": 4,
      "explanation": "Bilirubin from heme breakdown is lipid-soluble and unconjugated. To travel in blood it binds albumin, and the lab calls this unconjugated form indirect bilirubin. The liver conjugates it with glucuronic acid to make it water soluble."
+    },
+    {
+     "q": "A 55-year-old man with cirrhosis has ankle and abdominal swelling and bruises easily. Serum albumin is 2.1 g/dL and PT is prolonged. Which liver function loss best explains both findings?",
+     "options": [
+      "Reduced bile acid secretion",
+      "Reduced plasma protein synthesis",
+      "Reduced bilirubin conjugation",
+      "Reduced gluconeogenesis",
+      "Reduced urea formation"
+     ],
+     "answer": 1,
+     "explanation": "The liver makes albumin (oncotic pressure, so low levels cause edema) and clotting factors (so low levels prolong PT). Poor bilirubin conjugation causes jaundice, not edema or bleeding."
+    },
+    {
+     "q": "A patient has part of the terminal ileum removed for Crohn disease. Months later, measurements show hepatic bile acid synthesis is greatly increased. What is the main reason?",
+     "options": [
+      "Bacteria convert more primary bile acids to secondary bile acids",
+      "Gallbladder concentration of bile is impaired",
+      "Less bile acid returns in portal blood, removing feedback on synthesis",
+      "Secretin release increases after resection"
+     ],
+     "answer": 2,
+     "explanation": "Normally recycled bile acids returning to the liver suppress 7alpha-hydroxylase. Without the ileum to reabsorb them, that feedback is lost and synthesis can rise more than 10-fold."
+    },
+    {
+     "q": "After an episode of severe hypotension, a patient's liver biopsy shows necrosis concentrated around the central veins. Which feature explains this pattern?",
+     "options": [
+      "Pericentral hepatocytes receive the least oxygen",
+      "Periportal hepatocytes contain the most Kupffer cells",
+      "Pericentral hepatocytes lack bile canaliculi",
+      "Periportal hepatocytes make most bile acids",
+      "Stellate cells cluster around the central vein"
+     ],
+     "answer": 0,
+     "explanation": "Blood flows from the portal triad toward the central vein, so zone 3 cells get the least oxygen and die first with poor perfusion. Zone 3, not zone 1, is also where bile acid synthesis is highest."
+    },
+    {
+     "q": "A lipophilic environmental toxin that travels tightly bound to plasma proteins is absorbed from the gut. Which route is the body most likely to use to excrete it?",
+     "options": [
+      "Glomerular filtration into urine",
+      "Exhalation through the lungs",
+      "Secretion into sweat",
+      "Uptake by hepatocytes and secretion into bile, leaving in feces"
+     ],
+     "answer": 3,
+     "explanation": "Protein-bound and lipophilic substances are not filtered by the glomerulus. Hepatocytes take them up, modify them and export them into bile, where bile salts keep them in solution for removal in stool."
+    },
+    {
+     "q": "A woman has right upper quadrant pain after fatty meals. Imaging shows no stones, but testing suggests her gallbladder contracts while the sphincter of Oddi fails to relax. What is this called?",
+     "options": [
+      "Cholestasis",
+      "Choledocholithiasis",
+      "Biliary dyskinesia",
+      "Primary biliary cholangitis",
+      "Achalasia"
+     ],
+     "answer": 2,
+     "explanation": "Biliary dyskinesia is poor coordination between gallbladder contraction and sphincter relaxation. Choledocholithiasis would require a stone in the common bile duct."
+    },
+    {
+     "q": "Which cell type is responsible for storing vitamin A in the liver?",
+     "options": [
+      "Kupffer cells",
+      "Cholangiocytes",
+      "Sinusoidal endothelial cells",
+      "Hepatic stellate (Ito) cells"
+     ],
+     "answer": 3,
+     "explanation": "Stellate (Ito) cells sit in the space of Disse and store vitamin A. Kupffer cells are the sinusoidal macrophages."
+    },
+    {
+     "q": "A student confuses bile pigments with bile salts. Which statement correctly applies to bile pigments but NOT to bile salts?",
+     "options": [
+      "They are waste products of heme breakdown",
+      "They emulsify dietary fat",
+      "They are made from cholesterol by 7alpha-hydroxylase",
+      "They are conjugated with glycine or taurine",
+      "They are reabsorbed by ASBT in the terminal ileum"
+     ],
+     "answer": 0,
+     "explanation": "Bilirubin comes from heme and is excreted as waste, giving bile and stool their color. The other options describe bile salts, which are made from cholesterol and needed for fat digestion."
+    },
+    {
+     "q": "Shortly after a meal, bile flow out of the liver increases and the bile becomes more dilute and alkaline. Which hormone acting on cholangiocytes is mainly responsible?",
+     "options": [
+      "Cholecystokinin",
+      "Gastrin",
+      "Secretin",
+      "Motilin"
+     ],
+     "answer": 2,
+     "explanation": "Secretin increases cholangiocyte HCO3- secretion and aquaporin insertion, diluting bile and raising flow. CCK mainly empties the gallbladder."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Microscopic layout",
+     "text": "- Portal triad: a branch of the portal vein, a branch of the hepatic artery and a bile duct running together.\n- Sinusoids: very leaky (fenestrated) capillaries so albumin and albumin-bound molecules reach hepatocytes.\n- Kupffer cells: macrophages in the sinusoids that clear damaged red cells and gut-derived particles.\n- Space of Disse: gap between sinusoid endothelium and hepatocytes; stellate (Ito) cells there store vitamin A.\n- Bile canaliculi: tiny channels between hepatocytes that drain into ductules, then larger ducts.\n\nZones run from the portal triad (zone 1) to the central vein (zone 3). Where damage sits on biopsy hints at the cause: zone 3 injury suggests poor perfusion."
+    },
+    {
+     "heading": "Bile acid synthesis and recycling",
+     "text": "- Cholesterol 7alpha-hydroxylase is the rate-limiting step.\n- Primary bile acids (made by hepatocytes): cholic acid and chenodeoxycholic acid.\n- Secondary bile acids (made by colonic bacteria): deoxycholic acid (from cholic), ursodeoxycholic and lithocholic acid (from chenodeoxycholic). Lithocholic acid is fairly toxic to cells.\n- Conjugation with glycine or taurine lowers the pKa, so they stay ionized and stay in the lumen.\n- Feedback: more bile acid returning in portal blood suppresses synthesis; less return (ileal resection, binding drugs) ramps it up."
+    },
+    {
+     "heading": "Bile path and gallbladder",
+     "text": "Hepatocytes pump bile acids into canaliculi (BSEP), water follows, and the result is modified in the ductules (hepatic bile) and again in the gallbladder (gallbladder bile).\n\n- Filling: with the sphincter of Oddi closed, bile backs up into the gallbladder.\n- Concentrating: gallbladder epithelium absorbs salt and water isosmotically; overconcentration favors stones.\n- Emptying: starts about 30 minutes after a meal, driven by CCK and vagal input, which contract the gallbladder and relax the sphincter.\n- Biliary dyskinesia: contraction and sphincter relaxation are not coordinated."
+    },
+    {
+     "heading": "Bilirubin in one line each",
+     "text": "- Source: heme breakdown (mostly old red cells).\n- In blood: not water soluble, rides on albumin (unconjugated, indirect).\n- In the liver: conjugated with glucuronic acid, becomes water soluble.\n- Out: secreted in bile, leaves in feces and some in urine; pigments also have an enterohepatic circuit."
     }
    ]
   },
@@ -1196,7 +2243,18 @@
    "block": "Endocrine",
    "title": "Endocrine overview",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "A messenger counts as endocrine only if blood carries it to its target; without blood transport it is autocrine, paracrine or juxtacrine.",
+    "Neuroendocrine cells, mostly in the hypothalamus, receive neural input and turn action potentials into hormone release, linking the nervous and endocrine systems.",
+    "Exocrine glands keep ducts to an epithelial surface, while endocrine glands lose that link and secrete across the basement membrane into blood.",
+    "Many organs that are not classic glands make hormones: atria (ANP), kidney (EPO, renin, calcitriol), fat cells (leptin) and GI endocrine cells.",
+    "Peptide hormones go from preprohormone to prohormone to hormone, with the final cut made inside the secretory granule.",
+    "One prohormone can hold several hormones (POMC contains ACTH) or be cut differently by tissue (proglucagon becomes glucagon in alpha cells but GLP-1 in gut cells).",
+    "Stored hormones are usually released when intracellular Ca2+ rises; renin is released when intracellular Ca2+ falls and PTH when plasma Ca2+ falls.",
+    "Steroid and thyroid hormone output is set by the rate of synthesis (the rate-limiting enzyme), since they are not stored in vesicles.",
+    "Only the free fraction of a bound hormone (under 1% for lipophilic hormones) acts on targets and drives feedback; binding stretches half-life from minutes to days.",
+    "Endocrine disorders fall into three groups: too little hormone, target resistance, and too much hormone."
+   ],
    "cards": [
     {
      "front": "Which of the following hormones is transported in the blood bound to a special carrier protein and albumin?",
@@ -1309,6 +2367,66 @@
     {
      "front": "Which of the following hormones are transported in the blood mostly bound to their special hormone binding proteins?",
      "back": "- Calcitriol\n- Cortisol\n- Aldosterone\n- Thyroid hormone (T3, T4)\n\nThe lipophilic hormones need binding proteins in blood: calcitriol (vitamin D binding protein), cortisol (CBG), aldosterone, and T3/T4 (TBG). Epinephrine, GH, ACTH and oxytocin are water soluble and mostly free."
+    },
+    {
+     "front": "The one absolute requirement for a signal to be called endocrine",
+     "back": "It must be carried by the blood to reach its target."
+    },
+    {
+     "front": "Hormones made by the kidney",
+     "back": "Erythropoietin, renin and calcitriol."
+    },
+    {
+     "front": "C peptide",
+     "back": "Piece cut from proinsulin inside the granule and secreted in equal amounts with insulin."
+    },
+    {
+     "front": "Proopiomelanocortin (POMC)",
+     "back": "Prohormone that contains ACTH along with other hormone sequences."
+    },
+    {
+     "front": "Proglucagon processing by tissue",
+     "back": "Becomes glucagon in pancreatic alpha cells and GLP-1 in gut endocrine cells."
+    },
+    {
+     "front": "Stored hormone released when intracellular Ca2+ falls",
+     "back": "Renin."
+    },
+    {
+     "front": "How is secretion of steroid hormones regulated?",
+     "back": "By changing the rate of synthesis through the rate-limiting enzyme, since they are not stored."
+    },
+    {
+     "front": "Precursor of serotonin",
+     "back": "Tryptophan."
+    },
+    {
+     "front": "Effect of estrogen on TBG and thyroid tests at steady state",
+     "back": "TBG rises; total T4 ends up high while free T4 returns to normal."
+    },
+    {
+     "front": "Example of hormone receptor upregulation",
+     "back": "Estrogen in late pregnancy increases oxytocin receptors on uterine smooth muscle."
+    },
+    {
+     "front": "Example of receptor downregulation causing hormone resistance",
+     "back": "Chronic hyperinsulinemia lowers insulin receptor number in type 2 diabetes."
+    },
+    {
+     "front": "Effect of Gi activation",
+     "back": "Lowers cAMP and PKA activity (opposite of Gs)."
+    },
+    {
+     "front": "Gq pathway",
+     "back": "PLC makes IP3 (releases stored Ca2+) and DAG (with Ca2+ activates PKC)."
+    },
+    {
+     "front": "Receptor class used by GH, prolactin, insulin and IGF-1",
+     "back": "Catalytic (tyrosine kinase-linked) cell surface receptors."
+    },
+    {
+     "front": "Non-genomic action of a steroid",
+     "back": "A lipophilic hormone such as estrogen acting through a cell surface receptor instead of gene transcription."
     }
    ],
    "questions": [
@@ -1456,6 +2574,100 @@
      ],
      "answer": 2,
      "explanation": "The lipophilic hormones use intracellular receptors: cortisol, aldosterone, thyroid hormone (T3/T4) and calcitriol (a steroid-like vitamin D hormone). Everything else on the list is a peptide or catecholamine and uses a cell surface receptor."
+    },
+    {
+     "q": "A 29-year-old woman taking an estrogen-containing contraceptive has a total T4 above the reference range. She feels well, and her free T4 and TSH are normal. Which explanation best fits?",
+     "options": [
+      "Primary hyperthyroidism",
+      "A TSH-secreting pituitary tumor",
+      "Increased TBG with compensated, normal free hormone",
+      "Thyroid hormone resistance",
+      "Decreased hepatic clearance of free T4"
+     ],
+     "answer": 2,
+     "explanation": "Estrogen raises liver TBG production; free T4 dips, the axis briefly makes more, and the new steady state has high total but normal free T4, so she is euthyroid. True hyperthyroidism would raise free T4 and suppress TSH."
+    },
+    {
+     "q": "A 34-year-old nurse has repeated episodes of hypoglycemia. During an episode, plasma insulin is very high but C peptide is very low. Which explanation is most likely?",
+     "options": [
+      "An insulin-secreting islet tumor",
+      "Injection of exogenous insulin",
+      "Insulin receptor downregulation",
+      "A sulfonylurea overdose",
+      "Increased GLP-1 secretion"
+     ],
+     "answer": 1,
+     "explanation": "Endogenous insulin is cut from proinsulin with C peptide released in equal amounts, so a tumor or sulfonylurea would raise both. High insulin with low C peptide points to injected insulin."
+    },
+    {
+     "q": "A 55-year-old man with obesity has fasting glucose of 160 mg/dL and a fasting insulin well above normal. Which type of endocrine disorder does this pattern represent?",
+     "options": [
+      "Hormone deficiency from gland destruction",
+      "Hormone excess from a tumor",
+      "Excess hormone from a stimulating antibody",
+      "Loss of a trophic hormone",
+      "Hormone resistance at the target cell"
+     ],
+     "answer": 4,
+     "explanation": "High insulin with high glucose means targets are not responding, which is hormone resistance, partly from insulin receptor downregulation. Gland destruction (type 1 diabetes) would give low insulin."
+    },
+    {
+     "q": "A drug that blocks phospholipase C is applied to several tissues. Which hormone response is most likely to be blunted?",
+     "options": [
+      "ADH-induced contraction of vascular smooth muscle through V1 receptors",
+      "ADH-induced water reabsorption through V2 receptors",
+      "Cortisol-induced gene transcription in liver",
+      "Insulin-induced glucose uptake in muscle",
+      "Epinephrine-induced increase in heart rate through beta1 receptors"
+     ],
+     "answer": 0,
+     "explanation": "V1 receptors couple to Gq, which needs PLC to make IP3 and DAG. V2 and beta1 receptors use Gs and cAMP, cortisol uses an intracellular receptor, and insulin uses a tyrosine kinase receptor."
+    },
+    {
+     "q": "Which of the following hormones would be expected to have the longest plasma half-life?",
+     "options": [
+      "Epinephrine",
+      "Insulin",
+      "ACTH",
+      "Thyroxine",
+      "TRH"
+     ],
+     "answer": 3,
+     "explanation": "Thyroxine is over 99% protein bound, which keeps it from being filtered or quickly taken up and stretches its half-life to days. The others circulate mostly free and are cleared within minutes."
+    },
+    {
+     "q": "In an experiment, a toxin blocks vesicle exocytosis in all endocrine cells. Secretion of which hormone would continue most normally?",
+     "options": [
+      "Insulin",
+      "Epinephrine",
+      "ACTH",
+      "Prolactin",
+      "Cortisol"
+     ],
+     "answer": 4,
+     "explanation": "Steroids such as cortisol are not stored in vesicles; they diffuse out as soon as they are made, and their output is set by the rate-limiting synthetic enzyme. Peptides and catecholamines depend on vesicle exocytosis."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Local vs systemic control",
+     "text": "- Local (intrinsic) control stays inside one organ: autocrine, paracrine and contact-dependent signals (gap junctions, juxtacrine).\n- Systemic (extrinsic) control coordinates many organs toward a shared goal: the nervous, endocrine and neuroendocrine systems.\n- Endocrine signaling needs blood transport, reaches cells throughout the body and affects only cells with receptors. Endocrine cells are often controlled by other hormones.\n- Neuroendocrine cells are neurons that release hormones into blood, mostly in the hypothalamus."
+    },
+    {
+     "heading": "Chemical classes",
+     "text": "- Peptides and proteins: water soluble. Can be as short as 3 amino acids (TRH) or multi-chain proteins (insulin, FSH, LH, hCG).\n- Amines from tyrosine: one tyrosine gives catecholamines (epinephrine, norepinephrine, dopamine); two give thyroid hormones. Tryptophan gives serotonin.\n- Steroids from cholesterol: adrenal cortex and sex steroids, lipid soluble.\n- Note: thyroid hormone is grouped with amines by origin but behaves like a lipophilic hormone (carrier bound, intracellular receptor, not stored in vesicles)."
+    },
+    {
+     "heading": "Synthesis, storage and secretion",
+     "text": "- Peptides use the normal protein pathway: preprohormone, prohormone, then hormone. Insulin's C peptide stays in the granule and is released in equal amounts with insulin.\n- Some prohormones hold several hormones (POMC), and some are processed into different lengths or products by tissue (somatostatin from hypothalamus vs gut D cells; proglucagon to glucagon or GLP-1).\n- Peptides and catecholamines are stored in vesicles and released by exocytosis when intracellular Ca2+ rises. Catecholamines are charged and need transporters to cross membranes.\n- Exceptions: renin release is triggered by a fall in intracellular Ca2+, and PTH by a fall in plasma Ca2+.\n- Steroids and thyroid hormone diffuse out as made; output is controlled through the rate-limiting enzyme."
+    },
+    {
+     "heading": "Transport, binding proteins and elimination",
+     "text": "- Lipophilic hormones are more than 99% bound: specific proteins (TBG, CBG, sex hormone binding globulin) plus nonspecific albumin and prealbumin. The bound pool is a quick reserve and lets hormone reach farther parts of a tissue.\n- Only free hormone acts and feeds back. Water-soluble hormones circulate free, so total equals active.\n- Binding proteins come from the liver. If they rise (estrogen raises TBG), free hormone dips, the axis makes more, and a new steady state has high total but normal free hormone. Measure free levels to judge function.\n- Hormones are cleared mostly by liver metabolism (phase I reactions, then conjugation such as glucuronidation or sulfation) and excreted in bile or urine; target cells can also take up and degrade them. Urine hormone tests assume normal kidney handling."
+    },
+    {
+     "heading": "Receptors and signaling",
+     "text": "- Receptors define target cells. Their number, subtype and affinity set the size of the response.\n- Upregulation example: estrogen in late pregnancy increases uterine oxytocin receptors. Downregulation example: chronically high insulin reduces insulin receptors in type 2 diabetes, causing resistance.\n- Surface receptors (water-soluble hormones): G protein coupled (releasing hormones, catecholamines) or catalytic tyrosine kinase-linked (GH, IGF-1, insulin, prolactin; some signal through STAT). Faster, shorter effects.\n- Gs raises cAMP and PKA; Gi lowers cAMP; Gq activates PLC, giving IP3 (Ca2+ release from stores) and DAG (with Ca2+ activates PKC).\n- One hormone can use different pathways by receptor subtype (ADH V1 vs V2; alpha1 vs beta adrenergic).\n- Intracellular receptors (steroids, thyroid hormone) change gene transcription: slower but longer lasting. Some lipophilic hormones, such as estrogen, also act at surface receptors (non-genomic effects)."
     }
    ]
   },
@@ -1464,7 +2676,18 @@
    "block": "Endocrine",
    "title": "Pituitary (PHY 48)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "The pituitary sits in the sella turcica of the sphenoid bone, right under the hypothalamus and just below the optic chiasm, so a growing pituitary tumor tends to press on the chiasm.",
+    "The anterior pituitary (adenohypophysis) is true glandular tissue linked to the hypothalamus by portal blood vessels, while the posterior pituitary (neurohypophysis) is neural tissue linked by axons of the hypothalamohypophyseal tract.",
+    "Anterior pituitary hormones fall into three families: the glycoproteins (TSH, FSH, LH), the POMC products (ACTH, MSH, lipotropins, beta-endorphin), and the GH/prolactin family.",
+    "TSH, FSH, LH and placental hCG share the same alpha subunit; the beta subunit is what gives each one its receptor specificity.",
+    "Tropic hormones do two jobs: in the short term they make the target gland secrete, and in the long term they keep it alive and sized, so loss causes atrophy and excess causes hyperplasia (for example a TSH-driven goiter).",
+    "GH is released in pulses about every 2 hours with the biggest burst shortly after falling asleep, and it acts both directly and indirectly through IGF-1 made in the liver.",
+    "GH is diabetogenic: it causes insulin resistance, so blood glucose and insulin both rise.",
+    "Prolactin drives milk production, while oxytocin from the posterior lobe drives milk ejection (letdown).",
+    "ADH and oxytocin are 9-amino-acid peptides made in the SON and PVN, each cut from a precursor that also releases a matching neurophysin (NP I with oxytocin, NP II with ADH).",
+    "Oxytocin release during labor is a rare positive feedback loop (Ferguson reflex): cervical stretch triggers oxytocin, which strengthens contractions and adds more stretch."
+   ],
    "cards": [
     {
      "front": "How does the hypothalamus affect the pituitary release of oxytocin?",
@@ -1629,6 +2852,66 @@
     {
      "front": "Laceration of the median eminence during traumatic injury sustained while kickboxing, resulting in the disruption of the hypothalamo-hypophyseal portal circulation would result in which of the following alterations (↑ increase, ↓ decrease, or ↔ no change) in circulating levels of hormones? [Table — A: IGF-1 ↔, PRL ↑, PTH ↓, GHRH ↔ · B: IGF-1 ↓, PRL ↑, PTH ↔, GHRH ↑ · C: IGF-1 ↑, PRL ↓, PTH ↓, GHRH ↑ · D: IGF-1 ↑, PRL ↔, PTH ↔, GHRH ↓ · E: IGF-1 ↔, PRL ↓, PTH ↑, GHRH ↓]",
      "back": "B\n\nBreaking the portal circulation stops GHRH from reaching the pituitary, so GH and IGF-1 fall, and GHRH itself rises from loss of feedback. Dopamine can no longer inhibit prolactin, so PRL rises. PTH is not controlled by the pituitary, so it does not change. That is option B."
+    },
+    {
+     "front": "Which bone cavity holds the pituitary, and what covers it?",
+     "back": "The sella turcica of the sphenoid bone, roofed by the sellar diaphragm."
+    },
+    {
+     "front": "Which pituitary cell type secretes two different hormones?",
+     "back": "Gonadotrophs, which make both FSH and LH."
+    },
+    {
+     "front": "Which anterior pituitary hormones come from acidophils, and what receptor type do they use?",
+     "back": "GH and prolactin; class 1 cytokine receptors that signal through tyrosine kinase (JAK/STAT)."
+    },
+    {
+     "front": "Which anterior pituitary hormones come from basophils, and what second messenger do they use?",
+     "back": "TSH, FSH, LH and ACTH; Gs-coupled receptors that raise cAMP."
+    },
+    {
+     "front": "What do TSH, FSH, LH and hCG share structurally, and what makes them different?",
+     "back": "An identical alpha subunit; the beta subunit sets receptor specificity."
+    },
+    {
+     "front": "Which placental hormone acts like LH, and which acts like GH and prolactin?",
+     "back": "hCG acts like LH; hPL (human chorionic somatomammotropin) acts like GH and prolactin."
+    },
+    {
+     "front": "What happens to a target gland with long-term absence versus excess of its tropic hormone?",
+     "back": "Absence: the gland atrophies and stops making hormone. Excess: hyperplasia, for example TSH excess causing goiter."
+    },
+    {
+     "front": "When is the largest daily burst of GH secretion?",
+     "back": "Within about an hour of falling asleep (GH pulses roughly every 2 hours)."
+    },
+    {
+     "front": "What is somatomedin C, and where is it made?",
+     "back": "IGF-1, made mainly in the liver in response to GH; it mediates GH's indirect growth effects."
+    },
+    {
+     "front": "Why is GH called diabetogenic?",
+     "back": "It causes insulin resistance, lowering glucose uptake and use, so blood glucose and insulin both rise."
+    },
+    {
+     "front": "GH excess before versus after growth plate closure",
+     "back": "Before: gigantism (tall stature, big organs). After: acromegaly (organomegaly, enlarged hands, feet, jaw, nose, ears)."
+    },
+    {
+     "front": "Why does milk not flow during pregnancy even though prolactin is high?",
+     "back": "Estrogen and progesterone block prolactin's lactogenic effect on the breast."
+    },
+    {
+     "front": "Which neurophysin travels with oxytocin and which with ADH?",
+     "back": "Neurophysin I with oxytocin; neurophysin II with ADH."
+    },
+    {
+     "front": "ADH V1 versus V2 receptors: location, G protein, effect",
+     "back": "V1: arterioles, Gq, Ca2+ rise, vasoconstriction. V2: collecting duct, Gs, cAMP rise, water reabsorption."
+    },
+    {
+     "front": "What does estrogen do to the uterine response to oxytocin?",
+     "back": "Increases the number of oxytocin receptors in the myometrium."
     }
    ],
    "questions": [
@@ -1923,6 +3206,112 @@
      ],
      "answer": 3,
      "explanation": "Breaking the portal circulation stops GHRH from reaching the pituitary, so GH and IGF-1 fall, and GHRH itself rises from loss of feedback. Dopamine can no longer inhibit prolactin, so PRL rises. PTH is not controlled by the pituitary, so it does not change. That is option B."
+    },
+    {
+     "q": "A 45-year-old man has gradually needed bigger shoes and rings over several years. His jaw now juts forward and his fasting glucose is newly elevated with a high insulin level. Which hormone action best explains his abnormal glucose?",
+     "options": [
+      "Growth hormone-induced insulin resistance",
+      "Prolactin suppression of GnRH",
+      "ACTH stimulation of aldosterone",
+      "TSH stimulation of thyroid hormone release",
+      "Oxytocin action on Gq receptors"
+     ],
+     "answer": 0,
+     "explanation": "This is acromegaly from excess GH after growth plate closure. GH is diabetogenic because it makes tissues insulin resistant, so glucose and insulin rise together. TSH-driven thyroid excess would not give this growth pattern."
+    },
+    {
+     "q": "A 32-year-old woman on a new antipsychotic develops missed periods and a milky nipple discharge. Pregnancy test is negative. What is the most likely mechanism?",
+     "options": [
+      "Increased TRH release from the hypothalamus",
+      "Increased oxytocin release from the posterior pituitary",
+      "Blockade of dopamine receptors on lactotrophs",
+      "Excess hCG stimulating LH receptors",
+      "Loss of estrogen inhibition of prolactin"
+     ],
+     "answer": 2,
+     "explanation": "Dopamine tonically inhibits prolactin, and many antipsychotics block dopamine receptors, so prolactin rises, causing galactorrhea and GnRH suppression with amenorrhea. TRH can stimulate prolactin but is not the drug's target."
+    },
+    {
+     "q": "A newly delivered mother says her baby latches well but milk does not let down until a few minutes into each feed. Which hormone and source are responsible for milk ejection?",
+     "options": [
+      "Prolactin from the anterior pituitary",
+      "Oxytocin from the posterior pituitary",
+      "hPL from the placenta",
+      "Estrogen from the ovary",
+      "ADH from the posterior pituitary"
+     ],
+     "answer": 1,
+     "explanation": "Letdown is oxytocin released from the posterior lobe, contracting cells around the alveoli. Prolactin from the anterior lobe makes the milk but does not eject it."
+    },
+    {
+     "q": "A woman in active labor has weak contractions that are not progressing. Stretch of the cervix normally amplifies its own stimulus through a hormone loop. Which statement describes this loop?",
+     "options": [
+      "Negative feedback of oxytocin on the hypothalamus",
+      "Negative feedback of progesterone on oxytocin receptors",
+      "Positive feedback of estrogen on LH release",
+      "Positive feedback in which cervical stretch drives oxytocin release, which increases contractions and stretch",
+      "A short-loop feedback of prolactin on dopamine"
+     ],
+     "answer": 3,
+     "explanation": "The Ferguson reflex is a neuroendocrine positive feedback loop: cervical mechanoreceptors trigger oxytocin release, stronger contractions add more stretch, and more oxytocin follows. That is why synthetic oxytocin is used to sustain labor."
+    },
+    {
+     "q": "A researcher measures plasma from a person with a posterior pituitary tumor and finds a large rise in neurophysin II. Which hormone is most likely being overproduced?",
+     "options": [
+      "Oxytocin",
+      "Prolactin",
+      "ACTH",
+      "Growth hormone",
+      "Antidiuretic hormone"
+     ],
+     "answer": 4,
+     "explanation": "Neurophysin II is cut from the same precursor as ADH and released in equal amounts. Neurophysin I goes with oxytocin, so oxytocin is the main distractor."
+    },
+    {
+     "q": "A drug is given that selectively activates the Gq-coupled ADH receptor subtype. Which effect is expected?",
+     "options": [
+      "Increased water reabsorption in the collecting duct",
+      "Arteriolar vasoconstriction and rising blood pressure",
+      "Decreased urine osmolality",
+      "Increased cAMP in principal cells",
+      "Milk ejection"
+     ],
+     "answer": 1,
+     "explanation": "The V1 receptor is Gq coupled and raises Ca2+ in vascular smooth muscle, causing vasoconstriction. Water reabsorption and cAMP rise come from the Gs-coupled V2 receptor."
+    },
+    {
+     "q": "A child with a congenital lack of TSH is examined. Besides low thyroid hormone, what change in the thyroid gland itself is expected over time?",
+     "options": [
+      "Hyperplasia and goiter",
+      "Nodular overgrowth",
+      "Normal size with low secretion",
+      "Atrophy of the gland",
+      "Increased follicle number"
+     ],
+     "answer": 3,
+     "explanation": "Tropic hormones keep their target glands healthy and sized. Without TSH the thyroid atrophies; goiter is the result of TSH excess, the opposite situation."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Two lobes, two kinds of connection",
+     "text": "- Anterior lobe: glandular epithelium. Small (parvocellular) hypothalamic neurons send releasing and inhibiting hormones to the median eminence, and portal veins carry them to the anterior lobe.\n- Posterior lobe: neural tissue. Large (magnocellular) neurons in the SON and PVN make ADH or oxytocin in the cell body, ship it down the axon, and release it into blood in the posterior lobe.\n\nAnatomy that matters clinically: the gland sits in the sella turcica under the sellar diaphragm, hangs from the stalk, and lies just under the optic chiasm. Acceleration or deceleration head injury can tear the stalk and cause hypopituitarism; tumors can compress the chiasm and cause visual field loss."
+    },
+    {
+     "heading": "Cell types and hormone families",
+     "text": "Six anterior lobe cell groups: somatotrophs (GH), lactotrophs (PRL), thyrotrophs (TSH), corticotrophs (ACTH), gonadotrophs (both FSH and LH, the one cell type that makes two hormones) and inactive stem cells.\n\n- Acidophils make GH and prolactin. Their receptors are class 1 cytokine receptors using tyrosine kinase (JAK/STAT) signaling.\n- Basophils make TSH, FSH, LH and ACTH. Their receptors are Gs-coupled and raise cAMP.\n\nFamilies:\n- Glycoproteins: TSH, FSH, LH (plus placental hCG, which acts like LH). Shared alpha subunit, unique beta subunit.\n- POMC products: ACTH, alpha/beta/gamma-MSH, lipotropins, beta-endorphin.\n- GH and prolactin: related peptides (plus placental hPL, also called hCS, which acts like both)."
+    },
+    {
+     "heading": "Growth hormone",
+     "text": "- 191-amino-acid peptide, secreted for life, the main hormone for reaching adult height.\n- Pulsatile release about every 2 hours, largest burst within the first hour of sleep; secretion climbs in childhood with a big rise around puberty.\n- Signals through JAK/STAT. Direct effects on muscle, liver and fat; indirect effects through IGF-1 (somatomedin C) from the liver, which acts on tyrosine kinase IGF receptors.\n- Metabolic: raises protein synthesis in nearly all organs; diabetogenic (insulin resistance, less glucose uptake, higher glucose and insulin).\n- Linear bone growth only until the growth plates close.\n- Excess from a somatotroph adenoma: gigantism in childhood (rare), acromegaly in adults (more common) with organ enlargement and growth of hands, feet, jaw, nose and ears."
+    },
+    {
+     "heading": "Prolactin",
+     "text": "- 199-amino-acid peptide, related to GH and hPL, signals through JAK/STAT.\n- Normally low because hypothalamic dopamine holds it down; TRH can stimulate it.\n- Drugs that block dopamine receptors (for example antipsychotics) commonly raise prolactin.\n- Actions: breast development at puberty with estrogen and progesterone; milk production in response to suckling; suppression of GnRH, which blocks ovulation and can cause infertility.\n- Prolactin is high in pregnancy but milk does not flow yet, because estrogen and progesterone block its effect on the breast."
+    },
+    {
+     "heading": "ADH and oxytocin",
+     "text": "ADH (arginine vasopressin):\n- V2 receptors on the collecting duct are Gs/cAMP coupled: more water channels, more water reabsorbed, concentrated urine, lower plasma osmolality.\n- V1 receptors on arterioles are Gq coupled: higher intracellular Ca2+, vasoconstriction, higher resistance.\n- More volume raises preload, stroke volume and cardiac output; with higher resistance, mean arterial pressure rises.\n\nOxytocin:\n- Gq receptor, PLC, IP3/DAG, Ca2+, smooth muscle contraction.\n- Estrogen increases oxytocin receptor number in the myometrium.\n- Plasma levels rise through pregnancy and come in big bursts in active labor (Ferguson reflex, positive feedback). Synthetic oxytocin is used to keep labor going.\n- Milk letdown is oxytocin; milk production is prolactin."
     }
    ]
   },
@@ -1931,7 +3320,18 @@
    "block": "Endocrine",
    "title": "Thyroid",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "The thyroid has two lobes joined by an isthmus in front of the trachea and is built from colloid-filled follicles lined by cuboidal follicular cells.",
+    "Parathyroid glands (on the back of the thyroid) and parafollicular C cells (between follicles, making calcitonin) handle calcium and play no part in thyroid hormone production, but parathyroids can be injured in thyroid surgery.",
+    "Follicular cells trap iodide from blood with the Na+/I- symporter; only about a fifth of dietary iodide is taken up and the kidney excretes the rest.",
+    "Hormone synthesis runs: iodide trapping, oxidation and iodination of thyroglobulin tyrosines (organification) into MIT and DIT, coupling into T3 and T4, then endocytosis and proteolysis to release them.",
+    "The gland releases mostly T4 (over 90%), a small share of T3, and trace inactive reverse T3; tissues convert T4 to the active T3 with 5'-deiodinase.",
+    "T4 stays in plasma much longer than T3 (about 6 days versus about 1 day) because it binds plasma proteins more tightly, which gives a slow, steady supply.",
+    "T3 raises metabolic rate by increasing Na+/K+ ATPase in most tissues (not brain, gonads or spleen), building more mitochondria, and raising O2 use and heat production.",
+    "In the heart, T3 increases beta-1 receptors, SERCA (faster relaxation) and fast myosin heavy chain (stronger, faster contraction), so cardiac output and pulse pressure rise while mean pressure stays about normal.",
+    "Thyroid hormone is essential for brain maturation around birth, so untreated newborn hypothyroidism causes permanent intellectual disability; this is why newborns are screened.",
+    "Thyroid hormone affects other endocrine systems: childhood deficiency delays puberty, adult deficiency can cause high prolactin and anovulation, and adult excess can cause gynecomastia from more androgen-to-estrogen conversion."
+   ],
    "cards": [
     {
      "front": "How does thyroid hormone exert its cellular effects?",
@@ -2036,6 +3436,66 @@
     {
      "front": "When stimulated by cold temperatures, how long does it take for thyroid hormone levels to normalize?",
      "back": "Not \"a month\" (marked wrong). Canvas did not show the key — lecture: cold adaptation takes a few days; returning from cold to heat took \"about a week\". Confirm.\n\nAnswer not confirmed by Canvas. The thyroid adjusts to temperature changes over several days, not weeks: lecture noted a few days for cold adaptation and about a week going back from cold to heat. Double check with the thyroid slides. (No slides for this lecture yet: check against her notes.)"
+    },
+    {
+     "front": "What do parafollicular C cells secrete?",
+     "back": "Calcitonin (calcium handling, not thyroid hormone)."
+    },
+    {
+     "front": "Why must surgeons be careful with structures on the back of the thyroid?",
+     "back": "The four parathyroid glands sit there; removing or damaging them disturbs calcium balance."
+    },
+    {
+     "front": "Which transporter traps iodide on the basal side of follicular cells?",
+     "back": "The Na+/I- symporter (uses the Na+ gradient)."
+    },
+    {
+     "front": "Roughly what share of dietary iodide does the thyroid take up?",
+     "back": "About one fifth; the kidney excretes the rest."
+    },
+    {
+     "front": "About how many tyrosines are on each thyroglobulin molecule?",
+     "back": "About 70."
+    },
+    {
+     "front": "What is organification?",
+     "back": "Oxidizing iodide and attaching it to thyroglobulin tyrosines to make MIT and DIT."
+    },
+    {
+     "front": "Which iodotyrosines couple to make T4, and which make T3?",
+     "back": "DIT + DIT makes T4; MIT + DIT makes T3."
+    },
+    {
+     "front": "Approximate share of T3 in thyroid gland output",
+     "back": "About 7% (T4 is over 90%, rT3 is trace and inactive)."
+    },
+    {
+     "front": "Plasma half-life of T4 versus T3",
+     "back": "T4 about 6 days; T3 about 1 day."
+    },
+    {
+     "front": "Which tissues do not increase Na+/K+ ATPase in response to T3?",
+     "back": "Brain, gonads and spleen."
+    },
+    {
+     "front": "How does T3 speed cardiac relaxation?",
+     "back": "It increases SERCA (sarcoplasmic reticulum Ca2+ ATPase) expression."
+    },
+    {
+     "front": "Effect of thyroid hormone excess on pulse pressure and mean arterial pressure",
+     "back": "Pulse pressure widens; mean arterial pressure stays about normal."
+    },
+    {
+     "front": "How does T3 affect red cell O2 delivery?",
+     "back": "Increases 2,3-DPG, making O2 unload more easily in tissues."
+    },
+    {
+     "front": "Why can hypothyroid patients hypoventilate?",
+     "back": "Thyroid hormone maintains ventilatory responses to hypoxia and hypercapnia."
+    },
+    {
+     "front": "How can hyperthyroidism cause gynecomastia?",
+     "back": "It speeds aromatization of androgens to estrogens."
     }
    ],
    "questions": [
@@ -2335,6 +3795,100 @@
      ],
      "answer": 2,
      "explanation": "hCG shares its alpha subunit with TSH, and at the high levels of early pregnancy it can weakly stimulate the TSH receptor. That can cause mild, temporary hyperthyroidism in the first trimester. (No slides for this lecture yet: check against her notes.)"
+    },
+    {
+     "q": "Two days after a total thyroidectomy, a 44-year-old woman has tingling around her mouth and carpopedal spasm. Which structures were most likely injured?",
+     "options": [
+      "Parafollicular C cells",
+      "Parathyroid glands",
+      "Thyroid follicular cells",
+      "Recurrent laryngeal nerves only",
+      "Thyroglobulin-producing cells"
+     ],
+     "answer": 1,
+     "explanation": "The parathyroids sit on the back of the thyroid and control calcium through PTH; injury causes hypocalcemia with perioral tingling and spasm. C cells make calcitonin, and losing them does not cause hypocalcemia."
+    },
+    {
+     "q": "A newborn's heel-stick screen shows very high TSH and low T4. Why is prompt treatment critical?",
+     "options": [
+      "To prevent goiter in adulthood",
+      "To prevent hypocalcemia",
+      "To prevent gynecomastia",
+      "To prevent permanent intellectual disability from impaired brain maturation",
+      "To prevent thyroid storm"
+     ],
+     "answer": 3,
+     "explanation": "Thyroid hormone is required for CNS maturation in the perinatal period, and the damage from untreated deficiency is irreversible. That is the reason for universal newborn screening."
+    },
+    {
+     "q": "A drug that competitively blocks the Na+/I- symporter is given. Which step of thyroid hormone synthesis is blocked first?",
+     "options": [
+      "Coupling of MIT and DIT",
+      "Proteolysis of thyroglobulin",
+      "Binding of T4 to TBG",
+      "Peripheral 5'-deiodination",
+      "Iodide trapping at the basal membrane"
+     ],
+     "answer": 4,
+     "explanation": "The symporter brings iodide into the follicular cell from blood, the very first step. Coupling and proteolysis happen later inside the follicle and cell."
+    },
+    {
+     "q": "A 28-year-old man with weight loss, tremor and a resting heart rate of 115 has a blood pressure of 150/60. Which effect of thyroid hormone best explains his wide pulse pressure?",
+     "options": [
+      "Decreased beta-1 receptor number",
+      "Increased cardiac output with increased dermal blood flow",
+      "Decreased SERCA expression",
+      "Increased systemic vascular resistance",
+      "Decreased stroke volume"
+     ],
+     "answer": 1,
+     "explanation": "Thyroid excess raises heart rate, contractility and stroke volume and dilates skin vessels, widening pulse pressure while mean pressure stays near normal. It increases, not decreases, beta-1 receptors and SERCA."
+    },
+    {
+     "q": "A 34-year-old woman with fatigue and cold intolerance also reports irregular periods and milky nipple discharge. TSH is high and free T4 is low. Which endocrine effect of her thyroid state explains the breast and menstrual findings?",
+     "options": [
+      "Accelerated aromatization of androgens",
+      "Excess hCG",
+      "Excess GH secretion",
+      "Hyperprolactinemia linked to hypothyroidism",
+      "Low cortisol"
+     ],
+     "answer": 3,
+     "explanation": "Adult hypothyroidism is associated with high prolactin, which causes galactorrhea, menstrual problems and anovulation. Faster aromatization is a feature of hyperthyroidism, causing gynecomastia."
+    },
+    {
+     "q": "A patient starts oral levothyroxine (T4). Why do clinical effects build gradually over days rather than within hours?",
+     "options": [
+      "T4 binds tightly to plasma proteins, has a long half-life and must be converted to T3",
+      "T4 is stored as thyroglobulin in the liver",
+      "T4 acts only on cell surface receptors",
+      "T4 is rapidly excreted by the kidney",
+      "T4 must first be iodinated in the gut"
+     ],
+     "answer": 0,
+     "explanation": "T4 binds plasma proteins tightly (half-life about 6 days) and is slowly converted to active T3 in tissues, and T3 acts mainly through nuclear receptors that change protein synthesis over hours to days."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Anatomy and cell types",
+     "text": "- Two lobes and an isthmus, in front of the larynx and trachea, with very high blood flow.\n- Follicles about 100 to 300 micrometers across, lined by cuboidal follicular cells, filled with colloid (mostly thyroglobulin carrying the hormone).\n- Follicular cells have a basal side facing blood and an apical side facing the colloid.\n- Parafollicular C cells sit between follicles and make calcitonin.\n- Four parathyroids sit on the back surface and make PTH. Both are about calcium, not thyroid hormone. Parathyroid injury is a known risk of thyroid surgery."
+    },
+    {
+     "heading": "Making thyroid hormone step by step",
+     "text": "1. Iodide trapping: the Na+/I- symporter on the basal side pulls iodide in using the Na+ gradient.\n2. Iodide crosses the apical membrane into the colloid (pendrin is the apical transporter shown).\n3. Thyroglobulin, a big glycoprotein with about 70 tyrosines, is made in the ER and secreted into the colloid. TSH drives both gland growth and thyroglobulin synthesis.\n4. Oxidation and organification: iodine is attached to tyrosines, making MIT (one iodine) and DIT (two).\n5. Coupling: two neighboring iodotyrosines join. DIT plus DIT gives T4; MIT plus DIT gives T3.\n6. Release: TSH triggers endocytosis of colloid, lysosomal proteolysis frees T3 and T4, and they exit to blood (MCT transporters shown). A little T4 is converted to T3 inside the gland by 5'-deiodination."
+    },
+    {
+     "heading": "Transport and activation",
+     "text": "- Released hormone: over 90% T4, about 7% T3, trace reverse T3 (inactive).\n- In blood, nearly all is bound to liver-made proteins: mostly TBG, some transthyretin (thyroxine-binding prealbumin) and albumin.\n- T4 binds more tightly and lasts about 6 days; T3 lasts about 1 day.\n- Only freed hormone enters cells. Liver, kidney, muscle and other tissues convert T4 to T3. Special carriers move T3 and T4 into the brain, where T4 is converted locally.\n- Effects build over days (functional changes in about 3 days, peak about a week) because of protein binding and slow conversion.\n- T3 acts on nuclear receptors to change gene expression (hours to days lag) and also has faster non-genomic actions on enzymes and mitochondria."
+    },
+    {
+     "heading": "Effects of T3 by system",
+     "text": "- Metabolism: higher O2 use, BMR and body temperature; more Na+/K+ ATPase and mitochondria; more glucose absorption from the gut; boosts the effects of catecholamines, glucagon and GH on gluconeogenesis, lipolysis and proteolysis; lowers insulin sensitivity; net catabolic for protein; increases cholesterol breakdown.\n- Breathing: maintains ventilatory drive to low O2 and high CO2, so hypothyroid patients can hypoventilate.\n- Heart: more beta-1 receptors, more SERCA, faster myosin heavy chain; higher HR, contractility, cardiac output and skin blood flow; wider pulse pressure with near-normal mean pressure.\n- Growth: works with GH and IGF-1 on bone formation; also drives bone maturation and growth plate fusion.\n- Blood: more red cell production and more 2,3-DPG, which helps O2 unload in tissues.\n- Gut: faster motility (frequent stools in excess, constipation in deficiency)."
+    },
+    {
+     "heading": "Nervous system and endocrine effects",
+     "text": "Brain:\n- Newborn period: needed for CNS maturation; deficiency causes permanent intellectual disability.\n- Adult deficiency: listless, slow, sleepy, poor memory, low mood.\n- Adult excess: anxious, irritable, hyperreflexic, fine hand tremor, proximal muscle wasting, trouble sleeping.\n- Many signs of excess look like beta-adrenergic overdrive, which is why beta blockers help.\n\nOther endocrine:\n- Child deficiency: less GH and GnRH, so short stature and late puberty (iodine-deficient children are short).\n- Adult deficiency: high prolactin, irregular periods, anovulation, infertility.\n- Adult excess: faster aromatization of androgens to estrogens, which can cause gynecomastia."
     }
    ]
   },
@@ -2343,7 +3897,18 @@
    "block": "Endocrine",
    "title": "Calcium (PHY 47)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "Total plasma Ca2+ is about 10 mg/dL (2.4 mmol/L), but only the free ionized half (about 5 mg/dL, 1.2 mmol/L) is biologically active and defended by PTH.",
+    "About 45% of plasma Ca2+ rides on albumin and about 5% is complexed with anions; the albumin-bound share cannot be filtered at the glomerulus.",
+    "A drop in albumin lowers total Ca2+ while free Ca2+ can stay normal, whereas a pH shift changes free Ca2+ quickly while total Ca2+ stays the same.",
+    "Extracellular Ca2+ binds the outside of voltage-gated Na+ channels and makes them harder to open, so low Ca2+ raises nerve and muscle excitability and high Ca2+ lowers it.",
+    "PTH is an 84 amino acid peptide made as preproPTH in chief cells, with a half-life of about 2 minutes that allows minute-to-minute Ca2+ control.",
+    "At normal Ca2+ the CaSR keeps PTH secretion at roughly half of maximum; calcitriol also suppresses the PTH gene and increases CaSR expression.",
+    "Severe chronic hypomagnesemia, as in alcohol use disorder, suppresses PTH release even though a mild fall in Mg2+ normally stimulates it.",
+    "PTH acting directly on osteoblasts favors bone formation (why intermittent PTH treats osteoporosis); sustained high PTH favors resorption through osteoblast signals to osteoclasts.",
+    "FGF23 normally restrains renal 1-alpha-hydroxylase; when phosphate falls, FGF23 falls and calcitriol production rises.",
+    "Calcitonin from thyroid C cells inhibits osteoclasts and lowers plasma Ca2+, but too much or too little of it causes no recognized clinical syndrome."
+   ],
    "cards": [
     {
      "front": "What are calcitriol (1,25-dihydroxy-cholecalciferol) effects on plasma calcium and phosphate levels?",
@@ -2480,6 +4045,66 @@
     {
      "front": "Match the hormone to its primary role in calcium/phosphate metabolism:\n\nPrimary feedback regulator of plasma phosphate levels",
      "back": "FGF23"
+    },
+    {
+     "front": "Normal total vs free ionized plasma Ca2+",
+     "back": "Total about 10 mg/dL (2.4 mmol/L); free ionized about 5 mg/dL (1.2 mmol/L). Labs usually report total."
+    },
+    {
+     "front": "Share of plasma Ca2+ bound to protein, and can it be filtered?",
+     "back": "About 45%, mostly on albumin. Protein-bound Ca2+ is not filtered at the glomerulus."
+    },
+    {
+     "front": "How does extracellular Ca2+ affect voltage-gated Na+ channels?",
+     "back": "It binds the outer surface and lowers open probability. Low Ca2+ makes cells easier to fire; high Ca2+ makes them harder to fire."
+    },
+    {
+     "front": "Chvostek sign",
+     "back": "Tapping the facial nerve near the angle of the jaw makes the same-side facial muscles twitch; sign of latent hypocalcemia."
+    },
+    {
+     "front": "Trousseau sign",
+     "back": "A BP cuff inflated for a few minutes brings on carpal spasm (wrist and thumb flex, fingers extend); sign of latent hypocalcemia."
+    },
+    {
+     "front": "PTH size, cell of origin and half-life",
+     "back": "84 amino acids, made as preproPTH in parathyroid chief cells, half-life about 2 minutes."
+    },
+    {
+     "front": "Signaling pathway of the calcium-sensing receptor on chief cells",
+     "back": "Gq, then PLC, IP3 and DAG. Rising intracellular Ca2+ and PKC both inhibit PTH release."
+    },
+    {
+     "front": "Familial hypocalciuric hypercalcemia: basic defect",
+     "back": "CaSR is less sensitive to Ca2+, so a higher Ca2+ is needed before PTH is suppressed."
+    },
+    {
+     "front": "Effect of severe chronic hypomagnesemia on PTH",
+     "back": "Suppresses PTH secretion (opposite of the mild stimulation seen with a small Mg2+ drop)."
+    },
+    {
+     "front": "Three distal tubule proteins PTH increases to reabsorb Ca2+",
+     "back": "Apical TRPV5 channel, basolateral Na/Ca exchanger NCX1 and calbindin-D28K."
+    },
+    {
+     "front": "How PTH raises urinary phosphate",
+     "back": "Inhibits the Na-phosphate cotransporter in the proximal tubule."
+    },
+    {
+     "front": "Why is intermittent PTH used for osteoporosis?",
+     "back": "Brief PTH exposure acts directly on osteoblasts and favors bone formation; constant high PTH favors resorption."
+    },
+    {
+     "front": "Why is 25-OH-vitamin D used to judge vitamin D status?",
+     "back": "Liver 25-hydroxylase is not regulated, so 25-OH-D tracks how much vitamin D is available."
+    },
+    {
+     "front": "How does low plasma phosphate increase calcitriol?",
+     "back": "Low phosphate lowers FGF23, removing its brake on renal 1-alpha-hydroxylase."
+    },
+    {
+     "front": "Three intestinal proteins induced by calcitriol for Ca2+ absorption",
+     "back": "TRPV6 apical channel, calbindin-D9K inside the cell, and the basolateral Ca2+ pump (PMCA)."
     }
    ],
    "questions": [
@@ -2680,6 +4305,112 @@
      ],
      "answer": 3,
      "explanation": "PTH does not have receptors in the gut. It raises renal 1-alpha-hydroxylase, the kidney makes more calcitriol, and calcitriol is what increases intestinal Ca2+ and phosphate absorption."
+    },
+    {
+     "q": "A 62-year-old woman with nephrotic syndrome has a serum albumin of 1.9 g/dL and a total serum Ca2+ of 7.6 mg/dL. She has no tingling or cramps, and Chvostek and Trousseau signs are negative. Which finding best explains her lab result?",
+     "options": [
+      "Destruction of the parathyroid glands",
+      "Less albumin-bound Ca2+ with a normal free ionized Ca2+",
+      "Failure of renal 1-alpha-hydroxylation",
+      "Acute respiratory alkalosis",
+      "Resistance of the kidney to PTH"
+     ],
+     "answer": 1,
+     "explanation": "With low albumin, less Ca2+ is carried on protein, so total Ca2+ falls while the free ionized fraction that matters can stay normal, which fits her lack of symptoms. True hypoparathyroidism would lower free Ca2+ and cause neuromuscular irritability."
+    },
+    {
+     "q": "A 51-year-old man with long-standing heavy alcohol use is brought in after a seizure. Serum Ca2+ is low, Mg2+ is markedly low, and PTH is inappropriately low for the Ca2+ level. Which mechanism most likely explains the low PTH?",
+     "options": [
+      "Autoimmune destruction of chief cells",
+      "Gain of function of the calcium-sensing receptor",
+      "Excess calcitriol suppressing the PTH gene",
+      "Severe Mg2+ depletion blocking PTH release",
+      "Target organ resistance to PTH"
+     ],
+     "answer": 3,
+     "explanation": "Severe chronic hypomagnesemia paradoxically suppresses PTH secretion, a classic finding in alcohol use disorder; Ca2+ usually corrects once Mg2+ is replaced. Excess calcitriol would raise Ca2+, not lower it."
+    },
+    {
+     "q": "A 35-year-old woman has mild asymptomatic hypercalcemia, high-normal PTH and very low urinary Ca2+. Her father and sister have the same pattern, and her sister's neck surgery did not correct it. Which defect best explains these findings?",
+     "options": [
+      "A PTH-secreting adenoma",
+      "Excess calcitonin from C cells",
+      "Vitamin D intoxication",
+      "Loss of renal phosphate transport",
+      "A calcium-sensing receptor that is less sensitive to Ca2+"
+     ],
+     "answer": 4,
+     "explanation": "In familial hypocalciuric hypercalcemia the CaSR needs a higher Ca2+ to suppress PTH, and the renal CaSR also lets more Ca2+ be reabsorbed, so urine Ca2+ is low. An adenoma would be cured by surgery and usually causes high urine Ca2+."
+    },
+    {
+     "q": "A 74-year-old woman with severe osteoporosis starts a daily subcutaneous injection of a PTH analog and her bone density improves. Which explanation best accounts for this effect?",
+     "options": [
+      "PTH directly inhibits osteoclasts",
+      "PTH raises calcitonin release",
+      "Brief PTH exposure directly activates osteoblasts and favors bone formation",
+      "PTH increases renal phosphate reabsorption",
+      "PTH lowers intestinal Ca2+ absorption"
+     ],
+     "answer": 2,
+     "explanation": "PTH receptors are on osteoblasts; short daily pulses favor formation, while continuously high PTH shifts the balance to resorption through osteoblast signals to osteoclasts. PTH does not act directly on osteoclasts."
+    },
+    {
+     "q": "A 48-year-old man with medullary thyroid carcinoma has a markedly elevated serum calcitonin, yet his serum Ca2+ is normal and he has no bone disease. Which statement best explains this?",
+     "options": [
+      "Calcitonin excess or deficiency produces no recognized Ca2+ disorder in adults",
+      "Calcitonin raises Ca2+ by stimulating PTH",
+      "Calcitonin only acts when Ca2+ is below 9.5 mg/dL",
+      "Calcitonin is inactivated by vitamin D binding protein",
+      "Calcitonin acts mainly on the intestine"
+     ],
+     "answer": 0,
+     "explanation": "Calcitonin inhibits osteoclasts in the lab, but its role in adult Ca2+ balance is minor, and neither excess nor lack causes a known syndrome. Its secretion actually rises when Ca2+ is above about 9.5 mg/dL, not below."
+    },
+    {
+     "q": "A 66-year-old man takes large doses of an aluminum antacid that binds dietary phosphate. His plasma phosphate falls and his calcitriol level rises. Which change most directly increases calcitriol production?",
+     "options": [
+      "Rise in calcitonin",
+      "Fall in FGF23 removing inhibition of renal 1-alpha-hydroxylase",
+      "Increased liver 25-hydroxylase activity",
+      "Suppression of PTH",
+      "Increased vitamin D binding protein"
+     ],
+     "answer": 1,
+     "explanation": "FGF23 normally brakes 1-alpha-hydroxylase; low phosphate lowers FGF23, so the kidney makes more calcitriol. Liver 25-hydroxylation is not regulated."
+    },
+    {
+     "q": "After a total thyroidectomy, a 40-year-old woman develops tingling around her mouth. Inflating a BP cuff on her arm produces flexion of the wrist and thumb with the fingers extended. Which change in her nerve membranes best explains this?",
+     "options": [
+      "Increased K+ conductance at rest",
+      "Reduced Na+ channel opening from high extracellular Ca2+",
+      "Hyperpolarization of the resting potential",
+      "Increased Na+ channel opening because extracellular Ca2+ is low",
+      "Block of acetylcholine release"
+     ],
+     "answer": 3,
+     "explanation": "Loss of parathyroid tissue lowered free Ca2+; less Ca2+ on the outside of Na+ channels lets them open more easily, so nerves fire spontaneously (Trousseau sign). High Ca2+ does the reverse and lowers excitability."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Calcium and phosphate pools",
+     "text": "- Calcium: about 99% sits in bone as hydroxyapatite and needs osteoclast action to be released. The 1% in solution is about 45% protein bound, 5% complexed with anions and 50% free ionized.\n- Phosphate: 85 to 90% is in bone. Of the 10 to 15% in solution, about 10% is protein bound, 6% complexed and 84% free as HPO4 2- and H2PO4-.\n- Only the unbound fractions are filtered by the kidney.\n\nBoth ions come from the diet (absorption boosted by calcitriol), both build bone mineral, and both are filtered and reabsorbed in the kidney. Because they precipitate together as hydroxyapatite, PTH raises Ca2+ but pushes phosphate out in the urine, keeping crystals from forming outside bone."
+    },
+    {
+     "heading": "Excitability, hypocalcemia and hypercalcemia",
+     "text": "Ca2+ outside the cell lowers the open probability of Na+ channels. Less Ca2+ moves threshold closer to resting potential; more Ca2+ moves it away.\n\n- Hypocalcemia: tingling of the fingers and around the mouth, cramps, tetany, laryngospasm (can be fatal), confusion to seizures, arrhythmias. Latent signs: Chvostek (tap the facial nerve near the jaw angle and the face twitches) and Trousseau (a BP cuff held up for a few minutes brings on carpal spasm).\n- Hypercalcemia: lethargy, depression, psychosis, coma, muscle weakness and reduced myocardial excitability.\n- Albumin binding: H+ competes with Ca2+ for albumin sites, so alkalosis lowers free Ca2+ and acidosis raises it."
+    },
+    {
+     "heading": "Control and actions of PTH",
+     "text": "- The CaSR on chief cells is Gq coupled: PLC, IP3 and DAG raise intracellular Ca2+ and activate PKC, and both inhibit PTH release. Ca2+ also suppresses the PTH gene.\n- CaSR on the basolateral membrane of the thick ascending limb reduces Ca2+ reabsorption there.\n- In familial hypocalciuric hypercalcemia the CaSR is less sensitive, so Ca2+ must be higher before PTH is turned down.\n- Chronic hypocalcemia makes the glands grow and secrete more (secondary hyperparathyroidism).\n- Distal tubule: PTH increases the apical channel TRPV5, the basolateral Na/Ca exchanger NCX1 and calbindin-D28K, so less Ca2+ is lost in urine.\n- Proximal tubule: PTH blocks the Na-phosphate cotransporter, so more phosphate is lost.\n- Bone and kidney effects use the PTH receptor and cAMP. Gut effects are indirect through calcitriol."
+    },
+    {
+     "heading": "Vitamin D activation and action",
+     "text": "- Made in skin from 7-dehydrocholesterol with UV light, or eaten as D3 (animal) or D2 (plant). It is fat soluble and absorbed with dietary lipid, then carried by vitamin D binding protein.\n- Liver 25-hydroxylation is not regulated, so 25-OH-D reflects vitamin D supply and is the lab test for vitamin D status. It runs high when the kidney cannot do the next step.\n- Kidney 1-alpha-hydroxylation is the controlled step, turned up by PTH and by low phosphate (low phosphate lowers FGF23).\n- Calcitriol acts on the intracellular vitamin D receptor and over hours to days induces TRPV6 (apical channel), calbindin-D9K (keeps free Ca2+ low inside the cell) and PMCA (basolateral pump). A membrane form of the receptor gives quicker effects.\n- PTH and calcitriol both raise Ca2+ but push phosphate in opposite directions. PTH protects free Ca2+ even at bone's expense; calcitriol supplies both ions for new bone mineral."
+    },
+    {
+     "heading": "Calcitonin",
+     "text": "- 32 amino acid peptide from parafollicular (C) cells of the thyroid.\n- Released through the CaSR when Ca2+ rises; essentially none below a total Ca2+ of about 9.5 mg/dL, then output rises in a straight line.\n- Also stimulated by beta-adrenergic agonists, dopamine, estrogens, gastrin, secretin, CCK and glucagon.\n- Inhibits osteoclasts directly and reduces renal Ca2+ reabsorption, lowering plasma Ca2+.\n- Its true physiologic role is unclear; it may limit the rise in Ca2+ after meals and is higher in the young, possibly aiding skeletal growth."
     }
    ]
   },
@@ -2688,7 +4419,18 @@
    "block": "Endocrine",
    "title": "Adrenal (PHY 49)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "Each adrenal gland is two glands: an outer cortex (about 90%, steroids) and an inner medulla (about 10%, chromaffin cells that release catecholamines on sympathetic preganglionic signals).",
+    "Adrenal steroids are made from cholesterol on demand, not stored; they leave the cell by diffusion, travel bound to carrier proteins, last hours, and act on intracellular receptors that change gene transcription.",
+    "The first and rate-limiting step is moving cholesterol into the inner mitochondrial membrane (StAR protein) for side-chain cleavage to pregnenolone; ACTH works through this step.",
+    "Most cortisol rides on transcortin (CBG); only the free fraction is active and takes part in feedback, so a rise in CBG (estrogen, pregnancy) raises total cortisol while free cortisol returns to normal.",
+    "Cortisol raises blood glucose by breaking down muscle protein and fat to feed liver gluconeogenesis and by making fat less insulin sensitive, which mimics type 2 diabetes.",
+    "Glucocorticoids block inflammation largely by inducing lipocortin, which inhibits phospholipase A2 and so cuts both prostaglandins and leukotrienes (broader than NSAIDs).",
+    "Cortisol follows a circadian rhythm with the highest output in the early morning, and stress of any kind raises CRH; without this response (Addison disease) stress can trigger a life-threatening crisis.",
+    "ACTH is cut from POMC; at very high levels (Addison disease) it also activates MC1R on melanocytes and causes hyperpigmentation.",
+    "Aldosterone increases ENaC, ROMK and Na+/K+ ATPase (helped by SGK1) in the distal nephron, and also acts on sweat glands, salivary glands and the colon.",
+    "Renin release rises with renal sympathetic (beta1) activity and low renal perfusion pressure and falls with high distal Na+ delivery sensed at the macula densa."
+   ],
    "cards": [
     {
      "front": "Usually cortisol cannot bind to the mineralocorticoid receptors in the kidney because",
@@ -2805,6 +4547,66 @@
     {
      "front": "Which step in steroid hormone biosynthesis, if inhibited, blocks the production of all androgenic compounds but does not block the production of glucocorticoids?",
      "back": "17-Hydroxypregnenolone → dehydroepiandrosterone\n\n17,20-lyase (part of CYP17) converts 17-hydroxypregnenolone to DHEA, the gateway to all androgens. Blocking that step stops androgens but leaves the path to cortisol open. (No slides for this lecture yet: check against her notes.)"
+    },
+    {
+     "front": "Adrenal medulla secretory cells and what they are",
+     "back": "Chromaffin cells, modified postganglionic sympathetic neurons without axons or dendrites."
+    },
+    {
+     "front": "Enzyme for the first committed step of all steroid synthesis",
+     "back": "Side-chain cleavage enzyme (cholesterol desmolase, P450scc, CYP11A1): cholesterol to pregnenolone."
+    },
+    {
+     "front": "Protein that moves cholesterol into the inner mitochondrial membrane",
+     "back": "StAR (steroidogenic acute regulatory) protein."
+    },
+    {
+     "front": "Main plasma carrier of cortisol",
+     "back": "Transcortin (corticosteroid-binding globulin, CBG)."
+    },
+    {
+     "front": "Effect of pregnancy on CBG, total cortisol and free cortisol at steady state",
+     "back": "CBG up, total cortisol up, free cortisol normal."
+    },
+    {
+     "front": "Protein induced by glucocorticoids that inhibits phospholipase A2",
+     "back": "Lipocortin (annexin)."
+    },
+    {
+     "front": "Why are glucocorticoids broader anti-inflammatories than NSAIDs?",
+     "back": "They block arachidonic acid release, cutting leukotrienes as well as prostaglandins."
+    },
+    {
+     "front": "Time of day of peak cortisol secretion",
+     "back": "Early morning."
+    },
+    {
+     "front": "Skin finding of chronic cortisol excess from reduced fibroblast activity",
+     "back": "Striae (stretch marks)."
+    },
+    {
+     "front": "Active ingredient in licorice that blocks 11beta-HSD2",
+     "back": "Glycyrrhizic acid."
+    },
+    {
+     "front": "Receptor that causes hyperpigmentation when ACTH is very high",
+     "back": "MC1R (melanocortin 1 receptor) on melanocytes."
+    },
+    {
+     "front": "Plasma carriers of aldosterone",
+     "back": "CBG and albumin (no specific binding protein)."
+    },
+    {
+     "front": "Aldosterone-induced kinase that keeps more ENaC in the membrane",
+     "back": "SGK1 (also boosts ROMK and Na+/K+ ATPase)."
+    },
+    {
+     "front": "How does high plasma K+ stimulate aldosterone?",
+     "back": "Depolarizes glomerulosa cells, opening voltage-gated Ca2+ channels."
+    },
+    {
+     "front": "Three main controls of renin release",
+     "back": "Renal sympathetic (beta1) stimulation up, low perfusion pressure up, high macula densa Na+ down."
     }
    ],
    "questions": [
@@ -2975,6 +4777,117 @@
      ],
      "answer": 2,
      "explanation": "17,20-lyase (part of CYP17) converts 17-hydroxypregnenolone to DHEA, the gateway to all androgens. Blocking that step stops androgens but leaves the path to cortisol open. (No slides for this lecture yet: check against her notes.)"
+    },
+    {
+     "q": "A 30-year-old woman in her third trimester has a total plasma cortisol well above the nonpregnant range but no signs of cortisol excess. Which finding best explains this?",
+     "options": [
+      "An ACTH-secreting pituitary adenoma",
+      "Loss of 11beta-HSD2 activity",
+      "Increased CBG with normal free cortisol",
+      "Increased conversion of cortisol to cortisone",
+      "Reduced hepatic clearance of ACTH"
+     ],
+     "answer": 2,
+     "explanation": "Estrogen raises CBG, which first lowers free cortisol; the HPA axis compensates until free cortisol is normal, leaving a high total. An adenoma would raise free cortisol and cause symptoms."
+    },
+    {
+     "q": "A man with long-standing rheumatoid arthritis on high-dose prednisone notices purple stretch marks on his abdomen, poor sleep with vivid mood swings, and thin skin. Which mechanism explains the stretch marks?",
+     "options": [
+      "Reduced fibroblast activity in the dermis",
+      "Increased osteoblast activity",
+      "Increased REM sleep",
+      "Increased mast cell histamine release"
+     ],
+     "answer": 0,
+     "explanation": "Glucocorticoids suppress dermal fibroblasts, so collagen support weakens and striae form. They reduce, not increase, mast cell histamine release and REM sleep."
+    },
+    {
+     "q": "A 42-year-old woman with fatigue, weight loss and darkening of her palmar creases is diagnosed with autoimmune adrenal destruction. What causes the skin darkening?",
+     "options": [
+      "Increased PNMT in the adrenal medulla",
+      "Excess beta-endorphin from the pituitary",
+      "Loss of aldosterone-driven K+ secretion",
+      "Very high ACTH activating MC1R on melanocytes",
+      "Increased cortisol binding to MC2R in skin"
+     ],
+     "answer": 3,
+     "explanation": "Without cortisol feedback, ACTH climbs to very high levels and, since it contains the alpha-MSH sequence, activates MC1R on melanocytes. MC2R is the adrenal ACTH receptor, and cortisol is low here."
+    },
+    {
+     "q": "A patient on long-term high-dose oral glucocorticoids has the drug stopped abruptly before surgery and becomes hypotensive and hypoglycemic. What change in the adrenal cortex from the long-term therapy best explains this?",
+     "options": [
+      "Hyperplasia from high ACTH",
+      "Atrophy from suppressed ACTH",
+      "Loss of aldosterone synthase in the zona glomerulosa",
+      "Upregulation of 11beta-HSD2"
+     ],
+     "answer": 1,
+     "explanation": "Exogenous glucocorticoids suppress CRH and ACTH, and without ACTH's trophic effect the cortex shrinks and cannot respond to the stress of surgery. Aldosterone synthase is controlled mainly by angiotensin II and K+, not ACTH."
+    },
+    {
+     "q": "A patient with severe hyperkalemia is studied. In zona glomerulosa cells, how does the high plasma K+ increase aldosterone output?",
+     "options": [
+      "It binds AT1 receptors and activates Gq",
+      "It activates MC2R and raises cAMP",
+      "It inhibits 11beta-HSD2",
+      "It depolarizes the cell and opens voltage-gated Ca2+ channels",
+      "It increases renin release from JG cells"
+     ],
+     "answer": 3,
+     "explanation": "High K+ depolarizes glomerulosa cells, Ca2+ enters through voltage-gated channels, and the rise in Ca2+ turns on StAR and aldosterone synthase. Angiotensin II reaches a similar Ca2+ rise through AT1 and Gq instead."
+    },
+    {
+     "q": "A patient is started on a high-dose glucocorticoid for asthma, and his clinician notes that it will reduce both prostaglandin and leukotriene production. Which step does the drug block indirectly?",
+     "options": [
+      "Release of arachidonic acid from membranes by phospholipase A2",
+      "Cyclooxygenase-2 conversion of arachidonic acid",
+      "5-lipoxygenase activity",
+      "Histamine H1 receptor binding",
+      "Thromboxane synthase activity"
+     ],
+     "answer": 0,
+     "explanation": "Glucocorticoids induce lipocortin, which inhibits phospholipase A2, so less arachidonic acid is available for both the COX and lipoxygenase pathways. NSAIDs block only COX."
+    },
+    {
+     "q": "A patient with renal artery stenosis has high aldosterone. Which signal from the kidney is most directly driving renin release from the juxtaglomerular cells?",
+     "options": [
+      "High Na+ delivery to the macula densa",
+      "Increased renal perfusion pressure",
+      "Decreased perfusion pressure sensed by the JG cells",
+      "Low plasma K+"
+     ],
+     "answer": 2,
+     "explanation": "Narrowing of the renal artery lowers pressure at the afferent arteriole, which the JG cells sense and answer with more renin. High macula densa Na+ would suppress renin."
+    },
+    {
+     "q": "A woman with bilateral adrenal removal is on full cortisol and aldosterone replacement but reports low libido and loss of axillary and pubic hair. What explains these symptoms?",
+     "options": [
+      "Lack of adrenal androgens, her main androgen source",
+      "Inadequate catecholamine replacement",
+      "Excess CBG binding testosterone",
+      "Inhibition of PNMT by cortisol",
+      "Overreplacement of aldosterone"
+     ],
+     "answer": 0,
+     "explanation": "In women the adrenal zona reticularis supplies most androgens (DHEA, androstenedione), which support libido and axillary and pubic hair. The medulla's catecholamines do not affect these traits."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Glucocorticoid actions beyond glucose",
+     "text": "- Immune: less IL-2 and T cell proliferation, fewer neutrophils leaving vessels at the inflamed site, less leukocyte release from marrow, less histamine and serotonin release from mast cells and platelets.\n- Blood pressure: more alpha1 receptors on arterioles, more PNMT (phenylethanolamine N-methyltransferase) in the medulla; excess raises BP, deficiency lowers it.\n- Kidney: raises GFR.\n- Marrow: supports red cell production (deficiency can cause anemia).\n- Bone: less osteoblast activity, so osteoporosis with long-term excess.\n- Brain: more excitability, euphoria or psychosis in excess, less REM sleep.\n- Skin: less fibroblast activity, so striae with excess."
+    },
+    {
+     "heading": "How cortisol acts in the cell",
+     "text": "1. Free cortisol diffuses into the cell.\n2. The glucocorticoid receptor waits in the cytoplasm held by chaperones (Hsp90).\n3. Cortisol binds, the chaperone lets go, and two receptor complexes pair up.\n4. The pair enters the nucleus, binds glucocorticoid response elements and changes transcription.\n\nBinding protein shifts: more CBG first lowers free cortisol, the axis responds with more ACTH, and a new steady state has high total but normal free cortisol. Measure free hormone to avoid a false high reading. Liver failure lowers CBG."
+    },
+    {
+     "heading": "POMC and ACTH",
+     "text": "- POMC holds the sequences for ACTH, beta-lipotropin, alpha- and gamma-MSH and beta-endorphin.\n- Pituitary corticotrophs mainly release ACTH (39 amino acids) and beta-lipotropin; CRH from the hypothalamus is 41 amino acids.\n- ACTH binds MC2R (Gs, cAMP, PKA), raising cholesterol uptake and steroid synthesis.\n- Trophic effect: high ACTH grows the cortex; low ACTH lets it shrink. Without ACTH, cortical steroid synthesis stops.\n- Alpha-MSH, normally made in skin after UV exposure, darkens skin through MC1R. Very high ACTH can do the same."
+    },
+    {
+     "heading": "Aldosterone control and zone details",
+     "text": "- Fasciculata and reticularis can both make cortisol and androgens; their main products differ.\n- Only the glomerulosa has aldosterone synthase, so aldosterone comes only from there.\n- Aldosterone has no dedicated carrier; it rides on CBG and albumin.\n- 11-deoxycorticosterone (11-DOC) has mineralocorticoid activity; corticosterone acts as a glucocorticoid.\n- Losing cortisol is lethal without replacement; losing aldosterone alone usually is not, though it adds to low BP in Addison crisis.\n- ACTH gives tonic support for the first synthesis step; the main controls are angiotensin II and plasma K+.\n- High K+ depolarizes glomerulosa cells, opening voltage-gated Ca2+ channels; angiotensin II reaches the same Ca2+ rise through AT1 (Gq, PLC, IP3, DAG). Ca2+ activates StAR and aldosterone synthase.\n- ACE sits on vascular endothelium, with about half its activity in the lung."
     }
    ]
   },
@@ -2983,7 +4896,18 @@
    "block": "Endocrine",
    "title": "Endocrine pancreas (PHY 50)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "Glucose needs carriers: GLUT transporters move it down its gradient (facilitated diffusion), and SGLT transporters move it uphill with Na+ (secondary active transport).",
+    "GLUT-1 (brain, red cells) is always on, GLUT-2 (liver, beta cells) works in both directions and senses blood glucose, and GLUT-4 (muscle, fat) works only with insulin.",
+    "SGLT-1 absorbs glucose in the gut (and late proximal tubule), while SGLT-2 reclaims most filtered glucose in the proximal tubule and is a diabetes drug target.",
+    "Renal glucose transport starts to saturate at a plasma glucose near 250 mg/dL (threshold) and is fully saturated near 350 mg/dL (Tm), which explains glucosuria in diabetes.",
+    "In islets, beta cells sit in the center and alpha and delta cells at the edge; blood flows from center outward, which suits paracrine control, and islet veins drain into the portal vein.",
+    "Insulin is two chains (A and B) joined by two disulfide bonds; about half or more of secreted insulin is removed by the liver on first pass and its half-life is only minutes.",
+    "C-peptide is released 1:1 with insulin but is not cleared by the liver and lasts longer, so it is the better measure of beta cell output.",
+    "Insulin acts through a tyrosine kinase receptor and IRS proteins: the PI3K branch handles GLUT-4 insertion and storage, while the RAS/MAP kinase branch handles growth.",
+    "Glucagon (29 amino acids) acts mainly on liver through a Gs receptor and cAMP to raise glucose by glycogen breakdown and gluconeogenesis; low blood glucose is its main trigger.",
+    "Somatostatin from delta cells is purely inhibitory; analogs such as octreotide are used to suppress hormone release from tumors like insulinoma, glucagonoma and GH adenoma."
+   ],
    "cards": [
     {
      "front": "Insulin secretory granules also contain",
@@ -3096,6 +5020,66 @@
     {
      "front": "Which of the following is true regarding the effects of insulin? Please, select all that apply.",
      "back": "- Binds a tyrosine kinase receptor\n- Inhibits liver gluconeogenesis\n- Promotes glucose uptake in muscle and fat\n- Inserts GLUT-4 in adipocytes\n- Inserts GLUT-4 in skeletal muscle\n\nInsulin uses a tyrosine kinase receptor (not a GPCR). It lowers glucose by inhibiting liver gluconeogenesis and by putting GLUT-4 into muscle and fat membranes so they take up glucose. GLUT-2 is not insulin regulated. (No slides for this lecture yet: check against her notes.)"
+    },
+    {
+     "front": "Glucose transporter in brain and red blood cells",
+     "back": "GLUT-1 (insulin independent, always active)."
+    },
+    {
+     "front": "Bidirectional glucose transporter in liver and beta cells",
+     "back": "GLUT-2."
+    },
+    {
+     "front": "Transporter for intestinal glucose absorption (apical)",
+     "back": "SGLT-1 (Na+-glucose symport)."
+    },
+    {
+     "front": "Renal transporter that reabsorbs about 90% of filtered glucose",
+     "back": "SGLT-2 in the proximal tubule."
+    },
+    {
+     "front": "Plasma glucose at renal threshold vs transport maximum",
+     "back": "Threshold about 250 mg/dL; Tm about 350 mg/dL."
+    },
+    {
+     "front": "Half-life of insulin vs C-peptide",
+     "back": "Insulin about 3 to 8 min; C-peptide about 35 min."
+    },
+    {
+     "front": "Why is systemic insulin a poor measure of pancreatic output?",
+     "back": "The liver removes over half of it on first pass from portal blood."
+    },
+    {
+     "front": "Drug that inhibits insulin release by opening K-ATP channels",
+     "back": "Diazoxide."
+    },
+    {
+     "front": "Insulin signaling branch for GLUT-4 insertion and glycogen, fat and protein synthesis",
+     "back": "PI3 kinase pathway (via IRS-1/2)."
+    },
+    {
+     "front": "Insulin signaling branch for cell growth and DNA synthesis",
+     "back": "RAS/MAP kinase pathway."
+    },
+    {
+     "front": "Tissue responsible for most insulin-driven glucose disposal",
+     "back": "Skeletal muscle (about 80 to 90%)."
+    },
+    {
+     "front": "Enzyme that inactivates GIP and GLP-1",
+     "back": "Dipeptidyl peptidase-4 (DPP-4)."
+    },
+    {
+     "front": "Glucagon receptor and second messenger in liver",
+     "back": "Gs-coupled receptor; cAMP."
+    },
+    {
+     "front": "Somatostatin analog used for hormone-secreting tumors",
+     "back": "Octreotide."
+    },
+    {
+     "front": "Beta cell peptide that forms deposits in islets in type 2 diabetes",
+     "back": "Amylin (islet amyloid polypeptide, IAPP)."
     }
    ],
    "questions": [
@@ -3150,6 +5134,117 @@
      ],
      "answer": 1,
      "explanation": "Insulin stimulates Na+/K+ ATPase, which moves K+ into cells. That is why insulin plus glucose is used to treat hyperkalemia. (No slides for this lecture yet: check against her notes.)"
+    },
+    {
+     "q": "A 28-year-old nurse is found confused with a glucose of 38 mg/dL. Her plasma insulin is very high, but her C-peptide is low. What is the most likely cause?",
+     "options": [
+      "Insulinoma",
+      "Sulfonylurea overdose",
+      "Injection of exogenous insulin",
+      "Glucagonoma",
+      "Somatostatin-secreting tumor"
+     ],
+     "answer": 2,
+     "explanation": "Exogenous insulin contains no C-peptide and suppresses the patient's own beta cells, so C-peptide falls. An insulinoma or sulfonylurea would raise insulin and C-peptide together."
+    },
+    {
+     "q": "A man with uncontrolled diabetes has a plasma glucose of 300 mg/dL and glucose in his urine. Which statement best explains the glucosuria?",
+     "options": [
+      "SGLT-2 is inhibited by high glucose",
+      "Glucose filtration stops above 250 mg/dL",
+      "GLUT-4 in the proximal tubule lacks insulin",
+      "Proximal tubule Na+-glucose transporters are past their threshold and approaching saturation"
+     ],
+     "answer": 3,
+     "explanation": "Above about 250 mg/dL some nephrons' transporters saturate and glucose spills into urine; by about 350 mg/dL all are saturated. Filtration continues normally, and tubular reabsorption uses SGLTs, not GLUT-4."
+    },
+    {
+     "q": "A patient with type 2 diabetes starts a drug that lowers blood glucose by causing glucose to be lost in the urine. Which transporter does this drug block?",
+     "options": [
+      "SGLT-2",
+      "GLUT-1",
+      "GLUT-4",
+      "SGLT-1 in the intestine",
+      "GLUT-2 in the liver"
+     ],
+     "answer": 0,
+     "explanation": "SGLT-2 handles most proximal tubule glucose reabsorption, so blocking it causes glucosuria and lowers plasma glucose. GLUT-4 is the insulin-regulated transporter in muscle and fat."
+    },
+    {
+     "q": "A patient with a pancreatic tumor has a migratory skin rash, mild diabetes and weight loss. The tumor is shown to secrete a 29-amino-acid peptide that acts on liver through cAMP. Which drug class could reduce the hormone's release?",
+     "options": [
+      "DPP-4 inhibitor",
+      "Somatostatin analog",
+      "Sulfonylurea",
+      "SGLT-2 inhibitor"
+     ],
+     "answer": 1,
+     "explanation": "This is a glucagonoma, and somatostatin analogs such as octreotide inhibit hormone release from such tumors. A sulfonylurea would increase insulin but not stop glucagon release."
+    },
+    {
+     "q": "In a study, the same amount of glucose is given to volunteers by mouth on one day and by vein on another, producing the same blood glucose curve. Insulin is much higher after the oral dose. Which hormones mainly explain this, and what inactivates them?",
+     "options": [
+      "Glucagon and somatostatin; insulin-degrading enzyme",
+      "CCK and secretin; hepatic first pass",
+      "GIP and GLP-1; dipeptidyl peptidase-4",
+      "Amylin and C-peptide; renal clearance",
+      "Gastrin and motilin; carboxypeptidase"
+     ],
+     "answer": 2,
+     "explanation": "Gut incretins GIP and GLP-1 boost insulin release when food is in the intestine, and DPP-4 breaks both down. That is why DPP-4 inhibitors and GLP-1 receptor agonists treat type 2 diabetes."
+    },
+    {
+     "q": "A patient in diabetic ketoacidosis gets an IV insulin infusion. Within minutes, which tissue takes up most of the glucose cleared by insulin, and through which transporter?",
+     "options": [
+      "Liver, via GLUT-2",
+      "Brain, via GLUT-1",
+      "Red blood cells, via GLUT-1",
+      "Kidney, via SGLT-2",
+      "Skeletal muscle, via GLUT-4"
+     ],
+     "answer": 4,
+     "explanation": "Insulin's early effect is moving GLUT-4 to the membrane, and skeletal muscle handles about 80 to 90% of insulin-mediated glucose disposal. Liver glucose entry through GLUT-2 does not depend on insulin."
+    },
+    {
+     "q": "A patient with chronic hyperinsulinemia from obesity shows fewer insulin receptors on muscle cells. Which mechanism best explains the lower receptor number?",
+     "options": [
+      "Insulin-receptor complexes are internalized, downregulating the receptor",
+      "C-peptide blocks receptor synthesis",
+      "Glucagon cleaves the receptor alpha subunit",
+      "Somatostatin inhibits receptor gene transcription"
+     ],
+     "answer": 0,
+     "explanation": "After binding, insulin and its receptor are endocytosed, so constant high insulin lowers surface receptor numbers and contributes to insulin resistance."
+    },
+    {
+     "q": "Insulin binding to muscle triggers both GLUT-4 insertion and, with long exposure, cell growth. A drug selectively blocks the PI3 kinase pathway. Which effect would remain intact?",
+     "options": [
+      "GLUT-4 translocation",
+      "Glycogen synthesis",
+      "Mitogenic growth signaling through MAP kinase",
+      "Protein synthesis increase",
+      "Lipid synthesis increase"
+     ],
+     "answer": 2,
+     "explanation": "The RAS/MAP kinase branch carries insulin's growth and DNA synthesis effects and does not depend on PI3K. GLUT-4 insertion and storage pathways run through PI3K."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Glucose transporter cheat sheet",
+     "text": "- GLUT-1: insulin independent; brain and red blood cells.\n- GLUT-2: insulin independent, two-way; liver and beta cells (also gut basolateral). Lets the liver take up glucose after meals and release it when fasting.\n- GLUT-4: insulin dependent; skeletal muscle and fat. Stored in vesicles until insulin signals.\n- SGLT-1: Na+-glucose symport; small intestine and late proximal tubule (about 10% of renal reabsorption).\n- SGLT-2: Na+-glucose symport; early proximal tubule (about 90% of renal reabsorption). Blocking it lowers blood glucose by spilling glucose into urine.\n- Renal numbers: all filtered glucose is reclaimed at normal plasma glucose (~100 mg/dL); threshold ~250 mg/dL; Tm ~350 mg/dL."
+    },
+    {
+     "heading": "Insulin release, clearance and control",
+     "text": "- Beta cell granules sit in a small readily releasable pool (~5%) and a large reserve pool (>95%), giving a two-phase release; even maximal stimulation releases only a fraction of stores.\n- Clearance: liver takes more than half on first pass; kidney and target tissues (insulin-degrading enzyme after receptor internalization) clear the rest. Half-life about 3 to 8 minutes.\n- C-peptide: not cleared by liver, half-life about 35 minutes. Exogenous insulin has no C-peptide, so C-peptide reflects the body's own production.\n- Stimulate insulin: glucose, amino acids (arginine, lysine, leucine), fatty acids and ketoacids, GIP and GLP-1, glucagon, vagal ACh, sulfonylureas.\n- Inhibit insulin: low glucose, fasting, exercise, somatostatin, alpha-adrenergic (sympathetic) input, diazoxide."
+    },
+    {
+     "heading": "Insulin effects by time and tissue",
+     "text": "- Early (seconds to minutes): GLUT-4 moves to the membrane in muscle and fat. Of insulin-driven glucose disposal, about 80 to 90% happens in skeletal muscle.\n- Intermediate: phosphorylation changes in metabolic enzymes in muscle, fat and liver.\n- Long term: more lipogenic enzymes, fewer gluconeogenic enzymes, and growth effects through MAP kinase/ERK.\n- Muscle: glucose uptake, trapping as glucose-6-phosphate, glycolysis, glycogen storage.\n- Liver: glucose enters by GLUT-2 without needing insulin; insulin promotes trapping, use and glycogen storage and blocks glycogenolysis and gluconeogenesis.\n- Fat and protein: blocks lipolysis, fatty acid oxidation and ketogenesis; blocks protein breakdown and urea formation.\n- Receptor: the insulin-receptor complex is internalized, so chronically high insulin downregulates its own receptor (part of insulin resistance)."
+    },
+    {
+     "heading": "Glucagon, incretins and other islet products",
+     "text": "- Preproglucagon is processed differently by cell type: glucagon in islet alpha cells, glucagon-like peptides (including GLP-1) in the intestine.\n- Glucagon belongs to the same peptide family as secretin and GIP.\n- Insulin suppresses glucagon release within the islet (paracrine).\n- Incretins (GIP, GLP-1) are released when food reaches the gut and prime insulin release before glucose rises (feed-forward). DPP-4 inactivates both; DPP-4 inhibitors and GLP-1 receptor agonists treat type 2 diabetes.\n- Somatostatin: 14 or 28 amino acids (islets make mostly SS-28); released after any nutrient intake, by GI hormones, glucagon and beta-adrenergic agonists.\n- Amylin (islet amyloid polypeptide) is co-secreted by beta cells and deposits in islets in type 2 diabetes.\n- F cells make pancreatic polypeptide, whose role is still unclear."
     }
    ]
   },
@@ -3158,7 +5253,18 @@
    "block": "Reproduction",
    "title": "Male reproduction (PHY 52)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "In Leydig cells, LH drives side-chain cleavage of cholesterol to pregnenolone; 17,20-lyase, 3beta-HSD and 17beta-HSD then lead to testosterone.",
+    "GnRH from the arcuate nucleus reaches the anterior pituitary through hypothalamic-hypophyseal portal blood and must come in pulses; in adult men LH pulses about every 2 hours.",
+    "Continuous, long-acting GnRH agonists shut down LH, FSH and sex steroid production.",
+    "Testosterone lowers LH both by reducing hypothalamic GnRH and by acting directly on the pituitary; inhibin from Sertoli cells selectively lowers FSH.",
+    "Most circulating testosterone and DHT is bound to sex hormone binding globulin, with some on albumin.",
+    "Before birth, testosterone builds the epididymis, vas deferens and seminal vesicles, while DHT builds the penis, scrotum and prostate.",
+    "Male infants go through a mini-puberty, a surge of LH and testosterone starting 1 to 2 weeks after birth and lasting about 4 to 6 months.",
+    "Testosterone rises sharply early in the second decade, peaks around age 20 and declines with aging.",
+    "Erection is parasympathetic, with NO from arteriolar endothelium dilating inflow vessels; ejaculation is sympathetic.",
+    "Prostate fluid (about 30% of semen) is thin and alkaline, seminal vesicle fluid supplies fructose, and basic amines in semen protect sperm from the acidic vagina."
+   ],
    "cards": [
     {
      "front": "What hormone provides feedback inhibition of anterior pituitary FSH and LH in males?",
@@ -3191,6 +5297,66 @@
     {
      "front": "A 26-year-old man with Klinefelter’s syndrome has seminiferous tubule dysgenesis. Which of the following is a function of Sertoli cells in the seminiferous tubules?",
      "back": "b. Maintenance of the blood–testis barrier\n\nSertoli cells form tight junctions that make the blood-testis barrier, protecting developing sperm from the immune system. They also respond to FSH and secrete inhibin and ABP. LH receptors and testosterone are Leydig cell features."
+    },
+    {
+     "front": "First step of testosterone synthesis and what drives it",
+     "back": "Side-chain cleavage of cholesterol to pregnenolone in Leydig cells, driven by LH. Final steps need 3beta-HSD and 17beta-HSD."
+    },
+    {
+     "front": "Source of GnRH and route to the pituitary",
+     "back": "Arcuate nucleus of the hypothalamus; hypothalamic-hypophyseal portal blood."
+    },
+    {
+     "front": "LH pulse frequency in adult men",
+     "back": "About one pulse every 2 hours; pulses are required for normal function."
+    },
+    {
+     "front": "Effect of continuous long-acting GnRH agonist",
+     "back": "Shuts down LH and FSH release and therefore testosterone and estrogen production."
+    },
+    {
+     "front": "What does sex hormone binding globulin carry?",
+     "back": "Testosterone, DHT and estrogens."
+    },
+    {
+     "front": "Male internal structures that develop under testosterone before birth",
+     "back": "Epididymis, vas deferens and seminal vesicles (Wolffian duct derivatives)."
+    },
+    {
+     "front": "Male structures that need DHT before birth",
+     "back": "Penis, scrotum and prostate."
+    },
+    {
+     "front": "Male mini-puberty",
+     "back": "Surge of LH and testosterone starting 1 to 2 weeks after birth and lasting about 4 to 6 months."
+    },
+    {
+     "front": "Where do sperm become able to fertilize, and where are they stored?",
+     "back": "They mature in the epididymis and are stored in its tail and the proximal vas deferens."
+    },
+    {
+     "front": "Dartos vs cremaster",
+     "back": "Dartos is smooth muscle that wrinkles scrotal skin; cremaster is skeletal muscle that raises or lowers the testes to control temperature."
+    },
+    {
+     "front": "Parts of a sperm and their roles",
+     "back": "Head: DNA and enzyme-filled acrosome. Midpiece: mitochondria. Tail: axoneme for propulsion."
+    },
+    {
+     "front": "Contents of seminal vesicle fluid",
+     "back": "Viscous fluid with fructose (sperm fuel), prostaglandins and proteins."
+    },
+    {
+     "front": "Prostate secretion",
+     "back": "Thin, milky, alkaline fluid, about 30% of semen volume; aids motility and buffers vaginal acid."
+    },
+    {
+     "front": "Autonomic control of erection vs ejaculation",
+     "back": "Erection is parasympathetic (NO and cGMP vasodilation); ejaculation is sympathetic."
+    },
+    {
+     "front": "Effect of testosterone on red cell production",
+     "back": "Stimulates renal erythropoietin and marrow stem cells, raising red cell mass."
     }
    ],
    "questions": [
@@ -3283,6 +5449,100 @@
      ],
      "answer": 2,
      "explanation": "Sertoli cells form tight junctions that make the blood-testis barrier, protecting developing sperm from the immune system. They also respond to FSH and secrete inhibin and ABP. LH receptors and testosterone are Leydig cell features."
+    },
+    {
+     "q": "A 71-year-old man with metastatic prostate cancer starts a long-acting GnRH agonist given continuously. After a brief early rise, his testosterone falls to castrate levels. Which mechanism explains the fall?",
+     "options": [
+      "The drug blocks 5-alpha-reductase",
+      "Constant GnRH receptor stimulation stops pituitary LH and FSH release",
+      "The drug destroys Leydig cells",
+      "The drug raises inhibin",
+      "The drug increases sex hormone binding globulin"
+     ],
+     "answer": 1,
+     "explanation": "The pituitary needs GnRH in pulses; constant exposure desensitizes gonadotrophs, LH falls and Leydig cells stop making testosterone. 5-alpha-reductase inhibitors lower DHT, not testosterone."
+    },
+    {
+     "q": "A 46,XY infant with 5-alpha-reductase deficiency has ambiguous external genitalia. Testes are present. Which structure is most likely to have developed normally?",
+     "options": [
+      "Prostate",
+      "Penis",
+      "Scrotum",
+      "Vas deferens",
+      "Penile urethra"
+     ],
+     "answer": 3,
+     "explanation": "The vas deferens, epididymis and seminal vesicles develop from Wolffian ducts under testosterone itself, which this infant makes normally. The penis, scrotum and prostate need DHT, which is lacking."
+    },
+    {
+     "q": "A 58-year-old man with erectile dysfunction is prescribed sildenafil. Which mechanism explains how the drug helps?",
+     "options": [
+      "It slows breakdown of cGMP, prolonging NO-driven dilation of inflow arterioles",
+      "It activates sympathetic outflow to the penis",
+      "It raises testosterone production",
+      "It constricts the venous outflow by alpha1 stimulation",
+      "It blocks nitric oxide synthase"
+     ],
+     "answer": 0,
+     "explanation": "Erection depends on NO from endothelium raising cGMP and dilating inflow arterioles; sildenafil inhibits the phosphodiesterase that breaks down cGMP. Sympathetic activity drives ejaculation and detumescence, not erection."
+    },
+    {
+     "q": "After retroperitoneal lymph node dissection for testicular cancer, a 27-year-old man can achieve a full erection but cannot ejaculate. Damage to which pathway best explains this?",
+     "options": [
+      "Pelvic splanchnic parasympathetic nerves",
+      "Pudendal somatic sensory fibers",
+      "Hypothalamic GnRH neurons",
+      "Enteric neurons",
+      "Sympathetic fibers"
+     ],
+     "answer": 4,
+     "explanation": "Ejaculation is driven by sympathetic outflow, which runs through the retroperitoneum and can be injured in this surgery. Erection is parasympathetic, and his intact erection shows that pathway is spared."
+    },
+    {
+     "q": "A 26-year-old competitive bodybuilder has been injecting high-dose testosterone for a year. His hematocrit is 56%. Which effect of testosterone best explains the hematocrit?",
+     "options": [
+      "Increased plasma volume",
+      "Suppressed LH secretion",
+      "Stimulation of renal erythropoietin production",
+      "Increased SHBG binding",
+      "Reduced red cell breakdown in the spleen"
+     ],
+     "answer": 2,
+     "explanation": "Testosterone stimulates the kidney to make erythropoietin and acts on marrow stem cells, raising red cell mass. LH suppression is real in this patient but explains testicular shrinkage, not the hematocrit."
+    },
+    {
+     "q": "A 30-year-old man being evaluated for infertility has a low-volume semen sample that does not clot and contains almost no fructose. Absence or blockage of which structure best explains these findings?",
+     "options": [
+      "Prostate",
+      "Seminal vesicles",
+      "Bulbourethral glands",
+      "Epididymis",
+      "Seminiferous tubules"
+     ],
+     "answer": 1,
+     "explanation": "Seminal vesicle fluid supplies fructose and the proteins that make semen clot, and it makes up much of the volume. Prostate fluid is thin and alkaline, so its loss would not remove fructose."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Hypothalamic-pituitary-testis axis",
+     "text": "- GnRH from the arcuate nucleus travels in portal blood to anterior pituitary gonadotrophs, which release FSH and LH.\n- LH acts on Leydig cells to make testosterone. FSH acts on Sertoli cells to support sperm production, and testosterone reinforces this locally.\n- Feedback: testosterone lowers GnRH and directly lowers pituitary LH; Sertoli cell inhibin lowers FSH. LH and FSH usually move together.\n- GnRH, LH and FSH are pulsatile (about every 2 hours in adult men). Pulses are required; constant long-acting GnRH shuts the axis down.\n- Memory aids: LH to Leydig to androgens; FSH (fish) to Sertoli to swimming sperm."
+    },
+    {
+     "heading": "Testosterone vs DHT",
+     "text": "- 5-alpha-reductase in accessory organs, mainly the prostate, converts testosterone to the more potent DHT.\n- Testosterone: Wolffian duct derivatives before birth (epididymis, vas deferens, seminal vesicles), pubertal growth spurt and later closure of growth plates, libido, deeper voice, muscle mass, penile and seminal vesicle growth, local support of spermatogenesis, and negative feedback on LH and FSH.\n- DHT: penis, scrotum and prostate before birth; male body hair pattern; male pattern baldness at high levels; sebaceous gland activity; prostate growth.\n- Blocking 5-alpha-reductase lets testosterone support hair while preventing DHT-driven balding.\n- Other targets of testosterone: liver (serum protein synthesis), kidney (erythropoietin), marrow stem cells, brain (libido, mood), bone (linear growth and epiphyseal closure)."
+    },
+    {
+     "heading": "Androgens across the lifespan",
+     "text": "- Fetus: testes secrete anti-Mullerian hormone and testosterone; testosterone develops the Wolffian ducts. Levels climb steeply from the second trimester and fall near delivery.\n- Mini-puberty: 1 to 2 weeks after birth, LH and testosterone surge in boys for about 4 to 6 months, with testicular, penile and prostate growth.\n- Puberty: usually starts between 9 and 14 years. Too early is precocious puberty; failure to progress is eunuchoidism. Changes include genital growth, voice change, hair growth, more muscle, libido and aggression, more red cell production and acne from sebaceous activity. Growth hormone helps the growth spurt.\n- Adult peak around 20 years, then a gradual fall with aging."
+    },
+    {
+     "heading": "Testis, ducts and sperm",
+     "text": "- Scrotum: dartos (smooth muscle) wrinkles the skin; cremaster (skeletal muscle) pulls the testes up when cold or aroused and relaxes to cool them, keeping them at the right temperature for sperm production.\n- Testis: about 5 x 3 cm, covered by tunica albuginea, about 250 lobules each with 1 to 4 seminiferous tubules; Leydig cells sit between the tubules.\n- Route: seminiferous tubules, rete testis, efferent ducts, epididymis, vas deferens, ejaculatory duct, urethra.\n- Epididymis: about 6 m long; sperm arrive immature and become fertile here; mature sperm are stored in its tail and the nearby vas deferens.\n- Vas deferens passes through the inguinal canal and behind the bladder and widens into the ampulla. The seminal vesicle duct joins it to form the ejaculatory duct, which passes through the prostate.\n- Urethra: prostatic, membranous and penile (spongy) parts.\n- Sperm: head with DNA and an acrosome of enzymes for entering the egg, a midpiece packed with mitochondria, and a tail with an axoneme for propulsion."
+    },
+    {
+     "heading": "Semen, erection and ejaculation",
+     "text": "- Seminal vesicles: viscous fluid with fructose, prostaglandins and proteins.\n- Prostate: walnut-sized, around the urethra below the bladder; thin, milky, alkaline fluid that aids motility; its growth depends on DHT.\n- Bulbourethral glands: alkaline mucus that neutralizes leftover acidic urine in the urethra.\n- Semen: 3 to 5 mL with about 300 million sperm; clots, then liquefies in the vagina. Basic amines (spermine, spermidine, putrescine, cadaverine) buffer vaginal acid. Sperm use fructose, survive about 48 hours, and only around 200 reach the uterine tube.\n- Penis: two dorsal corpora cavernosa and a ventral corpus spongiosum around the urethra.\n- Erection (parasympathetic): NO from inflow arteriole endothelium dilates them, filling pressure rises and blood pools in the cavernous tissue. Sildenafil slows breakdown of cGMP by phosphodiesterase, prolonging the NO effect.\n- Ejaculation is sympathetic."
     }
    ]
   },
@@ -3291,7 +5551,18 @@
    "block": "Reproduction",
    "title": "Female reproduction (PHY 53)",
    "source": "Happy Hour and Canvas practice quizzes",
-   "points": [],
+   "points": [
+    "Unlike the male system, the female system releases one egg a month from a finite reserve, and estrogen gives both negative and positive feedback to the pituitary depending on cycle phase.",
+    "GnRH must be released in pulses (half-life only 2 to 4 minutes); slow pulses favor FSH and fast pulses favor LH, and steady non-pulsatile GnRH fails to sustain gonadotropins.",
+    "Kisspeptin neurons in the hypothalamus act on Kiss1R on GnRH neurons; their rise at puberty starts pulsatile GnRH release.",
+    "All female sex steroids start with cholesterol moving into mitochondria via StAR (rate-limiting, turned on by LH through cAMP), then side-chain cleavage to pregnenolone.",
+    "Estrogens are made from androgens by aromatase: estrone (E1) from androstenedione in fat (main estrogen after menopause), estradiol (E2) from testosterone in the ovary (most potent), and estriol (E3) only in pregnancy via the placenta.",
+    "Granulosa cells make activins and inhibins, which act only on the pituitary; inhibin B tracks granulosa cell function under FSH and inhibin A tracks corpus luteum function under LH.",
+    "In the follicular phase a cohort of 2 to 5 mm antral follicles is recruited by FSH; as estrogen and inhibin B push FSH down, only the follicle with the most FSH receptors survives as the dominant follicle.",
+    "Estradiol above about 200 pg/mL for about 50 hours flips to positive feedback, mainly at the pituitary by raising GnRH receptors, producing the LH surge that triggers ovulation and luteinization.",
+    "In the luteal phase high progesterone blocks estrogen's positive feedback and slows GnRH pulses; the corpus luteum needs basal LH and dies in about 14 days unless hCG from an embryo rescues it.",
+    "Estrogen protects bone (its loss drives postmenopausal osteoporosis), can promote clotting, and drives breast growth, which is why tamoxifen, an estrogen receptor blocker in breast, treats breast cancer."
+   ],
    "cards": [
     {
      "front": "What are the effects of progesterone on uterine smooth muscle contractility?",
@@ -3372,6 +5643,66 @@
     {
      "front": "The cause of the sudden increase shown at point E is [E = LH surge]",
      "back": "positive feedback of estrogen on the anterior pituitary\n\nThe LH surge at E is caused by high, sustained estradiol switching to positive feedback on the anterior pituitary (and hypothalamus)."
+    },
+    {
+     "front": "Which estrogen dominates after menopause, and where is it made?",
+     "back": "Estrone (E1), made from androstenedione by aromatase in adipose tissue."
+    },
+    {
+     "front": "Which estrogen is made only in pregnancy, and why?",
+     "back": "Estriol (E3); its synthesis needs 16-alpha-hydroxylase from the fetal liver, with the placenta finishing it."
+    },
+    {
+     "front": "Rate-limiting step of female sex steroid synthesis and what turns it on",
+     "back": "StAR moving cholesterol into the inner mitochondrial membrane; activated by LH through cAMP."
+    },
+    {
+     "front": "Which steroid enzyme is in the ovary but not the adrenal cortex?",
+     "back": "Aromatase (CYP19), which converts androgens to estrogens."
+    },
+    {
+     "front": "Which granulosa cell enzyme converts androstenedione to testosterone?",
+     "back": "17-beta-hydroxysteroid dehydrogenase (17-beta-HSD)."
+    },
+    {
+     "front": "GnRH pulse frequency that favors FSH versus LH",
+     "back": "Slow pulses favor FSH; fast pulses favor LH."
+    },
+    {
+     "front": "Half-life of GnRH",
+     "back": "About 2 to 4 minutes."
+    },
+    {
+     "front": "What starts pulsatile GnRH release at puberty?",
+     "back": "Rising kisspeptin from hypothalamic neurons acting on Kiss1R (GPR54) on GnRH neurons."
+    },
+    {
+     "front": "Where do activins and inhibins act?",
+     "back": "Only at the anterior pituitary (not the hypothalamus); activins raise FSH and LH, inhibins lower them."
+    },
+    {
+     "front": "Inhibin A versus inhibin B as clinical markers",
+     "back": "Inhibin B: granulosa cell function under FSH. Inhibin A: corpus luteum function under LH."
+    },
+    {
+     "front": "How does progesterone change LH pulses in the luteal phase?",
+     "back": "Fewer pulses, but each is larger."
+    },
+    {
+     "front": "Estradiol threshold that triggers positive feedback",
+     "back": "Above about 200 pg/mL sustained for about 50 hours."
+    },
+    {
+     "front": "Key action of FSH on the dominant follicle just before ovulation",
+     "back": "Induces LH receptors on its mural granulosa cells."
+    },
+    {
+     "front": "Lifespan of the corpus luteum without pregnancy, and which hormone it needs",
+     "back": "About 14 days; it needs basal LH (not FSH), or hCG if pregnancy occurs."
+    },
+    {
+     "front": "How does tamoxifen help in breast cancer?",
+     "back": "It is a SERM that blocks estrogen receptors in breast tissue, cutting estrogen-driven growth."
     }
    ],
    "questions": [
@@ -3565,6 +5896,112 @@
      ],
      "answer": 4,
      "explanation": "The LH surge at E is caused by high, sustained estradiol switching to positive feedback on the anterior pituitary (and hypothalamus)."
+    },
+    {
+     "q": "A 58-year-old woman, 8 years past menopause, has a BMI of 38. Her measurable estrogen is mostly of one type. Which estrogen and source are most likely?",
+     "options": [
+      "Estradiol from ovarian granulosa cells",
+      "Estriol from the placenta",
+      "Estrone from aromatase in adipose tissue",
+      "Estradiol from the adrenal cortex",
+      "Estrone from theca cells"
+     ],
+     "answer": 2,
+     "explanation": "After menopause the main estrogen is estrone, made from androstenedione by aromatase in fat, so obesity raises it. Estradiol from granulosa cells falls once follicles are gone."
+    },
+    {
+     "q": "A woman with infertility is given a continuous (non-pulsatile) infusion of a GnRH agonist. After an initial rise, her FSH and LH fall to very low levels. Why?",
+     "options": [
+      "Steady GnRH exposure fails to sustain gonadotropin release, which requires pulses",
+      "GnRH is converted to dopamine",
+      "Continuous GnRH stimulates inhibin A",
+      "Continuous GnRH triggers estrogen positive feedback",
+      "GnRH directly suppresses the ovary"
+     ],
+     "answer": 0,
+     "explanation": "Gonadotrophs need pulsatile GnRH; constant exposure shuts gonadotropin release down. This is why only pulsed GnRH restores normal cycles."
+    },
+    {
+     "q": "A 16-year-old girl has never had a period and has a low LH and FSH. Genetic testing shows a loss-of-function mutation in the receptor that triggers GnRH pulses at puberty. Which receptor is affected?",
+     "options": [
+      "CCK-B receptor",
+      "LH receptor on theca cells",
+      "Kiss1R (GPR54)",
+      "Estrogen receptor alpha",
+      "Dopamine D2 receptor"
+     ],
+     "answer": 2,
+     "explanation": "Kisspeptin acting on Kiss1R on GnRH neurons starts pulsatile GnRH at puberty; without it, GnRH, LH and FSH stay low and puberty fails. An LH receptor defect would give high, not low, LH."
+    },
+    {
+     "q": "On day 21 of a 28-day cycle a woman's estradiol is above 200 pg/mL, yet no LH surge occurs. What prevents positive feedback at this time?",
+     "options": [
+      "Low inhibin B",
+      "High progesterone from the corpus luteum",
+      "Rising FSH",
+      "Low prolactin",
+      "Loss of GnRH receptors from low estrogen"
+     ],
+     "answer": 1,
+     "explanation": "In the luteal phase high progesterone from the corpus luteum blocks estrogen's positive feedback, so FSH and LH stay suppressed even with high estradiol."
+    },
+    {
+     "q": "A fertility clinic wants a blood marker that reflects how well FSH is driving granulosa cells in the early follicular phase. Which should be measured?",
+     "options": [
+      "Inhibin A",
+      "hCG",
+      "Activin",
+      "Inhibin B",
+      "Progesterone"
+     ],
+     "answer": 3,
+     "explanation": "Inhibin B comes from granulosa cells under FSH and is a follicular phase marker. Inhibin A reflects corpus luteum function under LH."
+    },
+    {
+     "q": "A 64-year-old woman with estrogen receptor-positive breast cancer is started on a drug that blocks estrogen receptors in breast tissue but can act differently in other tissues. Which class is this?",
+     "options": [
+      "Aromatase inhibitor",
+      "GnRH agonist",
+      "Dopamine agonist",
+      "Progesterone receptor agonist",
+      "Selective estrogen receptor modulator"
+     ],
+     "answer": 4,
+     "explanation": "Tamoxifen is a SERM: it blocks estrogen receptors in the breast while its effect varies by tissue. Aromatase inhibitors lower estrogen production rather than blocking the receptor."
+    },
+    {
+     "q": "Early in a pregnancy, the corpus luteum keeps making progesterone past day 14 of the cycle instead of regressing. Which hormone is responsible?",
+     "options": [
+      "FSH",
+      "hCG",
+      "Prolactin",
+      "hPL",
+      "Oxytocin"
+     ],
+     "answer": 1,
+     "explanation": "hCG from the implanted embryo acts like LH and rescues the corpus luteum during the first trimester. FSH is not required for corpus luteum survival."
+    }
+   ],
+   "notes": [
+    {
+     "heading": "Who regulates what",
+     "text": "Hypothalamus:\n- GnRH: drives FSH and LH.\n- Dopamine: holds prolactin down outside pregnancy and lactation.\n- TRH: stimulates prolactin during pregnancy and lactation.\nPosterior pituitary: oxytocin for labor contractions and milk letdown.\nAnterior pituitary: FSH (follicle growth, estrogen), LH (ovulation, corpus luteum, progesterone), prolactin (breast development in pregnancy, milk production).\nOvary: estrogens and progesterone.\nPlacenta: hCG acts like LH to keep the corpus luteum going in the first trimester; hPL (hCS) has GH- and prolactin-like effects.\n\nFSH and LH are glycoproteins with a shared alpha subunit and specific beta subunit, both made by gonadotrophs; hCG has the same alpha subunit."
+    },
+    {
+     "heading": "Steroid synthesis and the three estrogens",
+     "text": "- StAR moves cholesterol from the outer to the inner mitochondrial membrane; this is rate limiting and is turned on by LH via cAMP (same idea as ACTH in the adrenal).\n- P450scc (desmolase, CYP11A1) turns cholesterol into pregnenolone.\n- 3-beta-HSD turns pregnenolone into progesterone; it also exists in the adrenal cortex.\n- Aromatase (CYP19) turns androgens into estrogens; it is not in the adrenal cortex.\n\nTheca cells: P450scc, 3-beta-HSD and P450c17 (17-alpha-hydroxylase and 17,20-lyase). Products: progesterone (to blood) and androstenedione (to granulosa cells).\nGranulosa cells: 17-beta-HSD (androstenedione to testosterone) and aromatase (testosterone to estradiol), with aromatase driven by FSH.\n\nEstrogens:\n- E1 estrone: from androstenedione in fat; main estrogen after menopause.\n- E2 estradiol: from testosterone in the ovary; most potent, main estrogen in reproductive years.\n- E3 estriol: pregnancy only, because it needs 16-alpha-hydroxylase found in fetal liver."
+    },
+    {
+     "heading": "Pulses, kisspeptin, activins and inhibins",
+     "text": "- GnRH is a decapeptide released in pulses; pulse pattern is essential.\n- Slow pulses favor FSH; fast pulses favor LH.\n- Follicular phase LH pulses: frequent but small. Luteal phase: progesterone makes them less frequent but larger.\n- Kisspeptin (54 amino acids) acts on Kiss1R (formerly GPR54) on GnRH neurons; it rises at puberty and starts pulsatile GnRH.\n- Activins (from granulosa cells) stimulate FSH and LH; inhibins inhibit them. Both act only at the pituitary.\n- Inhibin B: marker of FSH-driven granulosa cell function (follicular phase). Inhibin A: marker of LH-driven corpus luteum function (luteal phase)."
+    },
+    {
+     "heading": "The cycle as a sequence of events",
+     "text": "1. Without implantation the corpus luteum regresses (luteolysis); progesterone, estrogen and inhibin A fall late in the cycle.\n2. Release from negative feedback raises FSH about 2 days before menses (slower luteal GnRH pulses favor FSH).\n3. FSH recruits a cohort of 2 to 5 mm antral follicles, which make small amounts of estrogen and inhibin B.\n4. Rising estrogen and inhibin B lower FSH; with no progesterone, GnRH pulses speed up and the LH:FSH ratio climbs.\n5. Falling FSH causes atresia of all but the dominant follicle (most FSH receptors, best blood supply). FSH also induces LH receptors on its granulosa cells.\n6. Estradiol above about 200 pg/mL for about 50 hours, plus a little progesterone, flips to positive feedback; the pituitary gains GnRH receptors and sensitivity and the hypothalamus speeds pulses, producing the LH surge.\n7. The LH surge completes meiotic maturation, causes ovulation and turns granulosa cells into progesterone makers (corpus luteum).\n8. High progesterone, estrogen and inhibin A suppress FSH and LH; progesterone blocks positive feedback even though estradiol is above threshold.\n9. The corpus luteum grows less sensitive to LH and dies in about 14 days unless hCG rescues it."
+    },
+    {
+     "heading": "Estrogen and progesterone effects, and contraception",
+     "text": "Estrogen:\n- Female development, breast growth (excess promotes breast cancer).\n- Stimulates its own follicle's growth (auto/paracrine) and stimulates prolactin production.\n- Protects bone; its loss after menopause causes osteoporosis.\n- Cardiovascular protection, but can promote thrombosis.\n- Acts on intracellular receptors. SERMs act tissue-specifically; tamoxifen blocks breast estrogen receptors in breast cancer.\n\nProgesterone:\n- Readies the endometrium for implantation, works with estrogen on breast lobules.\n- Keeps the myometrium quiet in pregnancy to prevent early delivery.\n- Raises basal body temperature.\n- Both hormones are needed to maintain pregnancy and both block prolactin's milk-making effect until delivery.\n\nHormonal contraceptives (oral or transdermal) hold steroid levels steady, which removes the mid-cycle estrogen spike and the LH surge, so ovulation does not occur."
     }
    ]
   }

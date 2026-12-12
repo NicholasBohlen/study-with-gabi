@@ -1,0 +1,2272 @@
+{
+ "topics": [
+  {
+   "id": "f4-micronutrients-1",
+   "block": "Biochemistry",
+   "title": "Micronutrients 1: overview and water-soluble vitamins B1, B2, B3, B5, B6",
+   "source": "Micronutrients 1: overview and water-soluble vitamins B1, B2, B3, B5, B6",
+   "points": [
+    "The RDA is set to prevent deficiency in nearly all healthy people, not to define optimal health; the AI is used when data are too thin for an RDA, and the UL is the highest intake unlikely to cause harm.",
+    "Water-soluble vitamins are absorbed by saturable, often sodium-dependent carriers and are not stored much, and a person low in one is often low in others.",
+    "Thiamine (B1) becomes thiamine pyrophosphate, the cofactor for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, branched-chain keto acid dehydrogenase and transketolase.",
+    "Thiamine deficiency (beriberi) is most often from alcohol use: dry beriberi is neuropathy, wet beriberi is high-output heart failure with edema, and cerebral beriberi leads to Wernicke-Korsakoff.",
+    "Wernicke encephalopathy is the triad of confusion, eye movement abnormalities and ataxia; give thiamine before glucose.",
+    "Riboflavin (B2) forms FAD and FMN for about 90 flavoproteins including succinate dehydrogenase, MCAD, MTHFR, glutathione reductase and xanthine oxidase; deficiency causes cracked lips, sore tongue and seborrheic dermatitis.",
+    "Niacin (B3) forms NAD and NADP; it can be made from tryptophan (60 mg tryptophan gives 1 mg niacin) with help from B2 and B6, and deficiency is pellagra: dermatitis, diarrhea, dementia, death.",
+    "Pantothenic acid (B5) forms coenzyme A and the phosphopantetheine arm of acyl carrier protein; human deficiency is rare.",
+    "Pyridoxine (B6) forms pyridoxal phosphate for transamination, delta-ALA synthase and cystathionine beta-synthase; deficiency causes microcytic anemia, seizures, dermatitis and glossitis, and isoniazid induces it.",
+    "Megadoses of vitamins need a clinical reason, such as a coenzyme-responsive inborn error, and very high B6 doses can cause sensory neuropathy."
+   ],
+   "notes": [
+    {
+     "heading": "Dietary reference intakes and deficiency causes",
+     "text": "- EAR: intake that meets the needs of half the population.\n- RDA: intake that meets the needs of almost everyone (aimed at preventing deficiency, not optimizing health).\n- AI: a best estimate used when there is not enough evidence for an RDA.\n- UL: the highest daily intake not expected to cause harm.\n\nNeeds vary with genetics, life stage, illness (including GI disease), diet and alcohol, smoking and stress, and drugs.\n\nCauses of deficiency: poor or restricted diet (eating disorders, picky eating, autism), raw egg whites, GI surgery or disease such as celiac, defective uptake, alcohol, parenteral feeding without vitamins, antibiotics that kill vitamin-making gut flora, and special needs such as chronic illness or inborn errors."
+    },
+    {
+     "heading": "Thiamine (B1)",
+     "text": "- Coenzyme: thiamine pyrophosphate (TPP). Enzymes: pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, branched-chain alpha-keto acid dehydrogenase, transketolase (pentose phosphate pathway).\n- RDA about 1.1-1.2 mg; no UL. Half-life 10-20 days, so deficiency appears quickly. Food thiaminases worsen it.\n- Sources: whole grains, pork, legumes, nuts, seeds. Heavy alcohol use is the main cause of deficiency.\n- Dry beriberi: peripheral neuropathy.\n- Wet beriberi: tachycardia, cardiomegaly, edema, dyspnea, heart failure.\n- Cerebral beriberi: Wernicke encephalopathy (confusion, abnormal eye movements, ataxia) and Korsakoff syndrome (memory loss with confabulation).\n- GI beriberi: lactic acidosis from blocked PDH with nausea, vomiting and abdominal pain.\n- Treatment: IV thiamine before any glucose, then oral supplements."
+    },
+    {
+     "heading": "Riboflavin (B2)",
+     "text": "- Coenzymes FAD and FMN; electron transfer. Examples: succinate dehydrogenase (complex II), MCAD, MTHFR, glutathione reductase, xanthine oxidase, flavin monooxygenases for drug metabolism.\n- RDA 1.1-1.3 mg; no UL. Tissues recycle it well and gut bacteria make some.\n- Sources: dairy, eggs, meat, fish, greens. Higher need in pregnancy (pre-eclampsia prevention) and high doses help prevent migraine.\n- Ariboflavinosis (rare, usually with other deficits): sore throat, red cracked lips and mouth corners (angular stomatitis), inflamed tongue, seborrheic dermatitis, normocytic anemia, corneal changes.\n- Low riboflavin also impairs iron handling, PLP activation and niacin synthesis from tryptophan."
+    },
+    {
+     "heading": "Niacin (B3) and pantothenic acid (B5)",
+     "text": "- Niacin forms NAD and NADP for hundreds of redox enzymes (lactate and malate dehydrogenase). RDA 14-16 mg; UL 35 mg (flushing). Forms: nicotinic acid, nicotinamide, nicotinamide riboside.\n- Nonredox NAD roles: substrate for sirtuins (deacetylases), PARPs, and ADP-ribosylation, including by cholera toxin. NAD levels fall with age.\n- Nicotinic acid in high doses lowers lipids and raises HDL.\n- Tryptophan can supply niacin (about 60 mg per 1 mg niacin); this needs B6 and B2.\n- Pellagra: red then dark tongue, photosensitive pigmented rash, diarrhea, vomiting, dementia or delirium, and death. At risk: corn-based diets low in animal protein, alcohol use, isoniazid, dialysis, cancer, HIV, anorexia, homelessness.\n- Pantothenic acid forms coenzyme A and the 4'-phosphopantetheine arm of acyl carrier protein. AI 5 mg. Shares a transporter with biotin and lipoic acid. Found widely in food; deficiency rare in humans (burning feet in animal studies)."
+    },
+    {
+     "heading": "Pyridoxine (B6)",
+     "text": "- Coenzyme: pyridoxal phosphate (PLP), used in about 100 reactions including transamination, delta-ALA synthase (heme) and cystathionine beta-synthase. Needed to make niacin from tryptophan.\n- RDA 1.3 mg; UL 100 mg. Sources: fish, poultry, nuts, legumes, potatoes, bananas.\n- Higher needs: oral contraceptives, heavy drinking, some drugs.\n- Isoniazid (TB) inhibits B6 action, causing a functional deficiency; give B6 with it.\n- Deficiency (rare): microcytic anemia (from low heme synthesis), seizures, seborrheic dermatitis, glossitis, mouth ulcers, depression and confusion.\n- Toxicity: chronic doses above about 1 g/day cause painful sensory neuropathy."
+    }
+   ],
+   "cards": [
+    {
+     "front": "RDA vs UL",
+     "back": "RDA meets needs of nearly all healthy people; UL is the highest intake unlikely to cause harm"
+    },
+    {
+     "front": "When is an AI used instead of an RDA?",
+     "back": "When evidence is too limited to set an RDA"
+    },
+    {
+     "front": "How are water-soluble vitamins absorbed?",
+     "back": "Saturable, often sodium-dependent active transport"
+    },
+    {
+     "front": "Active coenzyme form of thiamine",
+     "back": "Thiamine pyrophosphate (TPP)"
+    },
+    {
+     "front": "Four TPP-dependent enzymes",
+     "back": "Pyruvate DH, alpha-ketoglutarate DH, branched-chain keto acid DH, transketolase"
+    },
+    {
+     "front": "Main cause of thiamine deficiency in the US",
+     "back": "Chronic heavy alcohol use"
+    },
+    {
+     "front": "Dry vs wet beriberi",
+     "back": "Dry: peripheral neuropathy. Wet: high-output heart failure with edema"
+    },
+    {
+     "front": "Wernicke encephalopathy triad",
+     "back": "Confusion, abnormal eye movements, ataxia"
+    },
+    {
+     "front": "Korsakoff syndrome features",
+     "back": "Memory loss with confabulation"
+    },
+    {
+     "front": "Why give thiamine before glucose?",
+     "back": "Glucose without TPP can precipitate or worsen Wernicke encephalopathy"
+    },
+    {
+     "front": "Coenzymes made from riboflavin",
+     "back": "FAD and FMN"
+    },
+    {
+     "front": "FAD-dependent enzymes to know",
+     "back": "Succinate DH, MCAD, MTHFR, glutathione reductase, xanthine oxidase"
+    },
+    {
+     "front": "Signs of riboflavin deficiency",
+     "back": "Angular stomatitis, cracked lips, glossitis, seborrheic dermatitis, normocytic anemia"
+    },
+    {
+     "front": "Use of high-dose riboflavin",
+     "back": "Migraine prevention"
+    },
+    {
+     "front": "Niacin coenzymes",
+     "back": "NAD and NADP"
+    },
+    {
+     "front": "Amino acid that can be converted to niacin",
+     "back": "Tryptophan (60 mg gives 1 mg niacin; needs B6 and B2)"
+    },
+    {
+     "front": "The four Ds of pellagra",
+     "back": "Dermatitis (sun-exposed), diarrhea, dementia, death"
+    },
+    {
+     "front": "Nonredox uses of NAD",
+     "back": "Substrate for sirtuins, PARPs and ADP-ribosylation (e.g., cholera toxin)"
+    },
+    {
+     "front": "Side effect of high-dose nicotinic acid",
+     "back": "Skin flushing (UL 35 mg)"
+    },
+    {
+     "front": "Coenzyme made from pantothenic acid",
+     "back": "Coenzyme A (and the phosphopantetheine arm of acyl carrier protein)"
+    },
+    {
+     "front": "Active coenzyme of B6",
+     "back": "Pyridoxal phosphate (PLP)"
+    },
+    {
+     "front": "Rate-limiting heme enzyme that needs B6",
+     "back": "Delta-aminolevulinate synthase"
+    },
+    {
+     "front": "TB drug that causes B6 deficiency",
+     "back": "Isoniazid"
+    },
+    {
+     "front": "Signs of B6 deficiency",
+     "back": "Microcytic anemia, seizures, seborrheic dermatitis, glossitis, confusion"
+    },
+    {
+     "front": "Toxicity of very high-dose B6",
+     "back": "Sensory peripheral neuropathy"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 52-year-old man with long-standing heavy alcohol use is brought in confused. He has nystagmus, a wide-based unsteady gait and appears apathetic. Before giving IV dextrose, which treatment is most important?",
+     "options": [
+      "Pyridoxine",
+      "Thiamine",
+      "Niacin",
+      "Folate",
+      "Riboflavin"
+     ],
+     "answer": 1,
+     "explanation": "This is Wernicke encephalopathy from thiamine deficiency; thiamine must come before glucose, which can worsen it. Niacin deficiency (pellagra) causes dementia with rash and diarrhea, not ophthalmoplegia and ataxia."
+    },
+    {
+     "q": "A man treated for Wernicke encephalopathy recovers alertness but cannot form new memories and invents detailed answers to questions about his recent activities. What is this condition?",
+     "options": [
+      "Pellagra",
+      "Hepatic encephalopathy",
+      "Dry beriberi",
+      "Korsakoff syndrome",
+      "Subacute combined degeneration"
+     ],
+     "answer": 3,
+     "explanation": "Korsakoff syndrome is the amnesic state with confabulation that follows thiamine deficiency. Subacute combined degeneration is from B12 deficiency and affects the spinal cord, not memory with confabulation."
+    },
+    {
+     "q": "A malnourished man with alcohol use disorder has bilateral leg edema, a racing heart, an enlarged heart on chest x-ray and shortness of breath. Which enzyme activity is most likely reduced?",
+     "options": [
+      "Glutathione reductase",
+      "Cystathionine beta-synthase",
+      "Delta-ALA synthase",
+      "Lactate dehydrogenase",
+      "Pyruvate dehydrogenase"
+     ],
+     "answer": 4,
+     "explanation": "Wet beriberi reflects thiamine deficiency, and TPP is needed for pyruvate dehydrogenase. Delta-ALA synthase depends on B6, not thiamine."
+    },
+    {
+     "q": "To screen for thiamine deficiency, a lab measures the activity of an enzyme in red blood cells before and after adding TPP. Which enzyme is it?",
+     "options": [
+      "Transketolase",
+      "Glutathione reductase",
+      "Aspartate aminotransferase",
+      "Succinate dehydrogenase",
+      "Malate dehydrogenase"
+     ],
+     "answer": 0,
+     "explanation": "Red cell transketolase in the pentose phosphate pathway needs TPP, so its activity reflects thiamine status. Glutathione reductase is FAD dependent and reflects riboflavin status."
+    },
+    {
+     "q": "A teenager on a very restricted diet with no dairy has cracked red corners of the mouth, a sore magenta tongue, scaly patches around the nose and a mild normocytic anemia. Which coenzyme is most likely deficient?",
+     "options": [
+      "NAD",
+      "PLP",
+      "TPP",
+      "FAD",
+      "Coenzyme A"
+     ],
+     "answer": 3,
+     "explanation": "Angular stomatitis, glossitis and seborrheic dermatitis point to riboflavin deficiency, which lowers FAD and FMN. PLP (B6) deficiency also causes dermatitis and glossitis but typically a microcytic anemia."
+    },
+    {
+     "q": "A man whose diet is mostly corn and little meat develops a dark scaly rash on his neck and the backs of his hands, chronic diarrhea and memory loss. Which vitamin is most likely deficient?",
+     "options": [
+      "Thiamine",
+      "Niacin",
+      "Riboflavin",
+      "Pantothenic acid",
+      "Pyridoxine"
+     ],
+     "answer": 1,
+     "explanation": "Photosensitive dermatitis, diarrhea and dementia make up pellagra from niacin deficiency, common with corn-based diets. Riboflavin deficiency causes oral lesions and seborrheic dermatitis but not this triad."
+    },
+    {
+     "q": "A patient on long-term isoniazid for tuberculosis develops numbness in the feet, a scaly facial rash and diarrhea. Both effects stem from interference with one vitamin. Which one?",
+     "options": [
+      "Thiamine",
+      "Pantothenic acid",
+      "Pyridoxine",
+      "Riboflavin",
+      "Cobalamin"
+     ],
+     "answer": 2,
+     "explanation": "Isoniazid inhibits B6, causing neuropathy, and because PLP is needed to make niacin from tryptophan, pellagra-like signs can also appear. Thiamine deficiency causes neuropathy but not the dermatitis and diarrhea of low niacin."
+    },
+    {
+     "q": "A woman with a poor diet has a microcytic, hypochromic anemia with normal iron studies, and she had a seizure last month. A deficiency of which coenzyme best explains both findings?",
+     "options": [
+      "Coenzyme A",
+      "Thiamine pyrophosphate",
+      "FAD",
+      "NADP",
+      "Pyridoxal phosphate"
+     ],
+     "answer": 4,
+     "explanation": "PLP is needed by delta-ALA synthase for heme synthesis and for neurotransmitter synthesis, so deficiency gives microcytic anemia and seizures. FAD deficiency causes a normocytic anemia without seizures."
+    },
+    {
+     "q": "A man takes 2 grams of vitamin B6 daily for over a year based on internet advice. He develops burning pain and numbness in his hands and feet with poor position sense. What is the most likely cause?",
+     "options": [
+      "Thiamine deficiency",
+      "Pyridoxine toxicity",
+      "Niacin toxicity",
+      "Riboflavin toxicity",
+      "Pantothenic acid deficiency"
+     ],
+     "answer": 1,
+     "explanation": "Chronic B6 intake well above about 1 g/day causes a sensory neuropathy. Niacin excess mainly causes flushing, not neuropathy."
+    },
+    {
+     "q": "A patient starts high-dose nicotinic acid to lower triglycerides and raise HDL. Which side effect is most expected?",
+     "options": [
+      "Peripheral neuropathy",
+      "Night blindness",
+      "Hemolytic anemia",
+      "Skin flushing",
+      "Seizures"
+     ],
+     "answer": 3,
+     "explanation": "Nicotinic acid commonly causes flushing, which is the basis for its UL. Peripheral neuropathy is the toxicity of excess B6, not niacin."
+    },
+    {
+     "q": "Cholera toxin transfers an ADP-ribose group onto a G protein. Which vitamin supplies the donor molecule for this reaction?",
+     "options": [
+      "Niacin",
+      "Riboflavin",
+      "Pantothenic acid",
+      "Thiamine",
+      "Biotin"
+     ],
+     "answer": 0,
+     "explanation": "NAD, made from niacin, is the ADP-ribose donor for ADP-ribosylation as well as the substrate for sirtuins and PARPs. Riboflavin makes FAD, which is not used for ADP-ribosylation."
+    },
+    {
+     "q": "A chronically ill patient on long-term IV nutrition develops lactic acidosis with nausea, vomiting and abdominal pain after the vitamin component was left out. Which enzyme block most directly explains the lactic acidosis?",
+     "options": [
+      "Succinate dehydrogenase from lack of FAD",
+      "Lactate dehydrogenase from lack of NAD",
+      "Pyruvate dehydrogenase from lack of TPP",
+      "Acetyl-CoA carboxylase from lack of biotin",
+      "Alanine aminotransferase from lack of PLP"
+     ],
+     "answer": 2,
+     "explanation": "Without TPP, pyruvate cannot enter the TCA cycle through PDH and is shunted to lactate, the GI form of beriberi. Lactate dehydrogenase needs NAD but NAD shortage would not specifically cause lactate buildup this way."
+    }
+   ]
+  },
+  {
+   "id": "f4-micronutrients-2",
+   "block": "Biochemistry",
+   "title": "Micronutrients 2: biotin, folate, B12, vitamin C and choline",
+   "source": "Micronutrients 2: biotin, folate, B12, vitamin C and choline",
+   "points": [
+    "Biotin (B7) is covalently attached by holocarboxylase synthetase to nearly all carboxylases and recycled by biotinidase; raw egg white avidin binds it and can cause deficiency.",
+    "Biotin deficiency causes hair loss, conjunctivitis, glossitis, a scaly red rash around the eyes, nose, mouth and genitals, and neurologic signs such as ataxia and seizures.",
+    "Folate becomes tetrahydrofolate, the carrier of one-carbon units; dihydrofolate reductase and methionine synthase are key folate enzymes.",
+    "Folate deficiency causes megaloblastic anemia, glossitis and GI upset, and in early pregnancy neural tube defects; alcohol and acid-reducing drugs lower absorption.",
+    "Folate's UL exists because high-dose folic acid can correct the anemia of B12 deficiency while the nerve damage progresses unchecked.",
+    "Folinic acid (leucovorin, N5-formyl-THF) bypasses DHFR, rescues methotrexate toxicity and crosses into the brain to treat cerebral folate deficiency; N5-methyl-THF is the main circulating form.",
+    "B12 (cobalamin) is made only by bacteria, stored in large amounts in liver, and needed by methionine synthase and methylmalonyl-CoA mutase; deficiency usually comes from malabsorption, not diet.",
+    "B12 deficiency causes megaloblastic anemia, atrophic glossitis, neuropathy and eventually dementia; severe cases get IM injections, while high oral doses work because about 1% is absorbed without intrinsic factor.",
+    "Vitamin C is needed by prolyl and lysyl hydroxylase for collagen and by dopamine beta-hydroxylase for norepinephrine, and it boosts nonheme iron absorption by reducing Fe3+ to Fe2+.",
+    "Scurvy shows corkscrew hairs, perifollicular hemorrhages, bleeding gums, loose teeth and poor wound healing; choline deficiency causes fatty liver from impaired VLDL export."
+   ],
+   "notes": [
+    {
+     "heading": "Biotin (B7)",
+     "text": "- Coenzyme: protein-bound biotin; carries CO2 for carboxylases (pyruvate carboxylase, acetyl-CoA carboxylase, propionyl-CoA carboxylase and others).\n- AI 30 mcg. Sources: liver, egg yolk, whole grains; gut bacteria make some.\n- Holocarboxylase synthetase attaches biotin to enzymes; biotinidase frees it for reuse. Defects in either raise biotin needs.\n- Avidin in raw egg white binds biotin and blocks absorption.\n- Deficiency signs: alopecia, conjunctivitis, glossitis, scaly red rash around eyes, nose, mouth and genitals, nausea and poor appetite, ataxia and seizures. Pregnancy increases needs."
+    },
+    {
+     "heading": "Folate (B9)",
+     "text": "- Coenzyme: tetrahydrofolate (THF), carrier of one-carbon groups for purines, thymidylate, serine and methionine synthesis.\n- RDA 400 mcg (600 mcg in pregnancy); UL 1000 mcg from supplements.\n- Sources: leafy greens, citrus, legumes. Higher needs: pregnancy, alcohol use, smoking, some drugs, malabsorption, cancer.\n- Absorption is reduced by raised stomach pH (antacids, acid suppressors) and alcohol.\n- Deficiency: megaloblastic anemia from impaired DNA synthesis, sore red tongue, sore mouth, diarrhea, weight loss; neural tube defects such as spina bifida.\n\nForms:\n- Folic acid: oxidized, stable supplement form; must be reduced by DHFR, which has limited capacity. At high doses unreduced folic acid can block THF transport into the brain.\n- N5-methyl-THF: main form in blood and food.\n- Folinic acid (leucovorin, N5-formyl-THF): well absorbed, bypasses DHFR, rescues normal cells from methotrexate, and uses a separate transporter into the CNS, making it the main treatment for cerebral folate deficiency."
+    },
+    {
+     "heading": "Cobalamin (B12)",
+     "text": "- Coenzyme forms: methylcobalamin (methionine synthase: homocysteine to methionine) and 5-deoxyadenosylcobalamin (methylmalonyl-CoA mutase: methylmalonyl-CoA to succinyl-CoA; main liver storage form). Hydroxocobalamin is the most abundant circulating form; supplements usually use cyanocobalamin.\n- RDA 2.4 mcg; no UL. Liver stores over 2.5 mg, so deficiency takes years.\n- Made only by bacteria; found in animal foods (clams and mussels are rich). Light sensitive.\n- At risk: vegans, GI surgery, atrophic gastritis or low stomach acid, pernicious anemia (loss of intrinsic factor), long-term metformin.\n- Deficiency: megaloblastic anemia, atrophic glossitis, peripheral neuropathy, then severe nerve damage and dementia.\n- Treatment: IM injection or nasal spray for severe deficiency; oral doses of 1000 mcg or more for mild cases, because about 1% is absorbed passively without intrinsic factor."
+    },
+    {
+     "heading": "Vitamin C",
+     "text": "- Ascorbate is the reduced, active form at body pH; dehydroascorbate is the oxidized form. Reduced form enters cells by SVCT1/SVCT2; dehydroascorbate by GLUT1/GLUT3.\n- Humans cannot make it because L-gulonolactone oxidase is lost.\n- RDA 75-90 mg; UL 2000 mg. Smokers, dialysis, malnutrition and malabsorption raise needs. Heat destroys it. Sources: citrus, strawberries, peppers, broccoli.\n- Enzymes: prolyl and lysyl hydroxylases (Fe2+-dependent; collagen cross-linking strength), dopamine beta-hydroxylase (Cu-dependent; dopamine to norepinephrine).\n- Reduces dietary ferric iron to ferrous iron for absorption; also regenerates vitamin E.\n- Scurvy: body stores (about 1500 mg) run out in 4-12 weeks. Corkscrew hairs, perifollicular and periungual bleeding, swollen bleeding gums, loose teeth, poor wound healing, joint pain, bone changes, fatigue; can be fatal.\n- Excess: oxalate (kidney stone risk), GI upset, headache, insomnia."
+    },
+    {
+     "heading": "Choline",
+     "text": "- Essential nutrient but not a vitamin or coenzyme; the body makes only a little.\n- AI 425-550 mg; UL 3500 mg. Sources: eggs, meat, dairy, peanuts, cruciferous vegetables. Vegans may fall short; pregnancy raises need, yet most prenatal vitamins omit it.\n- Built into acetylcholine, phosphatidylcholine, sphingomyelin and betaine.\n- Deficiency: poor VLDL export, fatty liver and liver damage; in infants, poor growth and brain development.\n- Very high doses: fishy body odor, vomiting, sweating, salivation, low blood pressure."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Enzyme that attaches biotin to carboxylases",
+     "back": "Holocarboxylase synthetase"
+    },
+    {
+     "front": "Enzyme that recycles biotin",
+     "back": "Biotinidase"
+    },
+    {
+     "front": "Raw egg white protein that causes biotin deficiency",
+     "back": "Avidin"
+    },
+    {
+     "front": "Type of reaction biotin supports",
+     "back": "Carboxylation (e.g., pyruvate carboxylase, acetyl-CoA carboxylase)"
+    },
+    {
+     "front": "Signs of biotin deficiency",
+     "back": "Alopecia, conjunctivitis, glossitis, periorificial scaly rash, ataxia, seizures"
+    },
+    {
+     "front": "Active coenzyme form of folate",
+     "back": "Tetrahydrofolate (one-carbon carrier)"
+    },
+    {
+     "front": "Folate RDA in pregnancy and why",
+     "back": "600 mcg; prevents neural tube defects"
+    },
+    {
+     "front": "Main circulating and dietary form of folate",
+     "back": "N5-methyl-THF"
+    },
+    {
+     "front": "Enzyme that must reduce supplemental folic acid",
+     "back": "Dihydrofolate reductase"
+    },
+    {
+     "front": "Leucovorin",
+     "back": "Folinic acid (N5-formyl-THF); methotrexate rescue and cerebral folate deficiency"
+    },
+    {
+     "front": "Why does folate have a UL?",
+     "back": "High doses can mask B12 deficiency anemia while nerve damage progresses"
+    },
+    {
+     "front": "Drugs and habits that lower folate absorption",
+     "back": "Antacids, acid-suppressing drugs, alcohol"
+    },
+    {
+     "front": "Two B12-dependent enzymes",
+     "back": "Methionine synthase and methylmalonyl-CoA mutase"
+    },
+    {
+     "front": "Main liver storage form of B12",
+     "back": "5-deoxyadenosylcobalamin"
+    },
+    {
+     "front": "Who makes vitamin B12?",
+     "back": "Only bacteria"
+    },
+    {
+     "front": "Most common cause of B12 deficiency",
+     "back": "Malabsorption (atrophic gastritis, low acid, loss of intrinsic factor)"
+    },
+    {
+     "front": "Why does high-dose oral B12 work without intrinsic factor?",
+     "back": "About 1% of a dose is absorbed passively"
+    },
+    {
+     "front": "Findings of B12 deficiency",
+     "back": "Megaloblastic anemia, atrophic glossitis, neuropathy, dementia"
+    },
+    {
+     "front": "Collagen enzymes that need vitamin C",
+     "back": "Prolyl and lysyl hydroxylases"
+    },
+    {
+     "front": "Catecholamine enzyme that needs vitamin C",
+     "back": "Dopamine beta-hydroxylase (dopamine to norepinephrine)"
+    },
+    {
+     "front": "How vitamin C helps iron absorption",
+     "back": "Reduces ferric (Fe3+) to ferrous (Fe2+) nonheme iron"
+    },
+    {
+     "front": "Why humans need dietary vitamin C",
+     "back": "We lack L-gulonolactone oxidase"
+    },
+    {
+     "front": "Classic signs of scurvy",
+     "back": "Corkscrew hairs, perifollicular hemorrhage, bleeding gums, loose teeth, poor healing"
+    },
+    {
+     "front": "Risk of excess vitamin C",
+     "back": "Raised oxalate, GI upset, headache, insomnia"
+    },
+    {
+     "front": "Liver result of choline deficiency",
+     "back": "Fatty liver from impaired VLDL secretion"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A bodybuilder who drinks several raw egg whites daily develops thinning hair, red scaly patches around his nose and mouth, and conjunctivitis. Which enzyme activity is most likely reduced?",
+     "options": [
+      "Dihydrofolate reductase",
+      "Methionine synthase",
+      "Prolyl hydroxylase",
+      "Pyruvate carboxylase",
+      "Transketolase"
+     ],
+     "answer": 3,
+     "explanation": "Avidin in raw egg whites binds biotin, and biotin is the cofactor for carboxylases such as pyruvate carboxylase. Methionine synthase depends on B12 and folate, not biotin."
+    },
+    {
+     "q": "A woman with poorly controlled celiac disease plans a pregnancy. She has a macrocytic anemia, normal B12 levels and a sore red tongue. Without correction, her baby is at highest risk for which problem?",
+     "options": [
+      "Hemorrhagic disease of the newborn",
+      "Scurvy",
+      "Congenital rickets",
+      "Cretinism",
+      "Neural tube defect"
+     ],
+     "answer": 4,
+     "explanation": "Folate deficiency causes megaloblastic anemia and, in early pregnancy, neural tube defects such as spina bifida. Vitamin K deficiency causes newborn bleeding, which is unrelated to this anemia."
+    },
+    {
+     "q": "A 68-year-old with fatigue has a macrocytic anemia. A clinician starts high-dose folic acid without other testing. The anemia improves, but months later he has numbness, poor position sense and memory decline. What was missed?",
+     "options": [
+      "Vitamin B12 deficiency",
+      "Iron deficiency",
+      "Pyridoxine deficiency",
+      "Copper toxicity",
+      "Thiamine deficiency"
+     ],
+     "answer": 0,
+     "explanation": "High-dose folate can fix the blood picture of B12 deficiency while the neurologic damage keeps progressing, which is why folate has a UL. Thiamine deficiency causes neuropathy but not a macrocytic anemia that responds to folate."
+    },
+    {
+     "q": "A child receiving high-dose methotrexate for leukemia is given a drug to protect normal cells from toxicity. Which form of folate is given, and why does it work?",
+     "options": [
+      "Folic acid, because it is the most stable form",
+      "Dihydrofolate, because it reactivates DHFR",
+      "N5-methyl-THF, because it inhibits methotrexate uptake",
+      "Folinic acid, because it bypasses dihydrofolate reductase",
+      "Folic acid, because it crosses the blood-brain barrier"
+     ],
+     "answer": 3,
+     "explanation": "Methotrexate blocks DHFR; leucovorin is already reduced, so it supplies THF without needing DHFR. Folic acid must be reduced by DHFR and would not help."
+    },
+    {
+     "q": "A 58-year-old woman with vitiligo and hypothyroidism has a macrocytic anemia, a smooth beefy tongue and decreased vibration sense in her feet. Antibodies against parietal cells are present. Which treatment is most appropriate initially?",
+     "options": [
+      "Oral folic acid",
+      "Intramuscular vitamin B12",
+      "Oral iron",
+      "Intravenous thiamine",
+      "Oral vitamin C"
+     ],
+     "answer": 1,
+     "explanation": "Pernicious anemia blocks intrinsic factor-mediated B12 uptake, so severe deficiency is treated with IM B12. Folate alone would not repair the nerve damage and could mask ongoing B12 loss."
+    },
+    {
+     "q": "A man who has followed a strict vegan diet for 6 years without supplements develops megaloblastic anemia and tingling feet. Methylmalonic acid is elevated. Which enzyme is impaired to raise methylmalonic acid?",
+     "options": [
+      "Methionine synthase",
+      "Propionyl-CoA carboxylase",
+      "Methylmalonyl-CoA mutase",
+      "Dihydrofolate reductase",
+      "Thymidylate synthase"
+     ],
+     "answer": 2,
+     "explanation": "Methylmalonyl-CoA mutase uses deoxyadenosylcobalamin to make succinyl-CoA; without B12, methylmalonic acid builds up. Methionine synthase is also B12 dependent but its block raises homocysteine, not methylmalonic acid."
+    },
+    {
+     "q": "An older man who lives alone and eats mostly crackers and canned meat has swollen bleeding gums, bruises around hair follicles on his legs and coiled hairs. Which enzyme is most impaired?",
+     "options": [
+      "Methionine synthase",
+      "Lysyl oxidase",
+      "Gamma-glutamyl carboxylase",
+      "Dopamine decarboxylase",
+      "Prolyl hydroxylase"
+     ],
+     "answer": 4,
+     "explanation": "Scurvy reflects vitamin C deficiency, and prolyl hydroxylase needs ascorbate to make stable collagen. Gamma-glutamyl carboxylase is vitamin K dependent and causes clotting factor problems, not corkscrew hairs."
+    },
+    {
+     "q": "A woman with iron-deficiency anemia is advised to take her iron tablet with orange juice. How does this improve absorption?",
+     "options": [
+      "Vitamin C chelates phytate",
+      "Vitamin C reduces ferric iron to ferrous iron",
+      "Vitamin C increases hepcidin",
+      "Vitamin C activates ferroportin directly",
+      "Vitamin C raises stomach pH"
+     ],
+     "answer": 1,
+     "explanation": "Ascorbate reduces Fe3+ to the Fe2+ form that enterocytes take up. Raising stomach pH would lower iron absorption rather than improve it."
+    },
+    {
+     "q": "A patient with scurvy also has low mood and low blood pressure. Synthesis of which neurotransmitter is directly reduced by vitamin C deficiency?",
+     "options": [
+      "Serotonin",
+      "Dopamine",
+      "GABA",
+      "Norepinephrine",
+      "Acetylcholine"
+     ],
+     "answer": 3,
+     "explanation": "Dopamine beta-hydroxylase uses ascorbate to convert dopamine to norepinephrine. Dopamine itself is made upstream by a B6-dependent decarboxylase."
+    },
+    {
+     "q": "A man taking several grams of vitamin C daily for colds develops flank pain and hematuria. Which mechanism best explains this?",
+     "options": [
+      "Increased urinary oxalate leading to kidney stones",
+      "Vitamin C-induced hypercalcemia",
+      "Uric acid overproduction",
+      "Vitamin C inhibiting vitamin D activation",
+      "Hemolysis from oxidative stress"
+     ],
+     "answer": 0,
+     "explanation": "Excess ascorbate is partly metabolized to oxalate, which can form calcium oxalate stones. Vitamin C does not cause hypercalcemia."
+    },
+    {
+     "q": "A patient on long-term parenteral nutrition lacking choline develops elevated liver enzymes and imaging shows a fatty liver. Which process is most impaired?",
+     "options": [
+      "Hepatic glycogen synthesis",
+      "Bile acid conjugation",
+      "VLDL secretion from the liver",
+      "Urea cycle flux",
+      "Beta-oxidation in muscle"
+     ],
+     "answer": 2,
+     "explanation": "Choline is needed for phosphatidylcholine, which is required to package and export VLDL; without it triglyceride accumulates in the liver. Urea cycle problems cause hyperammonemia, not steatosis."
+    },
+    {
+     "q": "An infant has seizures, hair loss and a scaly rash that improve dramatically with high-dose biotin. A defect in which enzyme that frees biotin for reuse is most likely?",
+     "options": [
+      "Holocarboxylase synthetase",
+      "Biotinidase",
+      "Pyruvate carboxylase",
+      "Avidin",
+      "Acetyl-CoA carboxylase"
+     ],
+     "answer": 1,
+     "explanation": "Biotinidase recycles biotin from degraded carboxylases; its deficiency causes a biotin-responsive syndrome. Holocarboxylase synthetase attaches biotin rather than recycling it, and avidin is an egg protein, not a human enzyme."
+    }
+   ]
+  },
+  {
+   "id": "f4-micronutrients-3",
+   "block": "Biochemistry",
+   "title": "Micronutrients 3: fat-soluble vitamins",
+   "source": "Micronutrients 3: fat-soluble vitamins",
+   "points": [
+    "Vitamins A, D, E and K are fat soluble, so fat malabsorption (cystic fibrosis, biliary disease, orlistat) can cause deficiency of all four.",
+    "Vitamin A (retinol) comes preformed from liver and fish oils or as beta-carotene from orange and green vegetables; retinal serves vision and retinoic acid acts as a hormone on gene expression.",
+    "Vitamin A deficiency causes night blindness first, then Bitot spots, xerophthalmia, corneal ulcers and keratomalacia, plus follicular hyperkeratosis and more infections; early eye changes reverse with vitamin A.",
+    "Only preformed retinoids cause hypervitaminosis A; carotenoids do not, and retinoids are dangerous in pregnancy and in children who swallow vitamin bottles.",
+    "All-trans retinoic acid treats acute promyelocytic leukemia, which is caused by a retinoic acid receptor (RAR) translocation.",
+    "Vitamin D is made from cholesterol in skin, hydroxylated at C25 in the liver (25-OH D, the form measured in blood) and at C1 in the kidney by CYP27B1 to active calcitriol.",
+    "Vitamin D deficiency causes rickets in children (bowed legs, beaded ribs) and osteomalacia in adults; breastfed infants need supplements.",
+    "Pseudovitamin D deficiency rickets (type I) is a CYP27B1 defect with low calcitriol, while hereditary vitamin D resistant rickets (type II) is a receptor defect with very high calcitriol.",
+    "Vitamin E (alpha-tocopherol) is the main lipid-phase antioxidant; deficiency causes neuropathy, weakness, ataxia, retinopathy and hemolysis, and alpha-TTP mutations cause ataxia with vitamin E deficiency (AVED).",
+    "Vitamin K is the cofactor for gamma-glutamyl carboxylase, which activates factors II, VII, IX and X, proteins C and S, and osteocalcin; newborns get an IM dose at birth to prevent bleeding."
+   ],
+   "notes": [
+    {
+     "heading": "Vitamin A",
+     "text": "- Forms: beta-carotene (plant provitamin) -> retinol -> retinal (visual cofactor) and retinoic acid (nuclear hormone).\n- RDA about 700-900 RAE; UL 3000 RAE. Sources: liver and fish oils (retinyl esters); sweet potato, carrots, spinach (beta-carotene).\n- Transport: retinol leaves the liver bound to retinol-binding protein, which pairs with transthyretin.\n- Deficiency is usually dietary, sometimes from fat malabsorption. Sequence: impaired dark adaptation (night blindness), Bitot spots on the conjunctiva, xerophthalmia, then corneal clouding, ulceration and keratomalacia with permanent blindness. Skin shows follicular hyperkeratosis (goose-flesh bumps that can look like acne). Immunity suffers, and supplementation in deficient children cuts mortality, especially in measles.\n- Toxicity: hypervitaminosis A, usually chronic intake around ten times the RDA; risk in pregnancy (teratogen), more fractures, and acute poisoning in children who eat a bottle of chewable vitamins. Carotenoids are not toxic this way.\n- Drug use: ATRA for acute promyelocytic leukemia (RAR translocation); retinoids for skin disease have notable side effects."
+    },
+    {
+     "heading": "Vitamin D",
+     "text": "- D3 (cholecalciferol) is made in skin from cholesterol by UV light or eaten in fatty fish and cod liver oil; D2 (ergocalciferol) comes from plants and is used in fortified foods and supplements.\n- Liver adds the 25-hydroxyl: 25-OH D is the storage and blood-test form (half-life about 15 days).\n- Kidney 1-alpha-hydroxylase (CYP27B1) makes 1,25-(OH)2 D, calcitriol, the active hormone. PTH stimulates this step.\n- Calcitriol raises gut calcium and phosphate absorption and helps mobilize bone mineral.\n- RDA 600-800 IU; UL 4000 IU. You cannot overdose from sunlight.\n- Risk of deficiency: cloudy climates, full body covering, sunscreen, dark skin, long exclusive breastfeeding, no milk, older adults, chronic kidney disease.\n- Deficiency: low calcium and phosphate absorption, secondary rise in PTH, poor mineralization. Rickets in children (bowed femurs, beaded ribs, poor bone density); osteomalacia in adults.\n- Uses: nutritional rickets, renal osteodystrophy/osteomalacia, hypoparathyroidism (with calcium), osteoporosis."
+    },
+    {
+     "heading": "Vitamin D resistant rickets",
+     "text": "- Type I (pseudovitamin D deficiency rickets): CYP27B1 mutation, so calcitriol is not made. Low 1,25-(OH)2 D. Responds to calcitriol itself.\n- Type II (hereditary vitamin D resistant rickets): vitamin D receptor mutation. Calcitriol is very high but has no effect; may need IV calcium and phosphate.\n\nBoth are rare; suspect them when rickets does not respond to ordinary vitamin D."
+    },
+    {
+     "heading": "Vitamin E",
+     "text": "- Eight isomers; RRR-alpha-tocopherol is the active one. RDA 15 mg; UL 1000 mg.\n- Job: chain-breaking antioxidant in membranes and lipoproteins (especially LDL), stopping lipid peroxyl radical chains; the tocopheroxyl radical is recycled by vitamin C.\n- Sources: vegetable oils, nuts, seeds, leafy greens. Stored in liver, muscle and fat.\n- Deficiency: from fat malabsorption or alpha-tocopherol transfer protein (alpha-TTP) mutations (AVED). Signs: muscle weakness, peripheral neuropathy, ataxia, narrowed visual fields, trouble with upward gaze, retinopathy, RBC fragility and hemolytic anemia. AVED is treated with high-dose vitamin E.\n- Preterm infants given oxygen: vitamin E lessens oxidative eye damage.\n- Excess can antagonize vitamin K and cause bleeding."
+    },
+    {
+     "heading": "Vitamin K",
+     "text": "- K1 phylloquinone from green plants; K2 menaquinones from gut bacteria and fermented foods; menadione is synthetic. AI 90-120 mcg; small stores that run out quickly.\n- Cofactor for gamma-glutamyl carboxylase, which makes Gla residues on factors II, VII, IX, X and proteins C and S, and on bone proteins such as osteocalcin; also limits soft-tissue and vascular calcification.\n- Warfarin blocks recycling of vitamin K (the epoxide reductase step), so diet should stay steady.\n- Deficiency causes: biliary disease, broad-spectrum antibiotics that kill gut flora, cholestyramine, malabsorption, poor intake in acutely ill patients.\n- Newborns: little placental transfer, sterile gut and low breast milk K; at risk for vitamin K deficiency bleeding up to 6 months, prevented by 1 mg IM at birth (recommended since 1961; some parents refuse)."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Vitamin A form used in vision vs as a hormone",
+     "back": "Retinal in vision; retinoic acid acts on gene expression"
+    },
+    {
+     "front": "Plant precursor of vitamin A",
+     "back": "Beta-carotene"
+    },
+    {
+     "front": "Earliest symptom of vitamin A deficiency",
+     "back": "Night blindness (poor dark adaptation)"
+    },
+    {
+     "front": "Foamy conjunctival patches in vitamin A deficiency",
+     "back": "Bitot spots"
+    },
+    {
+     "front": "Skin finding in vitamin A deficiency",
+     "back": "Follicular hyperkeratosis (goose-flesh bumps)"
+    },
+    {
+     "front": "Can beta-carotene cause hypervitaminosis A?",
+     "back": "No; only preformed retinoids are toxic"
+    },
+    {
+     "front": "Leukemia treated with all-trans retinoic acid",
+     "back": "Acute promyelocytic leukemia (RAR translocation)"
+    },
+    {
+     "front": "Protein complex that carries retinol out of the liver",
+     "back": "Retinol-binding protein bound to transthyretin"
+    },
+    {
+     "front": "Form of vitamin D measured to judge status",
+     "back": "25-hydroxyvitamin D"
+    },
+    {
+     "front": "Enzyme and organ that make calcitriol",
+     "back": "1-alpha-hydroxylase (CYP27B1) in the kidney"
+    },
+    {
+     "front": "Vitamin D deficiency in children vs adults",
+     "back": "Rickets in children, osteomalacia in adults"
+    },
+    {
+     "front": "X-ray signs of rickets",
+     "back": "Bowed femurs (genu varum), beaded ribs, low bone density"
+    },
+    {
+     "front": "Type I vitamin D resistant rickets",
+     "back": "CYP27B1 mutation; low calcitriol (pseudovitamin D deficiency rickets)"
+    },
+    {
+     "front": "Type II vitamin D resistant rickets",
+     "back": "Vitamin D receptor mutation; calcitriol very high but ineffective"
+    },
+    {
+     "front": "Why do breastfed infants need vitamin D?",
+     "back": "Breast milk is low in vitamin D"
+    },
+    {
+     "front": "Active form of vitamin E",
+     "back": "RRR-alpha-tocopherol"
+    },
+    {
+     "front": "Main role of vitamin E",
+     "back": "Lipid-soluble antioxidant protecting membranes and LDL"
+    },
+    {
+     "front": "Vitamin that regenerates oxidized vitamin E",
+     "back": "Vitamin C"
+    },
+    {
+     "front": "Gene defect in ataxia with vitamin E deficiency",
+     "back": "Alpha-tocopherol transfer protein (alpha-TTP)"
+    },
+    {
+     "front": "Signs of vitamin E deficiency",
+     "back": "Neuropathy, ataxia, muscle weakness, retinopathy, hemolytic anemia"
+    },
+    {
+     "front": "Enzyme that needs vitamin K",
+     "back": "Gamma-glutamyl carboxylase (makes Gla residues)"
+    },
+    {
+     "front": "Vitamin K-dependent clotting proteins",
+     "back": "Factors II, VII, IX, X and proteins C and S"
+    },
+    {
+     "front": "Bone protein that needs vitamin K carboxylation",
+     "back": "Osteocalcin"
+    },
+    {
+     "front": "Why newborns get IM vitamin K",
+     "back": "Prevent vitamin K deficiency bleeding (risk up to 6 months)"
+    },
+    {
+     "front": "Drugs that cause vitamin K deficiency",
+     "back": "Broad-spectrum antibiotics (kill gut flora) and cholestyramine (blocks absorption)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 4-year-old in a low-income region has trouble seeing at dusk and dry, gray patches on the conjunctiva. Her skin shows small rough bumps around hair follicles. Which nutrient is most likely deficient?",
+     "options": [
+      "Vitamin E",
+      "Vitamin D",
+      "Vitamin A",
+      "Riboflavin",
+      "Zinc"
+     ],
+     "answer": 2,
+     "explanation": "Night blindness, Bitot spots and follicular hyperkeratosis are classic vitamin A deficiency. Vitamin E deficiency causes retinopathy and neuropathy but not Bitot spots or night blindness."
+    },
+    {
+     "q": "A 2-year-old toddler swallowed most of a bottle of children's chewable vitamins and now has vomiting, headache and drowsiness. Which component is the most concerning for life-threatening toxicity?",
+     "options": [
+      "Beta-carotene",
+      "Preformed retinol",
+      "Vitamin C",
+      "Folic acid",
+      "Vitamin K"
+     ],
+     "answer": 1,
+     "explanation": "Preformed retinoids cause acute hypervitaminosis A and can be fatal in small children. Beta-carotene is converted to retinol only as needed and does not cause vitamin A toxicity."
+    },
+    {
+     "q": "A 30-year-old man has bleeding gums, fatigue and a peripheral smear showing many promyelocytes with Auer rods. Genetic testing shows a translocation involving a nuclear receptor. Which agent is part of his targeted therapy?",
+     "options": [
+      "Calcitriol",
+      "Phylloquinone",
+      "Alpha-tocopherol",
+      "All-trans retinoic acid",
+      "Beta-carotene"
+     ],
+     "answer": 3,
+     "explanation": "Acute promyelocytic leukemia involves a retinoic acid receptor translocation, and ATRA drives the blasts to differentiate. Calcitriol acts on the vitamin D receptor, not RAR."
+    },
+    {
+     "q": "An 18-month-old who is exclusively breastfed and kept indoors has bowed legs, a widened wrist and bumps along the costochondral junctions. Which lab finding is most likely?",
+     "options": [
+      "High serum calcium and low PTH",
+      "Normal vitamin D with low alkaline phosphatase",
+      "High 25-hydroxyvitamin D and low phosphate",
+      "Low PTH and high phosphate",
+      "Low 25-hydroxyvitamin D and high PTH"
+     ],
+     "answer": 4,
+     "explanation": "Nutritional rickets lowers 25-OH D, reduces calcium absorption and triggers secondary hyperparathyroidism. High calcium with low PTH would point to vitamin D excess, not deficiency."
+    },
+    {
+     "q": "A child with rickets does not improve with ordinary vitamin D supplements. Serum 1,25-dihydroxyvitamin D is markedly elevated. Which defect is most likely?",
+     "options": [
+      "Vitamin D receptor mutation",
+      "CYP27B1 (1-alpha-hydroxylase) mutation",
+      "Liver 25-hydroxylase deficiency",
+      "Low dietary calcium",
+      "Parathyroid hormone deficiency"
+     ],
+     "answer": 0,
+     "explanation": "In hereditary vitamin D resistant rickets (type II), the receptor is defective so calcitriol rises but cannot act. A CYP27B1 defect (type I) would give low calcitriol."
+    },
+    {
+     "q": "A 55-year-old with end-stage renal disease has bone pain and low bone mineral density despite normal 25-hydroxyvitamin D. Which step in vitamin D activation is most impaired?",
+     "options": [
+      "UV conversion of 7-dehydrocholesterol in skin",
+      "25-hydroxylation in the liver",
+      "Binding to transthyretin",
+      "1-alpha-hydroxylation in the kidney",
+      "Intestinal absorption of D2"
+     ],
+     "answer": 3,
+     "explanation": "The kidney's CYP27B1 makes calcitriol, so failing kidneys cannot activate vitamin D even with normal 25-OH D. Liver 25-hydroxylation is intact, which is why the 25-OH D level is normal."
+    },
+    {
+     "q": "A 14-year-old has progressive unsteady gait, loss of reflexes, reduced vibration sense and trouble looking upward. Fat absorption is normal. Serum alpha-tocopherol is very low. Mutation in which protein is most likely?",
+     "options": [
+      "Retinol-binding protein",
+      "Alpha-tocopherol transfer protein",
+      "Gamma-glutamyl carboxylase",
+      "Vitamin D receptor",
+      "Transthyretin"
+     ],
+     "answer": 1,
+     "explanation": "AVED results from alpha-TTP mutations that prevent the liver from loading vitamin E into lipoproteins, causing ataxia and neuropathy treated with high-dose vitamin E. Transthyretin carries retinol-RBP and thyroxine, not vitamin E."
+    },
+    {
+     "q": "A patient with chronic fat malabsorption has a mild hemolytic anemia with fragile red cells, along with peripheral neuropathy. Which vitamin deficiency best explains the anemia?",
+     "options": [
+      "Vitamin K",
+      "Vitamin A",
+      "Vitamin E",
+      "Vitamin D",
+      "Vitamin B12"
+     ],
+     "answer": 2,
+     "explanation": "Without vitamin E's antioxidant protection, red cell membranes are oxidized and lyse. B12 deficiency also causes neuropathy but produces a megaloblastic anemia, not hemolysis from membrane fragility, and B12 is water soluble."
+    },
+    {
+     "q": "A man taking high-dose vitamin E supplements while on warfarin develops easy bruising and a rising INR. What is the most likely explanation?",
+     "options": [
+      "Vitamin E inhibits platelet production",
+      "Vitamin E causes vitamin C deficiency",
+      "Vitamin E induces warfarin-metabolizing enzymes",
+      "Vitamin E blocks fibrinogen synthesis",
+      "Excess vitamin E interferes with vitamin K action"
+     ],
+     "answer": 4,
+     "explanation": "Large vitamin E doses antagonize vitamin K-dependent carboxylation, adding to warfarin's effect and causing bleeding. Inducing warfarin metabolism would lower the INR, not raise it."
+    },
+    {
+     "q": "A 6-week-old born at home, whose parents declined all newborn injections, presents with bleeding from the umbilical stump and bruising. PT is markedly prolonged. Which enzyme activity is most reduced?",
+     "options": [
+      "1-alpha-hydroxylase",
+      "Gamma-glutamyl carboxylase",
+      "Glutathione peroxidase",
+      "Lysyl hydroxylase",
+      "Thyroid peroxidase"
+     ],
+     "answer": 1,
+     "explanation": "Without the birth dose of vitamin K, infants cannot carboxylate factors II, VII, IX and X, causing vitamin K deficiency bleeding. Lysyl hydroxylase is vitamin C dependent and its loss causes scurvy-type bleeding, not a long PT."
+    },
+    {
+     "q": "A hospitalized patient on two weeks of broad-spectrum IV antibiotics with poor oral intake develops oozing from IV sites and a prolonged PT. Which mechanism most likely explains this?",
+     "options": [
+      "Antibiotics block vitamin E absorption",
+      "Direct destruction of platelets",
+      "Antibiotic inhibition of vitamin D activation",
+      "Loss of gut bacteria that make vitamin K",
+      "Low retinol-binding protein"
+     ],
+     "answer": 3,
+     "explanation": "Gut flora supply menaquinones, and body vitamin K stores are small and deplete fast when flora are killed and intake is poor. Platelet destruction would prolong bleeding time, not the PT."
+    },
+    {
+     "q": "An adult with long-standing biliary obstruction is most at risk for which combination of deficiencies?",
+     "options": [
+      "Vitamins A, D, E and K",
+      "Thiamine and niacin",
+      "Vitamin C and folate",
+      "Vitamin B12 and iron only",
+      "Pantothenic acid and biotin"
+     ],
+     "answer": 0,
+     "explanation": "Bile is needed to absorb fat, so biliary disease causes loss of all fat-soluble vitamins. The water-soluble B vitamins and vitamin C do not depend on bile for absorption."
+    }
+   ]
+  },
+  {
+   "id": "f4-micronutrients-4",
+   "block": "Biochemistry",
+   "title": "Micronutrients 4: trace minerals, macronutrients and fiber",
+   "source": "Micronutrients 4: trace minerals, macronutrients and fiber",
+   "points": [
+    "Iodine is needed to make T3 and T4; deficiency is the leading preventable cause of brain damage worldwide and is prevented by iodized salt.",
+    "In iodine deficiency, low thyroid hormone raises TSH, and the TSH drive enlarges the gland into a goiter.",
+    "Graves disease (stimulating receptor antibodies) gives low TSH with high T3/T4; Hashimoto thyroiditis (anti-TPO or anti-thyroglobulin antibodies) gives high TSH with low T3/T4; both can cause goiter.",
+    "Selenium is needed for the deiodinase that converts T4 to active T3 and for glutathione peroxidase, so selenium deficiency worsens iodine deficiency.",
+    "Phytic acid in grains, seeds, nuts and beans binds zinc and iron and lowers their absorption, so zinc deficiency is common where diets are grain- or legume-based.",
+    "Acrodermatitis enteropathica is a ZIP4 (SLC39A4) zinc-uptake defect causing rash around the mouth and anus, diarrhea, hair loss and nail changes; it responds to oral zinc.",
+    "Molybdenum forms molybdopterin, the cofactor for xanthine oxidase, sulfite oxidase and aldehyde oxidase; inherited cofactor defects cause sulfite buildup, seizures and early death.",
+    "Key drug-nutrient interactions: tetracyclines and ciprofloxacin chelate divalent cations, metformin lowers B12, grapefruit inhibits CYP3A4 for some statins, orlistat lowers fat-soluble vitamins, and isoniazid acts as a pyridoxine antagonist.",
+    "Linoleic acid (omega-6) and alpha-linolenic acid (omega-3) are the essential fatty acids; deficiency causes dry scaly skin, poor wound healing, hair loss and poor growth, with a raised triene:tetraene ratio.",
+    "Fiber resists small-intestinal digestion; soluble viscous fibers (beta-glucan, pectin, psyllium) lower cholesterol and glucose, while insoluble fibers (cellulose, lignin) add bulk."
+   ],
+   "notes": [
+    {
+     "heading": "Iodine, selenium and the thyroid",
+     "text": "Iodine (RDA about 150 mcg; seafood, seaweed, iodized salt) is built into thyroid hormones, which govern growth, development, metabolism and reproduction.\n\n- T4 (thyroxine) is the most abundant form; T3 (triiodothyronine) is the most active.\n- A selenium-containing deiodinase turns T4 into T3; reverse T3 is an inactive isomer.\n- Thyroid hormones are derived from amino acids (tyrosine).\n- Potassium iodide is given in radiation emergencies so stable iodide outcompetes radioactive iodine for thyroid uptake.\n- Levothyroxine (Synthroid) is the standard replacement for hypothyroidism.\n\nIodine deficiency disorders range from learning problems and developmental abnormalities to hypothyroidism and goiter. Low T3 removes negative feedback, TSH rises, and the gland grows."
+    },
+    {
+     "heading": "Graves vs Hashimoto",
+     "text": "- Graves: antibodies stimulate the TSH receptor, causing hyperthyroidism. Weight loss, heat intolerance, warm moist skin, palpitations, anxiety, restlessness. Labs: low TSH, high T3 and T4. First-line drug: methimazole, which blocks thyroid peroxidase.\n- Hashimoto: antibodies against thyroid peroxidase or thyroglobulin destroy the gland (primary hypothyroidism). Weight gain, cold intolerance, constipation, dry cold skin, hair loss, brittle nails, slowed speech, depression. Labs: high TSH, low T3 and T4. Treated with levothyroxine.\n\nBoth conditions can present with an enlarged thyroid."
+    },
+    {
+     "heading": "Trace metals",
+     "text": "General ideas: intake depends on soil content taken up by plants; similar divalent metals compete for transport; factory fumes and dust can cause toxic exposure; kidneys control many levels and diuretics can cause losses.\n\n- Magnesium: binds polyphosphates (Mg-ATP); about 60% in bone. Sources: leafy greens, legumes, seeds, nuts. Deficiency from GI, renal or endocrine disease causes weakness, cramps, tingling, seizures, arrhythmias and coronary spasm. Used for pre-eclampsia and restless legs.\n- Manganese: cofactor for glutamine synthetase, pyruvate carboxylase, arginase and Mn-SOD. Deficiency (rare) impairs bone and collagen formation; industrial overexposure causes manganism, a neurologic disorder.\n- Zinc: immune function and wound healing. Deficiency causes growth failure, poor appetite and impaired immunity; severe cases add diarrhea, dermatitis and irritability. Excess zinc induces intestinal metallothionein and blocks copper uptake, which is why zinc treats Wilson disease. Also used for age-related macular degeneration.\n- Molybdenum: molybdopterin cofactor (made from GTP) for xanthine oxidase, sulfite oxidase and aldehyde oxidase. Sources: legumes, liver.\n- Selenium: as selenocysteine and selenomethionine; glutathione peroxidase and other selenoproteins. Brazil nuts are very rich (limit a few a day). Deficiency: infection susceptibility, male infertility, worse iodine deficiency. Excess: GI upset, fatigue, neuropathy."
+    },
+    {
+     "heading": "Drug-nutrient interactions",
+     "text": "- Tetracyclines chelate calcium, iron, magnesium and aluminum; take on an empty stomach.\n- Ciprofloxacin chelates calcium, iron, zinc and magnesium.\n- Metformin long term lowers B12; screen yearly, and calcium supplements can offset it.\n- Grapefruit juice inhibits intestinal CYP3A4, raising levels of some statins (pravastatin and rosuvastatin are spared).\n- Orlistat blocks fat digestion and so fat-soluble vitamin absorption, especially vitamin D.\n- Warfarin dosing depends on a steady vitamin K intake from greens.\n- Isoniazid acts as a pyridoxine analog and reduces niacin synthesis from tryptophan."
+    },
+    {
+     "heading": "Macronutrients, essential fats and fiber",
+     "text": "- Carbohydrate and protein each give about 4 kcal/g; fat gives more (about 9 kcal/g). No sugar is essential, but the carbohydrate RDA is 130 g/day (45-65% of calories).\n- Protein is not stored; excess becomes carbohydrate or fat. It is the main nitrogen source. Needs rise with growth and wound healing and fall in chronic kidney disease. Single amino acid deficiencies are rare.\n- Essential fatty acids: linoleic (omega-6, 18:2) and alpha-linolenic (omega-3, 18:3). Ideal omega-6:omega-3 ratio is about 1:1; US diets exceed 10:1. DHA concentrates in retina and synaptic membranes.\n- EFA deficiency occurs with low-fat formula or skim milk in infants, prolonged fat-free IV nutrition, cystic fibrosis and fat malabsorption. The body substitutes an omega-9 eicosatrienoic acid, so the triene:tetraene ratio rises. Signs: dry scaly skin, rash, easy skin bleeding, poor healing, infections, brittle nails, hair loss and pigment changes, poor growth.\n- Fiber AI: 38 g/day men, 25 g/day women (US average about 17). Soluble fermentable: beta-glucans (oats, barley), pectin (fruit), gums. Soluble nonfermented laxative: psyllium. Soluble nonviscous fermented: inulin (onions, artichokes). Insoluble: cellulose, lignin."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Most common preventable cause of brain damage worldwide",
+     "back": "Iodine deficiency"
+    },
+    {
+     "front": "Most active thyroid hormone vs most abundant",
+     "back": "T3 is most active; T4 is most abundant"
+    },
+    {
+     "front": "Mineral needed by the deiodinase that converts T4 to T3",
+     "back": "Selenium"
+    },
+    {
+     "front": "Why is potassium iodide given in radiation emergencies?",
+     "back": "It competes with radioactive iodine for thyroid uptake"
+    },
+    {
+     "front": "How does iodine deficiency cause goiter?",
+     "back": "Low T3/T4 raises TSH, which stimulates gland growth"
+    },
+    {
+     "front": "Lab pattern in Graves disease",
+     "back": "Low TSH, high T3 and T4"
+    },
+    {
+     "front": "Lab pattern in Hashimoto thyroiditis",
+     "back": "High TSH, low T3 and T4, anti-TPO or anti-thyroglobulin antibodies"
+    },
+    {
+     "front": "Mechanism of methimazole",
+     "back": "Inhibits thyroid peroxidase"
+    },
+    {
+     "front": "Magnesium uses to know",
+     "back": "Pre-eclampsia and restless leg syndrome; binds ATP as Mg-ATP"
+    },
+    {
+     "front": "Enzymes that need manganese",
+     "back": "Glutamine synthetase, pyruvate carboxylase, arginase, Mn-SOD"
+    },
+    {
+     "front": "Manganism",
+     "back": "Neurologic disorder from industrial manganese overexposure"
+    },
+    {
+     "front": "Anti-nutrient that blocks zinc and iron absorption",
+     "back": "Phytic acid (IP6) in grains, seeds, nuts and beans"
+    },
+    {
+     "front": "Gene and transporter defective in acrodermatitis enteropathica",
+     "back": "SLC39A4, encoding the zinc transporter ZIP4"
+    },
+    {
+     "front": "Why does zinc treat Wilson disease?",
+     "back": "It induces intestinal metallothionein, which traps copper and blocks its absorption"
+    },
+    {
+     "front": "Three enzymes needing molybdopterin",
+     "back": "Xanthine oxidase, sulfite oxidase, aldehyde oxidase"
+    },
+    {
+     "front": "Result of inherited molybdopterin synthesis defects",
+     "back": "Toxic sulfite buildup, encephalopathy, seizures, death in early infancy"
+    },
+    {
+     "front": "Selenium-dependent antioxidant enzyme",
+     "back": "Glutathione peroxidase"
+    },
+    {
+     "front": "Food so rich in selenium that a few per day is the limit",
+     "back": "Brazil nuts"
+    },
+    {
+     "front": "Antibiotics that chelate calcium, iron and magnesium",
+     "back": "Tetracyclines and fluoroquinolones (ciprofloxacin)"
+    },
+    {
+     "front": "Vitamin lowered by long-term metformin",
+     "back": "Vitamin B12 (screen yearly)"
+    },
+    {
+     "front": "How grapefruit juice raises some statin levels",
+     "back": "Inhibits intestinal CYP3A4"
+    },
+    {
+     "front": "Vitamin most affected by orlistat",
+     "back": "Fat-soluble vitamins, especially vitamin D"
+    },
+    {
+     "front": "Two essential fatty acids",
+     "back": "Linoleic acid (omega-6) and alpha-linolenic acid (omega-3)"
+    },
+    {
+     "front": "Lab marker of essential fatty acid deficiency",
+     "back": "Raised triene:tetraene ratio (omega-9 eicosatrienoic acid replaces arachidonate)"
+    },
+    {
+     "front": "Soluble vs insoluble fiber examples",
+     "back": "Soluble: beta-glucan, pectin, psyllium, inulin. Insoluble: cellulose, lignin"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 34-year-old woman has weight loss, heat intolerance, palpitations and a diffusely enlarged thyroid. TSH is suppressed and free T4 is high. Antibodies against which target are most likely present?",
+     "options": [
+      "TSH receptor (stimulating)",
+      "Thyroglobulin",
+      "Thyroid peroxidase",
+      "Deiodinase",
+      "Sodium-iodide symporter"
+     ],
+     "answer": 0,
+     "explanation": "Graves disease is driven by antibodies that stimulate the TSH receptor, giving hyperthyroidism with low TSH. Anti-TPO and anti-thyroglobulin antibodies are typical of Hashimoto thyroiditis, which causes hypothyroidism."
+    },
+    {
+     "q": "A 45-year-old woman reports fatigue, constipation, weight gain and cold intolerance. Her thyroid is enlarged and firm. TSH is high and T4 is low. What is the most appropriate treatment?",
+     "options": [
+      "Methimazole",
+      "Potassium iodide",
+      "Levothyroxine",
+      "Selenium supplementation",
+      "Radioactive iodine"
+     ],
+     "answer": 2,
+     "explanation": "This is Hashimoto thyroiditis (primary hypothyroidism), treated with levothyroxine replacement. Methimazole blocks thyroid peroxidase and would be used for hyperthyroidism such as Graves."
+    },
+    {
+     "q": "Children in an inland mountain region far from the sea have a high rate of goiter and learning problems. Which mechanism explains the thyroid enlargement?",
+     "options": [
+      "Antibodies stimulating the TSH receptor",
+      "Low thyroid hormone output leading to sustained TSH stimulation",
+      "Excess conversion of T4 to reverse T3",
+      "Destruction of follicles by anti-TPO antibodies",
+      "Excess selenium inhibiting deiodinase"
+     ],
+     "answer": 1,
+     "explanation": "Iodine deficiency reduces T3/T4 production, removing negative feedback so TSH rises and drives gland growth. Stimulating antibodies explain Graves goiter, not an endemic dietary goiter."
+    },
+    {
+     "q": "A man in an area with selenium-poor soil has borderline iodine intake and develops worse hypothyroid features than his neighbors with similar iodine intake. Which enzyme is most directly affected by his selenium status?",
+     "options": [
+      "Thyroid peroxidase",
+      "Sulfite oxidase",
+      "Xanthine oxidase",
+      "Iodothyronine deiodinase",
+      "Superoxide dismutase (Mn)"
+     ],
+     "answer": 3,
+     "explanation": "The deiodinase that converts T4 to active T3 is a selenoprotein, so low selenium worsens the effects of iodine deficiency. Thyroid peroxidase is a heme enzyme and is the target of methimazole, not selenium-dependent."
+    },
+    {
+     "q": "An infant who has just been weaned from breast milk develops a crusted rash around the mouth and anus, diarrhea, hair loss and abnormal nails. The symptoms resolve with oral zinc. A mutation in which gene is most likely?",
+     "options": [
+      "ATP7B",
+      "TPO",
+      "HFE",
+      "Molybdopterin synthase",
+      "SLC39A4 (ZIP4)"
+     ],
+     "answer": 4,
+     "explanation": "Acrodermatitis enteropathica is caused by loss of the ZIP4 intestinal zinc transporter encoded by SLC39A4. ATP7B mutations cause Wilson disease, a copper disorder."
+    },
+    {
+     "q": "A patient with Wilson disease is started on a mineral supplement that reduces copper absorption. Which mechanism underlies this therapy?",
+     "options": [
+      "Zinc induces enterocyte metallothionein, which binds copper",
+      "Zinc chelates copper in the plasma",
+      "Magnesium competes with copper for ceruloplasmin",
+      "Selenium increases biliary copper excretion",
+      "Manganese blocks copper transport into the liver"
+     ],
+     "answer": 0,
+     "explanation": "High zinc intake induces metallothionein in intestinal cells, which traps dietary copper so it is shed rather than absorbed. Zinc is not a plasma chelator of copper."
+    },
+    {
+     "q": "A newborn develops intractable seizures and encephalopathy within days of birth. Urine shows high sulfite and low uric acid. A defect in synthesis of which cofactor is most likely?",
+     "options": [
+      "Thiamine pyrophosphate",
+      "Biotin",
+      "Tetrahydrobiopterin",
+      "Molybdopterin",
+      "Selenocysteine"
+     ],
+     "answer": 3,
+     "explanation": "Molybdopterin is required for sulfite oxidase and xanthine oxidase; its loss causes toxic sulfite buildup and low uric acid. Tetrahydrobiopterin defects cause a PKU-like picture, not sulfite accumulation."
+    },
+    {
+     "q": "A welder at a metal plant develops a parkinsonian gait, tremor and mood changes after years of fume exposure. Excess of which mineral is most likely responsible?",
+     "options": [
+      "Zinc",
+      "Manganese",
+      "Selenium",
+      "Molybdenum",
+      "Magnesium"
+     ],
+     "answer": 1,
+     "explanation": "Chronic inhalation of manganese fumes and dust causes manganism, a neurologic disorder. Selenium toxicity causes neuropathy and GI upset but not this occupational picture."
+    },
+    {
+     "q": "A patient with acne takes doxycycline with a glass of milk and a calcium-containing antacid each morning, and the acne does not improve. What is the most likely explanation?",
+     "options": [
+      "Calcium induces hepatic CYP3A4",
+      "Milk fat blocks drug uptake via lipase",
+      "Calcium chelates the tetracycline, reducing absorption",
+      "Calcium increases renal clearance of the drug",
+      "The drug causes calcium deficiency"
+     ],
+     "answer": 2,
+     "explanation": "Tetracyclines form insoluble complexes with calcium, iron, magnesium and aluminum, so they should be taken on an empty stomach. CYP3A4 interactions are the issue with grapefruit and certain statins, not calcium."
+    },
+    {
+     "q": "A 62-year-old man with type 2 diabetes on long-term therapy develops numbness in his feet and a macrocytic anemia. Which drug is the most likely contributor?",
+     "options": [
+      "Orlistat",
+      "Isoniazid",
+      "Atorvastatin",
+      "Ciprofloxacin",
+      "Metformin"
+     ],
+     "answer": 4,
+     "explanation": "Long-term metformin lowers vitamin B12, causing megaloblastic anemia and neuropathy, so yearly B12 screening is advised. Isoniazid antagonizes pyridoxine and causes neuropathy, but not a macrocytic anemia."
+    },
+    {
+     "q": "A child with cystic fibrosis has dry scaly skin, sparse hair, poor wound healing and slow growth. Plasma lipids show a high triene:tetraene ratio. Which dietary component is most likely deficient?",
+     "options": [
+      "Oleic acid",
+      "Linoleic acid",
+      "Palmitic acid",
+      "Butyric acid",
+      "Stearic acid"
+     ],
+     "answer": 1,
+     "explanation": "Linoleic acid (omega-6) is an essential fatty acid; without it the body makes an omega-9 triene in its place, raising the triene:tetraene ratio. Oleic acid is omega-9 and can be made by the body."
+    },
+    {
+     "q": "A patient with high LDL wants a dietary change that lowers cholesterol. Which fiber is most likely to help?",
+     "options": [
+      "Cellulose",
+      "Lignin",
+      "Resistant starch only",
+      "Oat beta-glucan",
+      "Wheat bran cellulose"
+     ],
+     "answer": 3,
+     "explanation": "Soluble, viscous, fermentable fibers such as beta-glucans form gels that lower cholesterol. Cellulose and lignin are insoluble fibers that mainly add bulk."
+    }
+   ]
+  },
+  {
+   "id": "f4-fat-lipid-eicosanoid-synthesis",
+   "block": "Biochemistry",
+   "title": "Biosynthesis of fats, membrane lipids and eicosanoids",
+   "source": "Biosynthesis of fats, membrane lipids and eicosanoids",
+   "points": [
+    "Fatty acids are made in the cytosol of liver, lactating breast and to a lesser degree adipose, from acetyl-CoA derived from excess carbohydrate and protein.",
+    "In the fed state high ATP inhibits isocitrate dehydrogenase, citrate accumulates and exits the mitochondria, and ATP-citrate lyase releases acetyl-CoA in the cytosol.",
+    "Acetyl-CoA carboxylase (biotin) makes malonyl-CoA and is the rate-limiting step; citrate activates it, long-chain acyl-CoA inhibits it, insulin dephosphorylates and activates it, and glucagon/epinephrine via AMPK phosphorylate and inactivate it.",
+    "Malonyl-CoA blocks CPT-1, so fatty acid synthesis and beta-oxidation do not run at the same time.",
+    "Fatty acid synthase adds two carbons at a time from malonyl-CoA using NADPH (from malic enzyme and the pentose phosphate pathway) until it releases palmitate (16:0).",
+    "Elongation (e.g., palmitate to stearate) and desaturation happen in the ER; desaturation uses cytochrome b5 and its reductase, and humans cannot add double bonds beyond carbon 9, making linoleic and alpha-linolenic acids essential.",
+    "Triacylglycerol is built from glycerol-3-phosphate plus two acyl-CoAs to form phosphatidic acid, which is dephosphorylated and given a third acyl chain; liver can use glycerol kinase but adipose needs DHAP from glycolysis.",
+    "Phospholipids are built with CDP-activated intermediates; liver can make phosphatidylcholine by methylating phosphatidylethanolamine, cardiolipin is unique to the inner mitochondrial membrane, and sphingomyelin comes from ceramide made from serine and palmitoyl-CoA.",
+    "Arachidonic acid released by phospholipase A2 feeds COX (prostaglandins, prostacyclin, thromboxanes) and lipoxygenase (leukotrienes); TXA2 constricts vessels and aggregates platelets, PGI2 dilates and inhibits aggregation, LTC4/LTD4 constrict airways.",
+    "Glucocorticoids suppress PLA2 and COX-2, aspirin irreversibly blocks platelet thromboxane synthesis, misoprostol is a PG analog, zileuton blocks 5-lipoxygenase, and montelukast/zafirlukast block the LTD4 receptor."
+   ],
+   "notes": [
+    {
+     "heading": "Getting acetyl-CoA and NADPH into the cytosol",
+     "text": "- Excess glucose, fructose and amino acids are converted to acetyl-CoA in mitochondria, but acetyl-CoA cannot cross the inner membrane.\n- In the fed state ATP is high and inhibits isocitrate dehydrogenase, so citrate builds up and is exported by the citrate shuttle.\n- ATP-citrate lyase splits citrate into acetyl-CoA and oxaloacetate in the cytosol. Oxaloacetate becomes malate, and malic enzyme converts malate to pyruvate while making NADPH.\n- Insulin induces synthesis of citrate lyase, malic enzyme and the other lipogenic enzymes.\n- Fatty acid synthesis is cytosolic; beta-oxidation is mitochondrial."
+    },
+    {
+     "heading": "Acetyl-CoA carboxylase and fatty acid synthase",
+     "text": "- ACC adds CO2 to acetyl-CoA to form malonyl-CoA; it needs biotin and is the committed, rate-limiting step.\n- Allosteric: citrate activates (polymerizes) ACC; palmitoyl-CoA and other long-chain acyl-CoAs inhibit it.\n- Hormonal: ACC is active when dephosphorylated. Insulin activates a phosphatase (on). Glucagon and epinephrine, through AMP-activated protein kinase, phosphorylate it (off). AMPK also senses low energy.\n- Malonyl-CoA inhibits carnitine palmitoyltransferase-1, preventing newly made fatty acids from entering mitochondria for oxidation.\n- Fatty acid synthase, a multifunctional complex with acyl carrier protein, condenses the growing chain with malonyl-CoA, losing CO2 each cycle and using two NADPH per two-carbon addition. At 16 carbons, palmitate is hydrolyzed and released."
+    },
+    {
+     "heading": "Elongation, desaturation and triglyceride assembly",
+     "text": "- Elongation in the ER (no ACP): malonyl-CoA donates carbons, NADPH reduces; main product stearoyl-CoA (18:0); very long chains are important in brain.\n- Desaturation in the ER inserts cis double bonds using a desaturase, cytochrome b5 and NADH-cytochrome b5 reductase (the same reductase red cells use). Stearate becomes oleate (18:1, delta 9).\n- Humans cannot desaturate past carbon 9, so linoleic (omega-6) and alpha-linolenic (omega-3) acids must come from the diet. Arachidonic acid is made from linoleate by desaturating, elongating to 20 carbons, and desaturating again.\n- Glycerol-3-phosphate: liver uses glycerol kinase; adipose lacks it and reduces DHAP from glycolysis, so adipose can only esterify fat when glucose is available (fed state).\n- Glycerol-3-P + 2 acyl-CoA -> phosphatidic acid -> remove phosphate (diacylglycerol) -> add third acyl-CoA -> triacylglycerol. Liver packages TAG into VLDL."
+    },
+    {
+     "heading": "Membrane lipids",
+     "text": "- Glycerophospholipids: two fatty acyl tails, phosphate and a polar head group facing water. Examples: phosphatidylcholine (lecithin), phosphatidylethanolamine, phosphatidylserine (exposed on the outer leaflet as a damage or apoptosis signal), phosphatidylinositol and PIP2.\n- Synthesis needs CDP activation, either of diacylglycerol (CDP-DAG, used for phosphatidylinositol and cardiolipin) or of the head group (CDP-choline, CDP-ethanolamine).\n- In liver, phosphatidylethanolamine can be methylated three times to make phosphatidylcholine; this is the body's route for making choline.\n- Cardiolipin is found only in the inner mitochondrial membrane and is needed for electron transport chain activity.\n- Sphingomyelin: serine + palmitoyl-CoA form the sphingosine backbone; adding a fatty acid gives ceramide; transfer of phosphocholine from phosphatidylcholine gives sphingomyelin."
+    },
+    {
+     "heading": "Eicosanoids and the drugs that change them",
+     "text": "- Derived from 20-carbon arachidonic acid freed from membranes by phospholipase A2. They act locally, last seconds to minutes and signal through G protein-coupled receptors.\n- Cyclooxygenase pathway: prostaglandins (pain, fever, inflammation), prostacyclin PGI2 (from endothelium; vasodilation, inhibits platelets), thromboxane A2 (from platelets via COX-1; vasoconstriction, platelet aggregation).\n- Lipoxygenase pathway: leukotrienes. LTB4 recruits neutrophils and eosinophils; LTC4 and LTD4 constrict bronchi and arterioles and increase vascular permeability.\n\nDrugs:\n- Glucocorticoids (prednisone) suppress PLA2 and COX-2 induction, partly through lipocortin.\n- Aspirin irreversibly inhibits COX-1 and COX-2; in platelets, which cannot make new enzyme, thromboxane is blocked for the platelet's life (antiplatelet effect). Blocking brain prostaglandins lowers fever. Aspirin-sensitive asthma may come from shunting arachidonate into leukotrienes.\n- Misoprostol (PG analog): protects against duodenal ulcers and is used to induce labor.\n- Zileuton: 5-lipoxygenase inhibitor for asthma.\n- Montelukast and zafirlukast: LTD4 receptor antagonists for asthma and allergy."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Where in the cell is fatty acid synthesis?",
+     "back": "Cytosol (beta-oxidation is mitochondrial)"
+    },
+    {
+     "front": "Main tissues for de novo fatty acid synthesis",
+     "back": "Liver and lactating mammary gland (adipose to a lesser degree)"
+    },
+    {
+     "front": "How acetyl-CoA reaches the cytosol",
+     "back": "As citrate via the citrate shuttle; ATP-citrate lyase releases acetyl-CoA"
+    },
+    {
+     "front": "Why citrate accumulates in the fed state",
+     "back": "High ATP inhibits isocitrate dehydrogenase"
+    },
+    {
+     "front": "Rate-limiting enzyme of fatty acid synthesis",
+     "back": "Acetyl-CoA carboxylase (biotin)"
+    },
+    {
+     "front": "Allosteric activator and inhibitor of ACC",
+     "back": "Citrate activates; palmitoyl-CoA (long-chain acyl-CoA) inhibits"
+    },
+    {
+     "front": "Effect of insulin vs glucagon on ACC",
+     "back": "Insulin dephosphorylates and activates; glucagon/epinephrine via AMPK phosphorylate and inactivate"
+    },
+    {
+     "front": "How malonyl-CoA prevents a futile cycle",
+     "back": "Inhibits CPT-1, blocking fatty acid entry into mitochondria"
+    },
+    {
+     "front": "Final product of fatty acid synthase",
+     "back": "Palmitate (16:0)"
+    },
+    {
+     "front": "Sources of NADPH for fat synthesis",
+     "back": "Malic enzyme and the pentose phosphate pathway"
+    },
+    {
+     "front": "Where elongation and desaturation occur",
+     "back": "Endoplasmic reticulum"
+    },
+    {
+     "front": "Electron carriers for fatty acid desaturation",
+     "back": "Cytochrome b5 and NADH-cytochrome b5 reductase"
+    },
+    {
+     "front": "Why linoleic and alpha-linolenic acids are essential",
+     "back": "Humans cannot add double bonds beyond carbon 9"
+    },
+    {
+     "front": "Why adipose needs glycolysis to store fat",
+     "back": "It lacks glycerol kinase and makes glycerol-3-P from DHAP"
+    },
+    {
+     "front": "Common intermediate of TAG and phospholipid synthesis",
+     "back": "Phosphatidic acid"
+    },
+    {
+     "front": "Activated carrier used in phospholipid synthesis",
+     "back": "CDP (CDP-diacylglycerol or CDP-head group)"
+    },
+    {
+     "front": "How the liver makes phosphatidylcholine de novo",
+     "back": "Methylating phosphatidylethanolamine"
+    },
+    {
+     "front": "Phospholipid found only in the inner mitochondrial membrane",
+     "back": "Cardiolipin"
+    },
+    {
+     "front": "Signal of phosphatidylserine on the outer leaflet",
+     "back": "Cell damage or apoptosis"
+    },
+    {
+     "front": "Starting materials for sphingolipids",
+     "back": "Serine and palmitoyl-CoA (to ceramide)"
+    },
+    {
+     "front": "How sphingomyelin gets its head group",
+     "back": "Phosphocholine transferred from phosphatidylcholine to ceramide"
+    },
+    {
+     "front": "TXA2 vs PGI2",
+     "back": "TXA2 (platelets, COX-1): vasoconstriction, aggregation. PGI2 (endothelium): vasodilation, anti-aggregation"
+    },
+    {
+     "front": "Actions of LTC4 and LTD4",
+     "back": "Bronchoconstriction, arteriolar constriction, increased vascular permeability"
+    },
+    {
+     "front": "Action of LTB4",
+     "back": "Attracts neutrophils and eosinophils"
+    },
+    {
+     "front": "Zileuton vs montelukast",
+     "back": "Zileuton inhibits 5-lipoxygenase; montelukast blocks the LTD4 receptor"
+    }
+   ],
+   "questions": [
+    {
+     "q": "After a large high-carbohydrate meal, hepatic acetyl-CoA must be exported for fatty acid synthesis. Which enzyme releases acetyl-CoA in the cytosol?",
+     "options": [
+      "Pyruvate dehydrogenase",
+      "Malic enzyme",
+      "Citrate synthase",
+      "Acetyl-CoA carboxylase",
+      "ATP-citrate lyase"
+     ],
+     "answer": 4,
+     "explanation": "Acetyl-CoA leaves the mitochondria as citrate, and ATP-citrate lyase splits it back into acetyl-CoA and oxaloacetate in the cytosol. Citrate synthase makes citrate inside the mitochondria and does not release cytosolic acetyl-CoA."
+    },
+    {
+     "q": "A patient with a rare inherited biotin recycling defect has impaired hepatic lipogenesis. Which step is most directly affected?",
+     "options": [
+      "Acetyl-CoA to malonyl-CoA",
+      "Palmitate release from fatty acid synthase",
+      "Citrate to acetyl-CoA",
+      "Malate to pyruvate",
+      "Palmitate to stearate"
+     ],
+     "answer": 0,
+     "explanation": "Acetyl-CoA carboxylase uses biotin to carboxylate acetyl-CoA to malonyl-CoA, the rate-limiting step. ATP-citrate lyase does not need biotin."
+    },
+    {
+     "q": "During a prolonged fast, glucagon rises. Which change in hepatic acetyl-CoA carboxylase is expected?",
+     "options": [
+      "Dephosphorylation and activation",
+      "Increased synthesis induced by glucagon",
+      "Allosteric activation by citrate",
+      "Phosphorylation by AMPK and inactivation",
+      "No change because ACC is not regulated hormonally"
+     ],
+     "answer": 3,
+     "explanation": "Glucagon and epinephrine lead to AMPK-mediated phosphorylation, which inactivates ACC. Insulin does the reverse by activating a phosphatase."
+    },
+    {
+     "q": "In a well-fed state, newly made palmitate in the liver does not enter mitochondria to be oxidized. Which molecule prevents this?",
+     "options": [
+      "Citrate",
+      "Malonyl-CoA",
+      "Palmitoyl-CoA",
+      "NADPH",
+      "Acetyl-CoA"
+     ],
+     "answer": 1,
+     "explanation": "Malonyl-CoA inhibits CPT-1, blocking transport of fatty acyl groups into mitochondria during synthesis. Palmitoyl-CoA inhibits ACC itself rather than CPT-1."
+    },
+    {
+     "q": "A researcher blocks the NADPH-producing enzyme that converts malate to pyruvate in hepatocytes. Which process will be most directly limited?",
+     "options": [
+      "Beta-oxidation",
+      "Ketone body formation",
+      "Reductive steps of fatty acid synthesis",
+      "Glycogen breakdown",
+      "Urea synthesis"
+     ],
+     "answer": 2,
+     "explanation": "Malic enzyme supplies NADPH, which fatty acid synthase uses for its reduction steps. Beta-oxidation generates NADH and FADH2 and does not need NADPH."
+    },
+    {
+     "q": "A patient on long-term fat-free parenteral nutrition develops scaly dermatitis. Why can't his body make the missing fatty acids from palmitate?",
+     "options": [
+      "Humans lack fatty acid elongases",
+      "Humans cannot make cis double bonds",
+      "Palmitate cannot be converted to stearate",
+      "Desaturases require biotin",
+      "Humans cannot insert double bonds beyond carbon 9"
+     ],
+     "answer": 4,
+     "explanation": "Human desaturases cannot place double bonds beyond carbon 9, so omega-6 and omega-3 fatty acids such as linoleate must be eaten. Humans do elongate palmitate to stearate and can make cis bonds at carbon 9 (oleate)."
+    },
+    {
+     "q": "During fasting, adipose tissue releases glycerol that it cannot reuse to re-esterify fatty acids. Which enzyme does adipose lack?",
+     "options": [
+      "Glycerol-3-phosphate dehydrogenase",
+      "Glycerol kinase",
+      "Hormone-sensitive lipase",
+      "Acyl-CoA synthetase",
+      "Phosphatidic acid phosphatase"
+     ],
+     "answer": 1,
+     "explanation": "Adipose lacks glycerol kinase, so it needs DHAP from glycolysis to make glycerol-3-phosphate, which only happens in the fed state. The liver has glycerol kinase and takes up the released glycerol."
+    },
+    {
+     "q": "A drug inhibits phosphatidic acid phosphatase in hepatocytes. Formation of which product will be most directly reduced?",
+     "options": [
+      "Glycerol-3-phosphate",
+      "Ceramide",
+      "Malonyl-CoA",
+      "Triacylglycerol",
+      "Arachidonic acid"
+     ],
+     "answer": 3,
+     "explanation": "Phosphatidic acid must lose its phosphate to become diacylglycerol before the third acyl chain is added to make triacylglycerol. Ceramide is made from serine and palmitoyl-CoA and does not pass through phosphatidic acid."
+    },
+    {
+     "q": "A defect impairs synthesis of a phospholipid found only in the inner mitochondrial membrane, and the patient has poor electron transport chain function. Which lipid is affected?",
+     "options": [
+      "Cardiolipin",
+      "Phosphatidylserine",
+      "Sphingomyelin",
+      "Phosphatidylcholine",
+      "PIP2"
+     ],
+     "answer": 0,
+     "explanation": "Cardiolipin is restricted to the inner mitochondrial membrane and supports ETC complexes. Sphingomyelin is a plasma membrane and myelin lipid made from ceramide."
+    },
+    {
+     "q": "A 60-year-old man takes low-dose aspirin after a heart attack. The antiplatelet effect lasts for days after a single dose. Why?",
+     "options": [
+      "Aspirin increases endothelial prostacyclin indefinitely",
+      "Aspirin blocks the LTD4 receptor on platelets",
+      "Aspirin irreversibly inhibits platelet COX and platelets cannot make new enzyme",
+      "Aspirin inhibits phospholipase A2 in platelets",
+      "Aspirin is stored in platelet granules"
+     ],
+     "answer": 2,
+     "explanation": "Aspirin acetylates COX irreversibly, and anucleate platelets cannot replace it, so thromboxane A2 stays low for the platelet's life. Inhibiting phospholipase A2 is how glucocorticoids act, not aspirin."
+    },
+    {
+     "q": "A 35-year-old woman with asthma and nasal polyps has severe wheezing after taking aspirin for a headache. What best explains the reaction?",
+     "options": [
+      "Increased thromboxane A2 production",
+      "Shunting of arachidonic acid into leukotriene synthesis",
+      "Excess prostacyclin causing bronchodilation",
+      "Direct activation of mast cell IgE",
+      "Inhibition of 5-lipoxygenase"
+     ],
+     "answer": 1,
+     "explanation": "With COX blocked, more arachidonic acid goes to lipoxygenase, raising LTC4/LTD4, which constrict the airways. Inhibiting 5-lipoxygenase would lower leukotrienes and is how zileuton treats asthma."
+    },
+    {
+     "q": "A child with persistent asthma is started on an oral drug that blocks the receptor for the leukotriene that causes bronchoconstriction and vascular leak. Which drug is it?",
+     "options": [
+      "Zileuton",
+      "Prednisone",
+      "Misoprostol",
+      "Montelukast",
+      "Aspirin"
+     ],
+     "answer": 3,
+     "explanation": "Montelukast (like zafirlukast) is an LTD4 receptor antagonist. Zileuton also treats asthma but works upstream by inhibiting 5-lipoxygenase rather than the receptor."
+    }
+   ]
+  },
+  {
+   "id": "f4-alcohol-metabolism",
+   "block": "Biochemistry",
+   "title": "Alcohol metabolism",
+   "source": "Alcohol metabolism",
+   "points": [
+    "Ethanol is oxidized in the liver by alcohol dehydrogenase to acetaldehyde (toxic), which aldehyde dehydrogenase then converts to acetate (nontoxic).",
+    "Both dehydrogenase steps reduce NAD+ to NADH, so heavy drinking pushes the hepatic NADH/NAD+ ratio sharply upward.",
+    "A high NADH/NAD+ ratio shunts pyruvate to lactate and oxaloacetate to malate, blocking gluconeogenesis and causing lactic acidosis and fasting hypoglycemia, worse with exercise or an empty stomach.",
+    "Excess NADH also favors fatty acid synthesis and glycerol-3-phosphate formation, producing fatty liver, and ethanol speeds adenine breakdown, raising uric acid.",
+    "With chronic intake, CYP2E1 (part of the microsomal ethanol oxidizing system) is induced; it has a high Km, so it keeps working faster as ethanol levels rise.",
+    "Induced CYP2E1 makes more NAPQI from acetaminophen, so alcoholics are prone to acetaminophen liver injury; N-acetylcysteine restores glutathione.",
+    "Ethanol blocks CYP2B enzymes that clear barbiturates, so drinking while on barbiturates removes tolerance and can cause a fatal overdose.",
+    "Alcoholics often become thiamine deficient, which causes dry beriberi, wet beriberi, or Wernicke-Korsakoff syndrome.",
+    "Methanol and ethylene glycol are made toxic by alcohol dehydrogenase, so both are treated by blocking that enzyme with fomepizole (preferred) or ethanol.",
+    "Isopropyl alcohol becomes acetone, not an organic acid, so it causes CNS depression and fruity breath without a high anion gap acidosis."
+   ],
+   "notes": [
+    {
+     "heading": "Main pathway and the NADH problem",
+     "text": "- Alcohol dehydrogenase: ethanol to acetaldehyde, makes NADH\n- Aldehyde dehydrogenase: acetaldehyde to acetate, makes NADH\n- Disulfiram (Antabuse) blocks aldehyde dehydrogenase, so acetaldehyde builds up and drinking feels awful\n- Acetate is turned into acetyl-CoA: ACS II in liver cytosol feeds fatty acid and ketone synthesis; ACS I in heart and skeletal muscle mitochondria feeds energy use. Muscle burns most acetate, and the brain of a heavy drinker uses some too.\n\nNormally NAD+ far exceeds NADH. Ethanol flips this. Consequences: lactic acidosis, hypoglycemia (gluconeogenesis blocked, worse when glycogen is gone), fatty liver, ketoacidosis, and hyperuricemia from faster adenine breakdown. Ethanol supplies about 7 kcal per gram."
+    },
+    {
+     "heading": "Blood alcohol and impairment (non-habituated drinker)",
+     "text": "- About 30 mg/dL: mild euphoria\n- 50: mild incoordination\n- 80: legal driving limit (0.08 g per 100 mL)\n- 100: clear ataxia\n- 200: confusion\n- 300: stupor\n- 400: deep anesthesia, can be fatal"
+    },
+    {
+     "heading": "MEOS, CYP450 and drug interactions",
+     "text": "CYP2E1 is the cytochrome P450 that oxidizes large amounts of ethanol to acetaldehyde in heavy drinkers. Its high Km means it does not saturate easily and is induced by chronic use.\n\nNaming: CYP2E1 = cytochrome P450, family 2, subfamily E, gene 1.\n\nOxygen-using enzymes: oxidases pass electrons to O2 and make hydrogen peroxide; dioxygenases put both O atoms into one substrate; monooxygenases (like P450s) put one O into the substrate and the other into water.\n\n- Barbiturates are cleared by CYP2B enzymes, which chronic barbiturate use induces (tolerance). Ethanol inhibits those enzymes, so combining them can be lethal.\n- Acetaminophen: induced CYP2E1 makes more toxic NAPQI; treat with N-acetylcysteine (NAC)."
+    },
+    {
+     "heading": "Liver damage and other effects",
+     "text": "- Fatty liver first (reversible)\n- Alcoholic hepatitis: damaged mitochondria, impaired protein synthesis, leaked liver enzymes used diagnostically\n- Kupffer cells (macrophages in the sinusoids) release TGF-beta, starting a wound-healing response that lays down fibrosis\n- Cirrhosis is the irreversible end stage\n- Thiamine deficiency: ethanol blocks uptake of water-soluble vitamins and diet is poor; dry beriberi (nerves), wet beriberi (heart), Wernicke-Korsakoff (encephalopathy progressing to dementia)\n- Alcohol is a risk factor for several GI cancers"
+    },
+    {
+     "heading": "The toxic alcohols",
+     "text": "- Methanol: drunkenness and gastritis, then after a latent period up to about 30 hours a high anion gap acidosis, visual loss or blindness, bradycardia, seizures, coma. Made into formaldehyde and formic acid.\n- Ethylene glycol (sweet antifreeze): intoxication, then after 4-12 hours hyperventilation, seizures, coma, arrhythmias. Made into glyoxylic acid and oxalic acid; calcium oxalate crystals give gritty urine. Thiamine and pyridoxine push intermediates toward nontoxic products as add-ons.\n- Treat both by blocking alcohol dehydrogenase: fomepizole preferred, ethanol as an alternative.\n- Isopropyl alcohol (rubbing alcohol): becomes acetone, strong CNS depressant, fruity breath, coma, respiratory arrest, low blood pressure, no specific antidote and no high anion gap acidosis.\n\nAlcohol use disorder drugs: naltrexone (opioid antagonist, cuts craving), acamprosate (glutamate/GABA, keeps abstinence), disulfiram (deterrent)."
+    }
+   ],
+   "cards": [
+    {
+     "front": "Enzyme converting ethanol to acetaldehyde",
+     "back": "Alcohol dehydrogenase (makes NADH)"
+    },
+    {
+     "front": "Enzyme converting acetaldehyde to acetate",
+     "back": "Aldehyde dehydrogenase (makes NADH)"
+    },
+    {
+     "front": "Which ethanol metabolite is toxic: acetaldehyde or acetate?",
+     "back": "Acetaldehyde"
+    },
+    {
+     "front": "Drug that inhibits aldehyde dehydrogenase",
+     "back": "Disulfiram (Antabuse)"
+    },
+    {
+     "front": "Where is acetate mostly used?",
+     "back": "Skeletal muscle (and the brain in heavy drinkers)"
+    },
+    {
+     "front": "ACS II vs ACS I location",
+     "back": "ACS II: liver cytosol (fatty acids, ketones); ACS I: heart and muscle mitochondria"
+    },
+    {
+     "front": "Key redox change caused by ethanol",
+     "back": "NADH/NAD+ ratio rises sharply in the liver"
+    },
+    {
+     "front": "Why does ethanol cause fasting hypoglycemia?",
+     "back": "High NADH diverts pyruvate and oxaloacetate away from gluconeogenesis"
+    },
+    {
+     "front": "Calories per gram of ethanol",
+     "back": "About 7 kcal/g"
+    },
+    {
+     "front": "Blood alcohol legal driving limit",
+     "back": "80 mg/dL (0.08 g per 100 mL)"
+    },
+    {
+     "front": "Blood alcohol level that can be fatal in a non-habituated person",
+     "back": "About 400 mg/dL"
+    },
+    {
+     "front": "Main CYP for ethanol in heavy drinkers",
+     "back": "CYP2E1 (MEOS); high Km, inducible"
+    },
+    {
+     "front": "Meaning of each part of CYP2E1",
+     "back": "CYP450, family 2, subfamily E, gene 1"
+    },
+    {
+     "front": "Monooxygenase vs dioxygenase",
+     "back": "Mono: one O into substrate, one into water; di: both O atoms into substrate"
+    },
+    {
+     "front": "Why are ethanol plus barbiturates dangerous?",
+     "back": "Ethanol inhibits the CYP2B enzymes that clear barbiturates, removing tolerance; both depress the CNS"
+    },
+    {
+     "front": "Antidote for acetaminophen overdose",
+     "back": "N-acetylcysteine (replenishes glutathione)"
+    },
+    {
+     "front": "Cells that drive fibrosis signaling in alcoholic hepatitis",
+     "back": "Kupffer cells (sinusoid macrophages) releasing TGF-beta"
+    },
+    {
+     "front": "Irreversible end stage of alcoholic liver disease",
+     "back": "Cirrhosis"
+    },
+    {
+     "front": "Dry vs wet beriberi",
+     "back": "Dry: nervous system; wet: cardiovascular (both thiamine deficiency)"
+    },
+    {
+     "front": "Methanol toxic metabolites",
+     "back": "Formaldehyde and formic acid"
+    },
+    {
+     "front": "Classic methanol finding",
+     "back": "Visual disturbance or blindness with high anion gap acidosis"
+    },
+    {
+     "front": "Ethylene glycol urine finding",
+     "back": "Calcium oxalate crystals (oxalic acid product)"
+    },
+    {
+     "front": "Preferred treatment for methanol or ethylene glycol",
+     "back": "Fomepizole (inhibits alcohol dehydrogenase); ethanol is the alternative"
+    },
+    {
+     "front": "Vitamin adjuncts in ethylene glycol poisoning",
+     "back": "Thiamine (B1) and pyridoxine (B6)"
+    },
+    {
+     "front": "Isopropyl alcohol metabolite and key feature",
+     "back": "Acetone; fruity breath, no high anion gap acidosis"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 45-year-old man who drinks heavily is brought in after a night of binge drinking without eating. Glucose is 42 mg/dL and lactate is elevated. Which change most directly explains both findings?",
+     "options": [
+      "A high hepatic NADH/NAD+ ratio",
+      "Induction of CYP2E1",
+      "Inhibition of aldehyde dehydrogenase",
+      "Thiamine deficiency",
+      "Increased acetyl-CoA synthetase I activity"
+     ],
+     "answer": 0,
+     "explanation": "Excess NADH converts pyruvate to lactate and oxaloacetate to malate, starving gluconeogenesis and producing lactate. CYP2E1 induction affects drug metabolism, not this redox shift."
+    },
+    {
+     "q": "A man started on a drug to help him stop drinking develops flushing, nausea and pounding headache after one beer. Which metabolite is accumulating?",
+     "options": [
+      "Acetate",
+      "Formic acid",
+      "Acetone",
+      "Acetaldehyde",
+      "Oxalate"
+     ],
+     "answer": 3,
+     "explanation": "Disulfiram blocks aldehyde dehydrogenase, so acetaldehyde builds up and causes the reaction. Acetate is the nontoxic product that is not formed."
+    },
+    {
+     "q": "A chronic drinker takes moderate doses of acetaminophen for several days and develops marked transaminase elevation. Which enzyme most increases his risk?",
+     "options": [
+      "Alcohol dehydrogenase",
+      "CYP2E1",
+      "Aldehyde dehydrogenase",
+      "CYP2B2",
+      "Glutathione synthetase"
+     ],
+     "answer": 1,
+     "explanation": "Chronic ethanol induces CYP2E1, which converts more acetaminophen to the toxic NAPQI. CYP2B enzymes relate to barbiturate metabolism."
+    },
+    {
+     "q": "A patient who takes barbiturates daily and tolerates high doses drinks heavily at a party and is found unresponsive with slow breathing. What best explains this?",
+     "options": [
+      "Ethanol induced CYP2E1, speeding barbiturate clearance",
+      "Thiamine deficiency caused respiratory failure",
+      "Barbiturates inhibited alcohol dehydrogenase",
+      "Acetaldehyde potentiated GABA receptors",
+      "Ethanol inhibited the CYP2B enzymes that clear barbiturates"
+     ],
+     "answer": 4,
+     "explanation": "Ethanol blocks CYP2B metabolism of barbiturates, wiping out tolerance and producing an overdose of two CNS depressants. Ethanol is not significantly metabolized by those enzymes itself."
+    },
+    {
+     "q": "A man drank a liquid from a garage. Twenty hours later he has blurred vision progressing to blindness and a high anion gap metabolic acidosis. Which treatment is preferred?",
+     "options": [
+      "N-acetylcysteine",
+      "Thiamine alone",
+      "Fomepizole",
+      "Disulfiram",
+      "Naltrexone"
+     ],
+     "answer": 2,
+     "explanation": "Methanol poisoning is treated by blocking alcohol dehydrogenase, and fomepizole is preferred. NAC treats acetaminophen toxicity."
+    },
+    {
+     "q": "A child drinks sweet-tasting antifreeze. Hours later she has seizures, an anion gap acidosis and crystals in the urine. The crystals are most likely made of what?",
+     "options": [
+      "Calcium oxalate",
+      "Uric acid",
+      "Cystine",
+      "Calcium phosphate",
+      "Formate"
+     ],
+     "answer": 0,
+     "explanation": "Ethylene glycol is converted to oxalic acid, which forms calcium oxalate crystals. Formate is the methanol product and does not form urine crystals."
+    },
+    {
+     "q": "A homeless man is found stuporous with a fruity odor on his breath. Serum osmolal gap is raised but the anion gap is normal. Which substance did he most likely drink?",
+     "options": [
+      "Methanol",
+      "Ethylene glycol",
+      "Isopropyl alcohol",
+      "Ethanol with acetaminophen",
+      "Acetaldehyde"
+     ],
+     "answer": 2,
+     "explanation": "Isopropyl alcohol is oxidized to acetone, not an organic acid, so there is no high anion gap acidosis. Methanol and ethylene glycol both cause anion gap acidosis."
+    },
+    {
+     "q": "A malnourished alcoholic has confusion, ataxia and abnormal eye movements, later followed by memory loss. Deficiency of which vitamin is responsible?",
+     "options": [
+      "Pyridoxine",
+      "Cobalamin",
+      "Folate",
+      "Thiamine",
+      "Niacin"
+     ],
+     "answer": 3,
+     "explanation": "Thiamine deficiency causes Wernicke encephalopathy progressing to Korsakoff syndrome. Pyridoxine is an add-on therapy in ethylene glycol poisoning, not the cause here."
+    },
+    {
+     "q": "A liver biopsy in a heavy drinker shows activated sinusoidal macrophages and early fibrosis. Which signal from these cells most directly drives the fibrosis?",
+     "options": [
+      "Insulin",
+      "TGF-beta",
+      "Erythropoietin",
+      "Glucagon",
+      "Aldosterone"
+     ],
+     "answer": 1,
+     "explanation": "Kupffer cells release TGF-beta, triggering a wound-healing response that lays down scar tissue. The other hormones do not drive hepatic fibrosis."
+    },
+    {
+     "q": "A heavy drinker can consume large amounts with relatively little intoxication. Which property of CYP2E1 helps explain this?",
+     "options": [
+      "Low Km, saturating at low ethanol levels",
+      "Inhibition by NADH",
+      "It is found only in skeletal muscle",
+      "It uses NAD+ as its electron acceptor",
+      "High Km and induction by chronic ethanol"
+     ],
+     "answer": 4,
+     "explanation": "CYP2E1 has a high Km, so its rate keeps climbing with ethanol level, and chronic drinking induces it. A low-Km enzyme would saturate early."
+    },
+    {
+     "q": "A patient who has stopped drinking wants a medication to help him stay abstinent that acts on glutamate and GABA signaling. Which is most appropriate?",
+     "options": [
+      "Naltrexone",
+      "Disulfiram",
+      "Fomepizole",
+      "Acamprosate",
+      "Thiamine"
+     ],
+     "answer": 3,
+     "explanation": "Acamprosate works on glutamate/GABA systems to maintain abstinence. Naltrexone is an opioid receptor antagonist that reduces craving and reward."
+    }
+   ]
+  },
+  {
+   "id": "f4-genetic-prenatal-testing",
+   "block": "Genetics",
+   "title": "Genetic and prenatal testing",
+   "source": "Genetic and prenatal testing",
+   "points": [
+    "Screening tests are noninvasive, cheap, low risk and offered to everyone but are not definitive; diagnostic tests are invasive, costlier, riskier and give a definitive answer for high-risk pregnancies.",
+    "High sensitivity (few false negatives) suits screening and helps rule out disease; high specificity (few false positives) suits confirmation and helps rule in disease.",
+    "The first trimester combined screen uses nuchal translucency on ultrasound plus PAPP-A and beta-hCG; it flags aneuploidy but does not screen for neural tube defects.",
+    "Cell-free fetal DNA (NIPT) from about 10 weeks screens for trisomies 13, 18 and 21 with very high sensitivity, but it is less useful in multiple pregnancy or obesity.",
+    "The triple screen (about week 16) measures MSAFP, unconjugated estriol and beta-hCG; the quad adds inhibin A and the penta adds hyperglycosylated hCG.",
+    "Trisomy 21 shows low AFP, low estriol, high hCG (and high inhibin A); trisomy 18 shows all three triple-screen markers low.",
+    "A neural tube defect raises MSAFP with normal estriol and hCG, and is confirmed by high amniotic fluid AFP plus acetylcholinesterase.",
+    "Correct gestational age is essential; a dating error can make AFP or hCG look high or low.",
+    "CVS (weeks 10-12) carries about 1 in 100 miscarriage risk and limb defects if done too early; amniocentesis (weeks 16-20) about 1 in 200; cordocentesis has the highest loss rate.",
+    "A biophysical profile scores five fetal attributes 0 or 2 each; 8-10 is reassuring and 4 or less usually prompts delivery."
+   ],
+   "notes": [
+    {
+     "heading": "Screening vs diagnosis",
+     "text": "- Screening: noninvasive, inexpensive, quick, low fetal risk, offered to all, identifies who needs more testing\n- Diagnostic: invasive, expensive, slower, more fetal risk, reserved for high-risk pregnancies, definitive\n- Sensitivity = catching true positives; a negative result on a highly sensitive test rules disease out\n- Specificity = catching true negatives; a positive result on a highly specific test rules disease in\n- Common high-risk cutoff is 1 in 270: a risk like 1 in 100 needs more testing, 1 in 500 is low risk\n- ACOG: offer aneuploidy screening and counseling to every pregnant woman regardless of age, ideally before week 20; chromosomal microarray is now favored over karyotype\n\nGeneral risk factors: maternal age 35 or older at delivery, prior affected child or family history, early teratogenic medicines, maternal diabetes, hypertension, lupus, drugs or alcohol, multiples, obesity, and ethnicity-linked disorders (sickle cell, CF, Tay-Sachs)."
+    },
+    {
+     "heading": "First trimester",
+     "text": "- Ultrasound: safe and cheap; gives fetal and placental size, multiples, placental problems, presentation, and gestational age\n- Nuchal translucency at weeks 10-12 plus PAPP-A and beta-hCG = first trimester combined screen; can detect up to about 82% of Down syndrome; no NTD screening\n- PAPP-A: placental metalloproteinase that cuts IGF binding proteins; low with trisomies 13, 18, 21, small babies or stillbirth; high with large-for-age babies\n- Beta-hCG: made by syncytiotrophoblast, keeps the corpus luteum going; very high suggests molar pregnancy, high suggests multiples, very low suggests miscarriage or ectopic; trends matter more than single values\n- CVS: earliest invasive sampling, weeks 10-12, about 1 in 100 loss; before 10 weeks linked to limb defects"
+    },
+    {
+     "heading": "Fetal cells and DNA in maternal blood",
+     "text": "- Fetal cells appear by about 8 weeks; nucleated red cells are preferred (rare, short-lived, easy to identify); found by cell sorting and FISH; markers include a Y chromosome, RhD in an Rh-negative mother, and fetal hemoglobin; 4-5 cells suffice\n- Kleihauer-Betke: acid wash leaves fetal HbF cells pink and maternal cells as ghosts; sizes fetal-maternal hemorrhage to dose RhoGAM; helps in trauma-related fetal death\n- Cell-free fetal DNA (NIPT/NIPS): from placenta, short fragments, minutes-long half-life, at least a few percent of maternal plasma DNA; done from about 10 weeks; very sensitive for trisomies 13, 18, 21; useful for fetal sex when mother carries an X-linked disorder"
+    },
+    {
+     "heading": "Second trimester serum screens and procedures",
+     "text": "Triple screen near week 16: MSAFP, uE3, beta-hCG. Quad adds inhibin A (placenta and corpus luteum, suppresses FSH; high with trisomy 21 or preterm delivery; quad catches about 80% of aneuploidy). Penta adds hyperglycosylated hCG (invasive trophoblast antigen; high with trisomy 21; also a preeclampsia marker).\n\nProfiles (AFP / uE3 / hCG):\n- NTD: high / normal / normal\n- Trisomy 21: low / low / high\n- Trisomy 18: low / low / low\n- Molar pregnancy: low / low / very high\n- Multiples: high / normal / high\n- Fetal death: high / low / low\n\n- AFP: fetal liver, yolk sac and gut protein, fetal version of albumin; p53 normally silences it in adults; high adult levels suggest hepatocellular carcinoma, germ cell tumors, liver disease or alcohol abuse\n- uE3: fetal adrenal DHEA turned into estriol by placenta; low with trisomies 21 and 18; a sudden third-trimester drop signals fetal danger\n- Amniocentesis: weeks 16-20, 15-20 mL fluid, about 1 in 200 loss plus Rh sensitization; cells cultured, then biochemical, PCR, karyotype (slow) or FISH (fast); AF-AFP plus acetylcholinesterase confirm NTD or abdominal wall defect\n- Cordocentesis (PUBS): umbilical vein near placenta, usually after 16 weeks, highest loss rate; rapid blood disease diagnosis and fetal transfusion around 20-22 weeks"
+    },
+    {
+     "heading": "Third trimester",
+     "text": "- Biophysical profile after about 24-26 weeks: nonstress test plus ultrasound\n- Five items scored 0 or 2: heart rate, breathing, movement, tone, amniotic fluid\n- 8 or 10 = normal oxygenation and acid-base status; 4 or less = likely compromise, usually deliver\n- Others: kick counts, contraction stress test, glucose challenge and tolerance tests, group B strep test"
+    }
+   ],
+   "cards": [
+    {
+     "front": "High sensitivity means few of which error?",
+     "back": "False negatives (good for screening, rules out)"
+    },
+    {
+     "front": "High specificity means few of which error?",
+     "back": "False positives (good for confirmation, rules in)"
+    },
+    {
+     "front": "Common high-risk cutoff for screening results",
+     "back": "1 in 270"
+    },
+    {
+     "front": "ACOG: who should be offered Down syndrome screening?",
+     "back": "All pregnant women, regardless of age"
+    },
+    {
+     "front": "Components of first trimester combined screen",
+     "back": "Nuchal translucency, PAPP-A, beta-hCG"
+    },
+    {
+     "front": "Does the first trimester combined screen detect NTDs?",
+     "back": "No"
+    },
+    {
+     "front": "Low PAPP-A is associated with",
+     "back": "Trisomies 13, 18, 21, small-for-age fetus or stillbirth"
+    },
+    {
+     "front": "Cell that makes hCG",
+     "back": "Syncytiotrophoblast"
+    },
+    {
+     "front": "Very high hCG suggests",
+     "back": "Molar pregnancy"
+    },
+    {
+     "front": "Preferred fetal cell type in maternal blood",
+     "back": "Nucleated red blood cells"
+    },
+    {
+     "front": "Kleihauer-Betke test purpose",
+     "back": "Measure fetal-maternal hemorrhage (to dose RhoGAM)"
+    },
+    {
+     "front": "Earliest time for cell-free fetal DNA screening",
+     "back": "About 10 weeks"
+    },
+    {
+     "front": "NIPT is less useful in which mothers?",
+     "back": "Multiple pregnancy or obesity"
+    },
+    {
+     "front": "CVS timing and miscarriage risk",
+     "back": "Weeks 10-12; about 1 in 100"
+    },
+    {
+     "front": "Risk of CVS before 10 weeks",
+     "back": "Limb deficiencies"
+    },
+    {
+     "front": "Triple screen markers",
+     "back": "MSAFP, unconjugated estriol, beta-hCG"
+    },
+    {
+     "front": "Quad screen adds",
+     "back": "Inhibin A"
+    },
+    {
+     "front": "Penta screen adds",
+     "back": "Hyperglycosylated hCG (invasive trophoblast antigen)"
+    },
+    {
+     "front": "Triple screen in trisomy 21",
+     "back": "Low AFP, low estriol, high hCG"
+    },
+    {
+     "front": "Triple screen in trisomy 18",
+     "back": "Low AFP, low estriol, low hCG"
+    },
+    {
+     "front": "Triple screen in neural tube defect",
+     "back": "High AFP, normal estriol, normal hCG"
+    },
+    {
+     "front": "Amniotic fluid findings confirming open NTD",
+     "back": "High AFP plus acetylcholinesterase"
+    },
+    {
+     "front": "Source of unconjugated estriol",
+     "back": "Fetal adrenal DHEA converted by the placenta"
+    },
+    {
+     "front": "Amniocentesis timing and miscarriage risk",
+     "back": "Weeks 16-20; about 1 in 200"
+    },
+    {
+     "front": "Biophysical profile score suggesting fetal compromise",
+     "back": "4 or less"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A 34-year-old at 16 weeks has a triple screen showing low MSAFP, low unconjugated estriol and elevated hCG. Dating by early ultrasound was confirmed. Which condition is most likely?",
+     "options": [
+      "Trisomy 21",
+      "Trisomy 18",
+      "Neural tube defect",
+      "Twin pregnancy",
+      "Molar pregnancy"
+     ],
+     "answer": 0,
+     "explanation": "Low AFP, low estriol and high hCG is the trisomy 21 pattern. Trisomy 18 has all three markers low."
+    },
+    {
+     "q": "A 16-week triple screen shows elevated MSAFP with normal estriol and normal hCG. Ultrasound confirms a single live fetus of correct age. Which follow-up finding would best confirm the most likely diagnosis?",
+     "options": [
+      "Low PAPP-A",
+      "Low TRECs",
+      "Positive Kleihauer-Betke test",
+      "High amniotic fluid AFP with acetylcholinesterase present",
+      "High inhibin A"
+     ],
+     "answer": 3,
+     "explanation": "Isolated high MSAFP suggests an open neural tube defect, confirmed by high amniotic fluid AFP plus acetylcholinesterase. Inhibin A relates to trisomy 21."
+    },
+    {
+     "q": "A woman at 11 weeks has vaginal bleeding, a uterus larger than dates and an extremely high hCG. Her serum AFP and estriol are low. What is the most likely diagnosis?",
+     "options": [
+      "Trisomy 18",
+      "Molar pregnancy",
+      "Ectopic pregnancy",
+      "Neural tube defect",
+      "Fetal death"
+     ],
+     "answer": 1,
+     "explanation": "Very high hCG with low AFP and estriol fits a molar pregnancy. Ectopic pregnancy tends to show low hCG."
+    },
+    {
+     "q": "A 38-year-old wants the earliest invasive test for a fetal karyotype. Which procedure and timing fit best?",
+     "options": [
+      "Amniocentesis at 8 weeks",
+      "Biophysical profile at 26 weeks",
+      "Cordocentesis at 10 weeks",
+      "Amniocentesis at 16-20 weeks",
+      "Chorionic villus sampling at 10-12 weeks"
+     ],
+     "answer": 4,
+     "explanation": "CVS at 10-12 weeks is the earliest invasive way to get fetal cells. Doing it before 10 weeks has been linked to limb deficiencies, and amniocentesis is usually done later."
+    },
+    {
+     "q": "After a motor vehicle crash, an Rh-negative woman at 30 weeks needs the size of her fetal-maternal bleed estimated to dose anti-D immune globulin. Which test is used?",
+     "options": [
+      "Quad screen",
+      "Cell-free fetal DNA testing",
+      "Kleihauer-Betke test",
+      "Nonstress test",
+      "Sweat chloride test"
+     ],
+     "answer": 2,
+     "explanation": "Kleihauer-Betke uses the acid resistance of fetal hemoglobin to quantify fetal cells in maternal blood. Cell-free DNA screens for aneuploidy, not hemorrhage volume."
+    },
+    {
+     "q": "A high-risk patient at 10 weeks wants a blood test with very high sensitivity for trisomies 13, 18 and 21. Which feature limits this test?",
+     "options": [
+      "Its accuracy drops in multiple pregnancies and obese women",
+      "It requires culture of amniocytes",
+      "It cannot be done until 20 weeks",
+      "It measures maternal AFP only",
+      "It carries a 1 in 200 miscarriage risk"
+     ],
+     "answer": 0,
+     "explanation": "Cell-free fetal DNA testing is very sensitive but less useful in multiples and obesity. It is noninvasive, so it has no procedural miscarriage risk."
+    },
+    {
+     "q": "A quad screen is added to the triple screen to improve detection of Down syndrome. In a trisomy 21 pregnancy, the added marker is expected to be:",
+     "options": [
+      "Low inhibin A",
+      "Low PAPP-A only",
+      "High inhibin A",
+      "Absent acetylcholinesterase",
+      "Low hyperglycosylated hCG"
+     ],
+     "answer": 2,
+     "explanation": "Inhibin A is elevated in trisomy 21 (and with preterm delivery risk). Hyperglycosylated hCG, the penta marker, is also high, not low, in trisomy 21."
+    },
+    {
+     "q": "A 55-year-old man with cirrhosis has a markedly elevated serum AFP and a new liver mass. What best explains AFP expression in this setting?",
+     "options": [
+      "Normal adult production by yolk sac remnants",
+      "Increased placental estriol",
+      "Fetal-maternal hemorrhage",
+      "Loss of p53 repression of the AFP gene in tumor cells",
+      "Excess inhibin A"
+     ],
+     "answer": 3,
+     "explanation": "p53 normally keeps the AFP gene off in adults, and tumor cells that lose this control make AFP, as in hepatocellular carcinoma. The other options apply only to pregnancy."
+    },
+    {
+     "q": "At 34 weeks a fetus scores 4 on the biophysical profile. Which is the most appropriate interpretation?",
+     "options": [
+      "Normal oxygenation, routine care",
+      "Likely fetal compromise; delivery is generally indicated",
+      "The test must be repeated in the first trimester",
+      "It indicates a neural tube defect",
+      "It confirms gestational diabetes"
+     ],
+     "answer": 1,
+     "explanation": "A score of 4 or less suggests fetal compromise and usually prompts delivery. A score of 8 or 10 is the reassuring result."
+    },
+    {
+     "q": "A fetus with severe anemia from alloimmunization at 21 weeks needs a blood sample and possible transfusion. Which procedure is preferred?",
+     "options": [
+      "Chorionic villus sampling",
+      "Amniocentesis",
+      "Kleihauer-Betke test",
+      "Nuchal translucency ultrasound",
+      "Cordocentesis"
+     ],
+     "answer": 4,
+     "explanation": "Cordocentesis samples the umbilical vein for rapid blood diagnosis and allows fetal transfusion around 20-22 weeks. Amniocentesis yields fluid and amniocytes, not fetal blood."
+    },
+    {
+     "q": "A screening test for a serious fetal condition is chosen because a negative result reliably excludes disease. Which property is most important for this purpose?",
+     "options": [
+      "High specificity",
+      "Low cost only",
+      "High positive predictive value",
+      "High sensitivity",
+      "Invasiveness"
+     ],
+     "answer": 3,
+     "explanation": "High sensitivity means few false negatives, so a negative result rules disease out. High specificity is valued for confirming a positive."
+    }
+   ]
+  },
+  {
+   "id": "f4-newborn-screening",
+   "block": "Genetics",
+   "title": "Newborn screening",
+   "source": "Newborn screening",
+   "points": [
+    "Newborn screening includes a heel-stick blood spot at 24-48 hours, a hearing screen, and pulse oximetry for critical congenital heart disease.",
+    "Conditions are chosen when early detection helps, effective treatment exists, the natural history is known, the test is sensitive and specific at population scale, and follow-up is available.",
+    "Mississippi screens for 36 core conditions plus 26 secondary conditions picked up incidentally, sometimes with automatic second-tier tests to cut false positives.",
+    "Tandem mass spectrometry measures many amino acids and acylcarnitines from one spot and catches most organic acid, fatty acid oxidation and amino acid disorders.",
+    "Propionic acidemia (propionyl-CoA carboxylase, biotin dependent) and methylmalonic acidemia (B12-dependent mutase) are treated with protein restriction and carnitine, plus B12 for cobalamin forms.",
+    "Leucine catabolism disorders (isovaleric acidemia, 3-MCC deficiency, HMG-CoA lyase deficiency) are treated with leucine restriction plus glycine and carnitine.",
+    "Biotinidase and holocarboxylase synthetase deficiencies impair biotin recycling or attachment, causing multiple carboxylase deficiency treated with biotin.",
+    "Cystic fibrosis is screened by immunoreactive trypsinogen and confirmed by sweat chloride or DNA testing; meconium ileus warrants testing even after a negative screen.",
+    "SCID is screened by low T cell receptor excision circles (TRECs), confirmed with CBC and flow cytometry, and treated with stem cell transplant.",
+    "Dietary rules for organic acidemias: limit the offending precursors, keep enough nutrients for growth, add carnitine or cofactors, and prevent fasting and catabolism."
+   ],
+   "notes": [
+    {
+     "heading": "What newborn screening is and why",
+     "text": "- Blood spot by heel stick at 24-48 hours on filter paper (Guthrie card) with demographic data; some babies are retested a couple of weeks later; samples taken too early risk false negatives\n- Hearing screen\n- Pulse oximetry for critical congenital heart defects; still evaluate a baby with cyanosis, fast or labored breathing, tiring with feeds or unusual sleepiness even if pulse ox is normal\n- Goal: find at-risk babies early so treatment can start before crises and permanent damage; modern panels go beyond metabolic disease\n\nSelection principles: meaningful benefit from early detection, effective treatment, adequate sensitivity and specificity, reliable population-scale testing, confirmatory testing and follow-up, and benefits that outweigh cost and harm. Disease criteria: can cause serious damage before symptoms, treatment works when started early, natural history is known.\n\nSome babies are missed: home or emergency births, international adoptions, early transfers out of state, death before sampling, religious exemption."
+    },
+    {
+     "heading": "The Mississippi panel and methods",
+     "text": "Core (36) vs secondary (26) conditions. Core conditions have a good test, known outcomes, effective treatment and value for family reproductive planning; secondary ones show up while looking for core targets.\n\nScreening methods:\n- MS/MS (22): organic acid, fatty acid oxidation and amino acid disorders, X-ALD, GAMT deficiency\n- Enzyme activity (4): Pompe, MPS I, MPS II, Krabbe\n- Immunoassay (3): TSH for hypothyroidism, 17-OHP for CAH, IRT for CF\n- Hemoglobin separation by IEF/HPLC (3): Hb SS, Hb SC, sickle beta-thalassemia\n- Other enzyme assays (2): biotinidase deficiency, classic galactosemia\n- PCR (2): SMA (SMN1 exon 7), SCID (TRECs)\n\nMS/MS strengths: one spot, about 60 metabolites, measures amounts and ratios, largely automated. In 2016-2020 hemoglobinopathies were by far the most common finding in Mississippi, followed by congenital hypothyroidism and CF."
+    },
+    {
+     "heading": "Organic acidemias",
+     "text": "- Propionic acidemia: propionyl-CoA carboxylase (needs biotin); fed by odd-chain fatty acids and certain amino acids; protein restriction plus carnitine\n- Methylmalonic acidemia: methylmalonyl-CoA mutase (needs B12) or cobalamin defects; methylmalonyl-CoA is either hydrolyzed to methylmalonic acid or joined to carnitine (methylmalonylcarnitine), and both are detected; protein restriction plus carnitine and B12\n- Leucine pathway: MSUD (branched-chain keto acid dehydrogenase, thiamine dependent), isovaleric acidemia (isovaleryl-CoA dehydrogenase), 3-MCC deficiency, HMG-CoA lyase deficiency; restrict leucine, give glycine and carnitine, plus relevant cofactors\n- Beta-ketothiolase deficiency: one mitochondrial thiolase serves both isoleucine and ketone body breakdown; episodic ketoacidosis with excess 2-methyl-3-hydroxybutyrate and 2-methylacetoacetate; avoid fasting and high protein\n- Glutaric acidemia type I: glutaryl-CoA dehydrogenase; glutaric acid builds up; restrict lysine and tryptophan, give carnitine\n\nGeneral diet rules: restrict the precursors, maintain growth nutrition, use special amino acid formulas, add carnitine or cofactors, and avoid fasting and catabolic stress especially during illness."
+    },
+    {
+     "heading": "Fatty acid oxidation and biotin disorders",
+     "text": "- MCAD, VLCAD and LCHAD deficiencies block steps of beta-oxidation by chain length\n- Mitochondrial trifunctional protein deficiency: one protein carries three of the beta-oxidation activities, so all three fail\n- Primary carnitine deficiency: defective carnitine uptake/transport\n- Biotin is covalently attached to carboxylases and must be cut off and reused when the proteins turn over\n- Biotinidase deficiency (recycling) and holocarboxylase synthetase deficiency (attachment) both disable four carboxylases at once (multiple carboxylase deficiency); treat with biotin"
+    },
+    {
+     "heading": "CF, SCID and what is next",
+     "text": "- CF: first-tier IRT reflects pancreatic duct blockage; confirm with sweat chloride, and some states use mutation panels or sequencing; rare variants can give borderline sweat tests and false negatives; meconium ileus calls for CF workup regardless of screen\n- SCID: 20+ genes; TRECs are circular DNA byproducts of T cell receptor rearrangement in the thymus; low TRECs mean few new T cells; confirm with CBC and flow cytometry; treat with hematopoietic stem cell transplant\n- Coming: digital microfluidic multiplex enzyme assays for lysosomal disorders, DNA-based second-tier panels, machine learning to cut false positives, first-tier genomic screening pilots\n- Ethics: when consent is needed, consent for genomic sequencing, which incidental or adult-onset findings to return, who controls stored data, and equal access to follow-up"
+    }
+   ],
+   "cards": [
+    {
+     "front": "Timing of newborn heel-stick sample",
+     "back": "24-48 hours after birth"
+    },
+    {
+     "front": "Three parts of newborn screening",
+     "back": "Blood spot, hearing screen, pulse oximetry for critical heart defects"
+    },
+    {
+     "front": "Number of core and secondary conditions in Mississippi",
+     "back": "36 core, 26 secondary"
+    },
+    {
+     "front": "Secondary condition definition",
+     "back": "Disorder detected incidentally while testing for core conditions"
+    },
+    {
+     "front": "Three disease criteria for screening",
+     "back": "Harm before symptoms, early treatment works, natural history known"
+    },
+    {
+     "front": "Method used for most metabolic disorders on the panel",
+     "back": "Tandem mass spectrometry (MS/MS)"
+    },
+    {
+     "front": "Screening analyte for congenital hypothyroidism",
+     "back": "TSH (immunoassay)"
+    },
+    {
+     "front": "Screening analyte for congenital adrenal hyperplasia",
+     "back": "17-hydroxyprogesterone"
+    },
+    {
+     "front": "Screening method for sickle cell disease",
+     "back": "Hemoglobin separation by IEF or HPLC"
+    },
+    {
+     "front": "PCR targets on the newborn screen",
+     "back": "SMN1 exon 7 (SMA) and TRECs (SCID)"
+    },
+    {
+     "front": "Disorders screened by lysosomal enzyme activity",
+     "back": "Pompe, MPS I, MPS II, Krabbe"
+    },
+    {
+     "front": "Most common screen-positive group in Mississippi 2016-2020",
+     "back": "Hemoglobinopathies"
+    },
+    {
+     "front": "Enzyme defect in propionic acidemia",
+     "back": "Propionyl-CoA carboxylase (biotin dependent)"
+    },
+    {
+     "front": "Cofactor added for cobalamin-type methylmalonic acidemia",
+     "back": "Vitamin B12"
+    },
+    {
+     "front": "Two MS/MS markers of methylmalonic acidemia",
+     "back": "Methylmalonic acid and methylmalonylcarnitine"
+    },
+    {
+     "front": "Enzyme defect in isovaleric acidemia",
+     "back": "Isovaleryl-CoA dehydrogenase"
+    },
+    {
+     "front": "Supplements in leucine catabolism disorders",
+     "back": "Glycine and carnitine (plus leucine restriction)"
+    },
+    {
+     "front": "Cofactor for branched-chain keto acid dehydrogenase (MSUD)",
+     "back": "Thiamine"
+    },
+    {
+     "front": "Two pathways affected by beta-ketothiolase deficiency",
+     "back": "Isoleucine catabolism and ketone body breakdown"
+    },
+    {
+     "front": "Amino acids restricted in glutaric acidemia type I",
+     "back": "Lysine and tryptophan"
+    },
+    {
+     "front": "Biotinidase vs holocarboxylase synthetase deficiency",
+     "back": "Biotin recycling vs biotin attachment; both treated with biotin"
+    },
+    {
+     "front": "First-tier newborn screen for CF",
+     "back": "Immunoreactive trypsinogen (IRT)"
+    },
+    {
+     "front": "Newborn finding that warrants CF testing despite a negative screen",
+     "back": "Meconium ileus"
+    },
+    {
+     "front": "What TRECs are",
+     "back": "DNA circles cut out during T cell receptor rearrangement in the thymus"
+    },
+    {
+     "front": "Treatment for SCID",
+     "back": "Hematopoietic stem cell transplant"
+    }
+   ],
+   "questions": [
+    {
+     "q": "A newborn has a heel-stick sample drawn at 10 hours of life before early discharge. Why is this a concern?",
+     "options": [
+      "Metabolites may not have built up yet, risking a false negative",
+      "Fetal hemoglobin interferes with all assays",
+      "Maternal antibodies cause false positive TRECs",
+      "The card cannot be mailed for 48 hours",
+      "Pulse oximetry must come first"
+     ],
+     "answer": 0,
+     "explanation": "Samples taken before about 24 hours may miss metabolite buildup that appears after feeding starts, so a repeat is needed. The other options are not reasons for timing."
+    },
+    {
+     "q": "A 3-day-old has an abnormal newborn screen showing elevated propionylcarnitine and methylmalonylcarnitine with high methylmalonic acid. The infant improves with protein restriction and hydroxocobalamin. Which enzyme step is most likely affected?",
+     "options": [
+      "Propionyl-CoA carboxylase",
+      "Glutaryl-CoA dehydrogenase",
+      "Isovaleryl-CoA dehydrogenase",
+      "Methylmalonyl-CoA mutase function due to a cobalamin defect",
+      "Biotinidase"
+     ],
+     "answer": 3,
+     "explanation": "Methylmalonic acid and methylmalonylcarnitine buildup with B12 response point to a cobalamin-related methylmalonic acidemia. Propionyl-CoA carboxylase deficiency would not raise methylmalonic acid."
+    },
+    {
+     "q": "An infant flagged on newborn screen for isovaleric acidemia is started on a special diet. Besides limiting leucine, which supplements are standard?",
+     "options": [
+      "Biotin and thiamine",
+      "Glycine and carnitine",
+      "Vitamin B12 and folate",
+      "Lysine and tryptophan",
+      "Galactose and lactose"
+     ],
+     "answer": 1,
+     "explanation": "Glycine and carnitine conjugate and remove isovaleryl groups. Lysine and tryptophan are the amino acids restricted in glutaric acidemia type I."
+    },
+    {
+     "q": "A toddler with an abnormal newborn screen has episodes of ketoacidosis during illness with urinary 2-methyl-3-hydroxybutyrate and 2-methylacetoacetate. Which advice is most important?",
+     "options": [
+      "Begin enzyme replacement",
+      "Take high-dose biotin only",
+      "Restrict lysine and tryptophan",
+      "Avoid all carbohydrates",
+      "Avoid fasting and high-protein meals"
+     ],
+     "answer": 4,
+     "explanation": "Beta-ketothiolase deficiency affects isoleucine and ketone body breakdown, so fasting and high protein both provoke ketoacidosis. Lysine and tryptophan restriction is for glutaric acidemia type I."
+    },
+    {
+     "q": "A newborn screen suggests multiple carboxylase deficiency. Follow-up shows normal serum biotinidase activity. Which enzyme is most likely defective?",
+     "options": [
+      "Propionyl-CoA carboxylase only",
+      "Methylmalonyl-CoA mutase",
+      "Holocarboxylase synthetase",
+      "HMG-CoA lyase",
+      "Medium-chain acyl-CoA dehydrogenase"
+     ],
+     "answer": 2,
+     "explanation": "Holocarboxylase synthetase attaches biotin to all carboxylases, so its loss affects several at once; normal biotinidase excludes the recycling defect. Both respond to biotin."
+    },
+    {
+     "q": "A newborn has an elevated immunoreactive trypsinogen on the blood spot. What is the traditional next step to confirm the suspected diagnosis?",
+     "options": [
+      "Sweat chloride test",
+      "Flow cytometry",
+      "17-hydroxyprogesterone level",
+      "Hemoglobin electrophoresis",
+      "Hearing screen"
+     ],
+     "answer": 0,
+     "explanation": "High IRT suggests cystic fibrosis, traditionally confirmed by sweat chloride (or DNA testing). Flow cytometry confirms SCID."
+    },
+    {
+     "q": "A newborn whose blood-spot screen was normal develops bowel obstruction on day 1 from thick meconium. What is the best action?",
+     "options": [
+      "No further workup because the screen was negative",
+      "Repeat TREC testing",
+      "Evaluate for cystic fibrosis despite the negative screen",
+      "Start biotin",
+      "Order a biophysical profile"
+     ],
+     "answer": 2,
+     "explanation": "Meconium ileus is a strong clinical sign of CF, and rare variants can produce false negative screens, so CF testing is still needed. TRECs screen for SCID, not CF."
+    },
+    {
+     "q": "A newborn screen reports very low T cell receptor excision circles. CBC and flow cytometry confirm almost no T cells. What is the standard definitive treatment?",
+     "options": [
+      "Protein-restricted diet",
+      "Biotin supplementation",
+      "Enzyme replacement for Pompe disease",
+      "Hematopoietic stem cell transplantation",
+      "Levothyroxine"
+     ],
+     "answer": 3,
+     "explanation": "SCID is treated with hematopoietic stem cell transplant. Low TRECs reflect few newly made T cells from the thymus."
+    },
+    {
+     "q": "A public health committee is deciding whether to add a disorder to the newborn panel. Which feature most strongly argues against inclusion?",
+     "options": [
+      "Damage occurs before symptoms appear",
+      "No effective treatment or intervention exists",
+      "Early treatment is effective",
+      "The natural history is well described",
+      "A sensitive, specific population-scale test exists"
+     ],
+     "answer": 1,
+     "explanation": "Lack of effective treatment fails a core screening principle. The other features all support inclusion."
+    },
+    {
+     "q": "Which newborn screening method detects the largest number of core conditions on the Mississippi panel from a single blood spot?",
+     "options": [
+      "Immunoassay",
+      "PCR",
+      "Lysosomal enzyme assay",
+      "Hemoglobin separation by HPLC",
+      "Tandem mass spectrometry"
+     ],
+     "answer": 4,
+     "explanation": "MS/MS covers about 22 core conditions, including organic acid, fatty acid oxidation and amino acid disorders. Immunoassays cover only TSH, 17-OHP and IRT targets."
+    },
+    {
+     "q": "An infant with a fatty acid oxidation disorder lacks a single mitochondrial protein that carries hydratase, long-chain dehydrogenase and thiolase activities. Which condition is this?",
+     "options": [
+      "MCAD deficiency",
+      "Glutaric acidemia type I",
+      "Primary carnitine deficiency",
+      "Mitochondrial trifunctional protein deficiency",
+      "Biotinidase deficiency"
+     ],
+     "answer": 3,
+     "explanation": "Trifunctional protein deficiency knocks out three beta-oxidation activities that sit on one protein. MCAD deficiency affects a single medium-chain dehydrogenase step."
+    }
+   ]
+  }
+ ]
+}

@@ -9,6 +9,30 @@
   },
   "courses": [
     {
+      "id": "fall-2026-fmm-1",
+      "term": "Fall 2026",
+      "title": "FMM 1: Metabolism, genetics, cell physiology",
+      "file": "courses/fall-2026-fmm-1.json"
+    },
+    {
+      "id": "fall-2026-fmm-2",
+      "term": "Fall 2026",
+      "title": "FMM 2: Heart and vessels, lipids, blood",
+      "file": "courses/fall-2026-fmm-2.json"
+    },
+    {
+      "id": "fall-2026-fmm-3",
+      "term": "Fall 2026",
+      "title": "FMM 3: Kidney, lungs, blood and nitrogen",
+      "file": "courses/fall-2026-fmm-3.json"
+    },
+    {
+      "id": "fall-2026-fmm-4",
+      "term": "Fall 2026",
+      "title": "FMM 4: Nutrition, alcohol, prenatal and newborn testing",
+      "file": "courses/fall-2026-fmm-4.json"
+    },
+    {
       "id": "winter-2026-physio-unit",
       "term": "Winter 2026",
       "title": "Physiology: GI, endocrine, repro",
@@ -17,7 +41,7 @@
     {
       "id": "winter-2026-anatomy",
       "term": "Winter 2026",
-      "title": "Anatomy: back, embryology, limbs, trunk",
+      "title": "Anatomy: back, embryology, limbs, trunk, head and neck",
       "file": "courses/winter-2026-anatomy.json"
     }
   ]
